@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0_cloud_daily_briefings",
-  "updatedAtUtc": "2026-11-28T03:23:40.623909+00:00",
+  "updatedAtUtc": "2026-11-28T18:19:44.918513+00:00",
   "totalCatalogIdeas": 12,
   "latestAsOfDate": "2026-11-27",
   "entries": [
@@ -8,7 +8,7 @@
       "asOfDate": "2026-11-27",
       "execDate": "2026-11-30",
       "valuationEndDate": "2026-12-01",
-      "generatedAtUtc": "2026-11-28T03:23:40.623849+00:00",
+      "generatedAtUtc": "2026-11-28T18:19:44.918438+00:00",
       "g1AllPassed": true,
       "g1Count": "4/4",
       "marketSnapshot": {
@@ -163,7 +163,7 @@
             "verdict": "TRADE_REQUIRED",
             "headline": "今日需调仓执行（变动：TU -52手 / UXY -24手）",
             "subtext": "活跃支柱：5s30s 做平(第6/10天)。请于纽约盘 08:30–11:30 ET 流动性充裕时段按下方「今日动作」列完成调仓。",
-            "totalAbsDeltaLots": 80,
+            "totalAbsDeltaLots": 78,
             "optimalWindowEt": "08:30–11:30 ET（早盘数据消化后、午盘前）",
             "isPreHolidayThin": false,
             "preHolidayNote": null,

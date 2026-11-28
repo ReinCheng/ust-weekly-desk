@@ -1,6 +1,6 @@
 {
   "schemaVersion": "4.1_web_paper_glassbox",
-  "generatedAtUtc": "2026-11-28T03:23:40.619100+00:00",
+  "generatedAtUtc": "2026-11-28T18:19:44.913762+00:00",
   "defaultMode": "ultra",
   "freezeDate": "2026-11-25",
   "panelAsOfDate": "2026-11-27",
@@ -136,7 +136,7 @@
           "verdict": "TRADE_REQUIRED",
           "headline": "\u4eca\u65e5\u9700\u8c03\u4ed3\u6267\u884c\uff08\u53d8\u52a8\uff1aTU -52\u624b / UXY -24\u624b\uff09",
           "subtext": "\u6d3b\u8dc3\u652f\u67f1\uff1a5s30s \u505a\u5e73(\u7b2c6/10\u5929)\u3002\u8bf7\u4e8e\u7ebd\u7ea6\u76d8 08:30\u201311:30 ET \u6d41\u52a8\u6027\u5145\u88d5\u65f6\u6bb5\u6309\u4e0b\u65b9\u300c\u4eca\u65e5\u52a8\u4f5c\u300d\u5217\u5b8c\u6210\u8c03\u4ed3\u3002",
-          "totalAbsDeltaLots": 80,
+          "totalAbsDeltaLots": 78,
           "optimalWindowEt": "08:30\u201311:30 ET\uff08\u65e9\u76d8\u6570\u636e\u6d88\u5316\u540e\u3001\u5348\u76d8\u524d\uff09",
           "isPreHolidayThin": false,
           "preHolidayNote": null,
@@ -640,32 +640,32 @@
           "WN"
         ],
         "vols_252_ann": [
-          2.88,
+          2.82,
           3.4,
           4.18
         ],
         "raw_w": [
-          0.3949,
-          0.3336,
-          0.2715
+          0.3993,
+          0.3312,
+          0.2695
         ],
-        "est_port_vol_ann": 2.27,
+        "est_port_vol_ann": 2.26,
         "port_scale": 2.0,
         "damper": 0.767,
         "w_eff": [
-          0.606,
-          0.512,
-          0.4167
+          0.6128,
+          0.5082,
+          0.4136
         ],
         "vol_scales": {
-          "leg2": 3.356,
-          "leg10": 0.817,
-          "c2s": 1.673,
+          "leg2": 3.421,
+          "leg10": 0.827,
+          "c2s": 1.67,
           "c5s": 1.739
         },
         "inst_vols_60_ann": {
-          "leg2": 1.79,
-          "leg10": 7.35,
+          "leg2": 1.75,
+          "leg10": 7.26,
           "c2s": 3.59,
           "c5s": 3.45
         },
@@ -690,9 +690,9 @@
           ],
           "P5c_5s30s": [
             0.0,
-            -4406.0,
+            -4372.2,
             0.0,
-            4406.0
+            4372.2
           ]
         },
         "damper_details": {
@@ -713,32 +713,32 @@
           "WN"
         ],
         "vols_252_ann": [
-          2.91,
+          2.87,
           3.62,
           4.18
         ],
         "raw_w": [
-          0.3997,
-          0.3217,
-          0.2786
+          0.4033,
+          0.3198,
+          0.2769
         ],
-        "est_port_vol_ann": 2.28,
+        "est_port_vol_ann": 2.27,
         "port_scale": 2.0,
         "damper": 0.767,
         "w_eff": [
-          0.6134,
-          0.4938,
-          0.4276
+          0.6189,
+          0.4908,
+          0.425
         ],
         "vol_scales": {
-          "leg2": 3.356,
-          "leg10": 1.014,
+          "leg2": 3.421,
+          "leg10": 1.022,
           "c2s": 1.861,
           "c5s": 1.739
         },
         "inst_vols_60_ann": {
-          "leg2": 1.79,
-          "leg10": 5.92,
+          "leg2": 1.75,
+          "leg10": 5.87,
           "c2s": 3.22,
           "c5s": 3.45
         },
@@ -763,9 +763,9 @@
           ],
           "P5c_5s30s": [
             0.0,
-            -4520.8,
+            -4491.9,
             0.0,
-            4520.8
+            4491.9
           ]
         },
         "damper_details": {
@@ -2216,12 +2216,12 @@
       "ultra_50k": {
         "n": 2475,
         "sharpe": 1.76,
-        "cagr_pct": 7.36,
+        "cagr_pct": 7.37,
         "max_dd_pct": -4.1,
         "worst_day_pct": -1.8,
         "calmar": 1.81,
-        "hac_t": 6.08,
-        "r4Sr": 1.05,
+        "hac_t": 6.09,
+        "r4Sr": 1.06,
         "posYears": 10,
         "totalYears": 10,
         "yearly": {
@@ -2262,8 +2262,8 @@
             "sr": 1.48
           },
           "2026": {
-            "retPct": 5.16,
-            "sr": 1.26
+            "retPct": 5.28,
+            "sr": 1.29
           }
         },
         "nEff": 2.77
@@ -2271,12 +2271,12 @@
       "enhanced_50k": {
         "n": 2475,
         "sharpe": 1.67,
-        "cagr_pct": 6.89,
+        "cagr_pct": 6.9,
         "max_dd_pct": -4.5,
         "worst_day_pct": -1.94,
-        "calmar": 1.53,
-        "hac_t": 5.74,
-        "r4Sr": 1.11,
+        "calmar": 1.54,
+        "hac_t": 5.75,
+        "r4Sr": 1.12,
         "posYears": 10,
         "totalYears": 10,
         "yearly": {
@@ -2317,8 +2317,8 @@
             "sr": 1.54
           },
           "2026": {
-            "retPct": 5.63,
-            "sr": 1.39
+            "retPct": 5.73,
+            "sr": 1.41
           }
         },
         "nEff": 2.86
@@ -2326,12 +2326,12 @@
       "ultra_3x": {
         "n": 2475,
         "sharpe": 1.44,
-        "cagr_pct": 5.94,
+        "cagr_pct": 5.96,
         "max_dd_pct": -4.4,
         "worst_day_pct": -1.81,
         "calmar": 1.35,
-        "hac_t": 5.02,
-        "r4Sr": 0.75,
+        "hac_t": 5.03,
+        "r4Sr": 0.76,
         "posYears": 10,
         "totalYears": 10,
         "yearly": {
@@ -2372,21 +2372,21 @@
             "sr": 1.17
           },
           "2026": {
-            "retPct": 3.69,
-            "sr": 0.91
+            "retPct": 3.81,
+            "sr": 0.94
           }
         },
         "nEff": 2.77
       },
       "enhanced_3x": {
         "n": 2475,
-        "sharpe": 1.32,
-        "cagr_pct": 5.41,
+        "sharpe": 1.33,
+        "cagr_pct": 5.42,
         "max_dd_pct": -4.9,
         "worst_day_pct": -1.95,
         "calmar": 1.11,
         "hac_t": 4.61,
-        "r4Sr": 0.78,
+        "r4Sr": 0.79,
         "posYears": 10,
         "totalYears": 10,
         "yearly": {
@@ -2427,8 +2427,8 @@
             "sr": 1.2
           },
           "2026": {
-            "retPct": 4.05,
-            "sr": 1.01
+            "retPct": 4.15,
+            "sr": 1.04
           }
         },
         "nEff": 2.86
@@ -2502,10 +2502,10 @@
         "yearly": {
           "2017": {
             "retPct": 6.27,
-            "sr": 1.58
+            "sr": 1.59
           },
           "2018": {
-            "retPct": 12.07,
+            "retPct": 12.08,
             "sr": 2.86
           },
           "2019": {
@@ -2517,7 +2517,7 @@
             "sr": 2.41
           },
           "2021": {
-            "retPct": 5.41,
+            "retPct": 5.42,
             "sr": 1.32
           },
           "2022": {
@@ -2564,7 +2564,7 @@
             "sr": 2.52
           },
           "2019": {
-            "retPct": 5.69,
+            "retPct": 5.68,
             "sr": 1.33
           },
           "2020": {
@@ -2601,16 +2601,16 @@
     },
     "bootstraps": {
       "ultra": {
-        "p05": 1.3,
+        "p05": 1.31,
         "p50": 1.79,
-        "p95": 2.24,
+        "p95": 2.25,
         "prob_above_100": 99.8
       },
       "enhanced": {
-        "p05": 1.21,
+        "p05": 1.22,
         "p50": 1.69,
         "p95": 2.14,
-        "prob_above_100": 99.4
+        "prob_above_100": 99.5
       },
       "etfOpen": {
         "p05": 1.05,
@@ -2660,7 +2660,7 @@
         "ultra": 1.0231,
         "enhanced": 1.0192,
         "etfOpen": 0.9967,
-        "etfClose": 0.9955
+        "etfClose": 0.9956
       },
       {
         "date": "2017-07-31",
@@ -2673,28 +2673,28 @@
         "date": "2017-08-31",
         "ultra": 1.0334,
         "enhanced": 1.0284,
-        "etfOpen": 0.9965,
-        "etfClose": 1.0037
+        "etfOpen": 0.9966,
+        "etfClose": 1.0038
       },
       {
         "date": "2017-09-30",
         "ultra": 1.0413,
         "enhanced": 1.0353,
         "etfOpen": 1.0084,
-        "etfClose": 1.0052
+        "etfClose": 1.0053
       },
       {
         "date": "2017-10-31",
         "ultra": 1.0686,
         "enhanced": 1.0609,
         "etfOpen": 1.0213,
-        "etfClose": 1.0245
+        "etfClose": 1.0246
       },
       {
         "date": "2017-11-30",
         "ultra": 1.0709,
         "enhanced": 1.0628,
-        "etfOpen": 1.0077,
+        "etfOpen": 1.0078,
         "etfClose": 1.0272
       },
       {
@@ -2708,15 +2708,15 @@
         "date": "2018-01-31",
         "ultra": 1.1036,
         "enhanced": 1.0893,
-        "etfOpen": 1.0469,
-        "etfClose": 1.0761
+        "etfOpen": 1.047,
+        "etfClose": 1.0762
       },
       {
         "date": "2018-02-28",
         "ultra": 1.1114,
         "enhanced": 1.0937,
         "etfOpen": 1.0586,
-        "etfClose": 1.082
+        "etfClose": 1.0821
       },
       {
         "date": "2018-03-31",
@@ -2737,20 +2737,20 @@
         "ultra": 1.1435,
         "enhanced": 1.1197,
         "etfOpen": 1.0896,
-        "etfClose": 1.1141
+        "etfClose": 1.1142
       },
       {
         "date": "2018-06-30",
         "ultra": 1.1509,
         "enhanced": 1.1275,
         "etfOpen": 1.0934,
-        "etfClose": 1.119
+        "etfClose": 1.1191
       },
       {
         "date": "2018-07-31",
         "ultra": 1.1571,
         "enhanced": 1.1318,
-        "etfOpen": 1.0957,
+        "etfOpen": 1.0958,
         "etfClose": 1.1265
       },
       {
@@ -2758,7 +2758,7 @@
         "ultra": 1.16,
         "enhanced": 1.1352,
         "etfOpen": 1.1011,
-        "etfClose": 1.1298
+        "etfClose": 1.1299
       },
       {
         "date": "2018-09-30",
@@ -2779,34 +2779,34 @@
         "ultra": 1.1814,
         "enhanced": 1.1534,
         "etfOpen": 1.1295,
-        "etfClose": 1.1609
+        "etfClose": 1.161
       },
       {
         "date": "2018-12-31",
         "ultra": 1.211,
         "enhanced": 1.1821,
-        "etfOpen": 1.1381,
+        "etfOpen": 1.1382,
         "etfClose": 1.191
       },
       {
         "date": "2019-01-31",
         "ultra": 1.2503,
         "enhanced": 1.2224,
-        "etfOpen": 1.1795,
+        "etfOpen": 1.1796,
         "etfClose": 1.2321
       },
       {
         "date": "2019-02-28",
         "ultra": 1.2501,
         "enhanced": 1.2218,
-        "etfOpen": 1.1794,
+        "etfOpen": 1.1795,
         "etfClose": 1.2278
       },
       {
         "date": "2019-03-31",
         "ultra": 1.2501,
         "enhanced": 1.223,
-        "etfOpen": 1.1854,
+        "etfOpen": 1.1855,
         "etfClose": 1.2314
       },
       {
@@ -2827,7 +2827,7 @@
         "date": "2019-06-30",
         "ultra": 1.2818,
         "enhanced": 1.2474,
-        "etfOpen": 1.1964,
+        "etfOpen": 1.1965,
         "etfClose": 1.2612
       },
       {
@@ -2855,7 +2855,7 @@
         "date": "2019-10-31",
         "ultra": 1.2941,
         "enhanced": 1.2604,
-        "etfOpen": 1.1905,
+        "etfOpen": 1.1906,
         "etfClose": 1.2824
       },
       {
@@ -2869,7 +2869,7 @@
         "date": "2019-12-31",
         "ultra": 1.31,
         "enhanced": 1.2735,
-        "etfOpen": 1.2028,
+        "etfOpen": 1.2029,
         "etfClose": 1.2996
       },
       {
@@ -2884,7 +2884,7 @@
         "ultra": 1.3136,
         "enhanced": 1.2779,
         "etfOpen": 1.1958,
-        "etfClose": 1.3226
+        "etfClose": 1.3227
       },
       {
         "date": "2020-03-31",
@@ -2897,7 +2897,7 @@
         "date": "2020-04-30",
         "ultra": 1.3569,
         "enhanced": 1.2937,
-        "etfOpen": 1.2762,
+        "etfOpen": 1.2763,
         "etfClose": 1.3445
       },
       {
@@ -2912,14 +2912,14 @@
         "ultra": 1.3684,
         "enhanced": 1.3029,
         "etfOpen": 1.289,
-        "etfClose": 1.3513
+        "etfClose": 1.3514
       },
       {
         "date": "2020-07-31",
         "ultra": 1.3707,
         "enhanced": 1.3053,
         "etfOpen": 1.2915,
-        "etfClose": 1.355
+        "etfClose": 1.3551
       },
       {
         "date": "2020-08-31",
@@ -2940,20 +2940,20 @@
         "ultra": 1.4451,
         "enhanced": 1.3711,
         "etfOpen": 1.3729,
-        "etfClose": 1.4295
+        "etfClose": 1.4296
       },
       {
         "date": "2020-11-30",
         "ultra": 1.4764,
         "enhanced": 1.4016,
         "etfOpen": 1.4109,
-        "etfClose": 1.4679
+        "etfClose": 1.468
       },
       {
         "date": "2020-12-31",
         "ultra": 1.4784,
         "enhanced": 1.4032,
-        "etfOpen": 1.4122,
+        "etfOpen": 1.4123,
         "etfClose": 1.4696
       },
       {
@@ -2961,14 +2961,14 @@
         "ultra": 1.4794,
         "enhanced": 1.4066,
         "etfOpen": 1.4195,
-        "etfClose": 1.4734
+        "etfClose": 1.4735
       },
       {
         "date": "2021-02-28",
         "ultra": 1.4631,
         "enhanced": 1.3727,
         "etfOpen": 1.4073,
-        "etfClose": 1.4692
+        "etfClose": 1.4693
       },
       {
         "date": "2021-03-31",
@@ -2988,14 +2988,14 @@
         "date": "2021-05-31",
         "ultra": 1.4942,
         "enhanced": 1.4025,
-        "etfOpen": 1.4236,
-        "etfClose": 1.4844
+        "etfOpen": 1.4237,
+        "etfClose": 1.4845
       },
       {
         "date": "2021-06-30",
         "ultra": 1.5063,
         "enhanced": 1.4205,
-        "etfOpen": 1.415,
+        "etfOpen": 1.4151,
         "etfClose": 1.4861
       },
       {
@@ -3003,20 +3003,20 @@
         "ultra": 1.5111,
         "enhanced": 1.4239,
         "etfOpen": 1.4287,
-        "etfClose": 1.4904
+        "etfClose": 1.4905
       },
       {
         "date": "2021-08-31",
         "ultra": 1.5343,
         "enhanced": 1.4466,
-        "etfOpen": 1.4581,
-        "etfClose": 1.5092
+        "etfOpen": 1.4582,
+        "etfClose": 1.5093
       },
       {
         "date": "2021-09-30",
         "ultra": 1.5572,
         "enhanced": 1.4738,
-        "etfOpen": 1.462,
+        "etfOpen": 1.4621,
         "etfClose": 1.517
       },
       {
@@ -3037,8 +3037,8 @@
         "date": "2021-12-31",
         "ultra": 1.5869,
         "enhanced": 1.5049,
-        "etfOpen": 1.4988,
-        "etfClose": 1.5491
+        "etfOpen": 1.4989,
+        "etfClose": 1.5492
       },
       {
         "date": "2022-01-31",
@@ -3051,15 +3051,15 @@
         "date": "2022-02-28",
         "ultra": 1.6012,
         "enhanced": 1.5183,
-        "etfOpen": 1.5112,
-        "etfClose": 1.5618
+        "etfOpen": 1.5113,
+        "etfClose": 1.5619
       },
       {
         "date": "2022-03-31",
         "ultra": 1.6073,
         "enhanced": 1.5253,
         "etfOpen": 1.5121,
-        "etfClose": 1.5548
+        "etfClose": 1.5549
       },
       {
         "date": "2022-04-30",
@@ -3073,14 +3073,14 @@
         "ultra": 1.6236,
         "enhanced": 1.5395,
         "etfOpen": 1.5118,
-        "etfClose": 1.5631
+        "etfClose": 1.5632
       },
       {
         "date": "2022-06-30",
         "ultra": 1.6272,
         "enhanced": 1.5434,
-        "etfOpen": 1.5183,
-        "etfClose": 1.5755
+        "etfOpen": 1.5184,
+        "etfClose": 1.5756
       },
       {
         "date": "2022-07-31",
@@ -3093,8 +3093,8 @@
         "date": "2022-08-31",
         "ultra": 1.645,
         "enhanced": 1.5616,
-        "etfOpen": 1.523,
-        "etfClose": 1.5825
+        "etfOpen": 1.5231,
+        "etfClose": 1.5826
       },
       {
         "date": "2022-09-30",
@@ -3128,15 +3128,15 @@
         "date": "2023-01-31",
         "ultra": 1.7034,
         "enhanced": 1.6104,
-        "etfOpen": 1.5474,
-        "etfClose": 1.618
+        "etfOpen": 1.5475,
+        "etfClose": 1.6181
       },
       {
         "date": "2023-02-28",
         "ultra": 1.7051,
         "enhanced": 1.6139,
-        "etfOpen": 1.5544,
-        "etfClose": 1.6176
+        "etfOpen": 1.5545,
+        "etfClose": 1.6177
       },
       {
         "date": "2023-03-31",
@@ -3150,14 +3150,14 @@
         "ultra": 1.786,
         "enhanced": 1.6989,
         "etfOpen": 1.6114,
-        "etfClose": 1.6887
+        "etfClose": 1.6888
       },
       {
         "date": "2023-05-31",
         "ultra": 1.7897,
         "enhanced": 1.7007,
         "etfOpen": 1.6137,
-        "etfClose": 1.6916
+        "etfClose": 1.6917
       },
       {
         "date": "2023-06-30",
@@ -3170,15 +3170,15 @@
         "date": "2023-07-31",
         "ultra": 1.7618,
         "enhanced": 1.6738,
-        "etfOpen": 1.588,
-        "etfClose": 1.6634
+        "etfOpen": 1.5881,
+        "etfClose": 1.6635
       },
       {
         "date": "2023-08-31",
         "ultra": 1.7772,
         "enhanced": 1.6891,
-        "etfOpen": 1.6009,
-        "etfClose": 1.6728
+        "etfOpen": 1.601,
+        "etfClose": 1.6729
       },
       {
         "date": "2023-09-30",
@@ -3199,35 +3199,35 @@
         "ultra": 1.7667,
         "enhanced": 1.6856,
         "etfOpen": 1.5999,
-        "etfClose": 1.6594
+        "etfClose": 1.6595
       },
       {
         "date": "2023-12-31",
         "ultra": 1.7748,
         "enhanced": 1.6934,
-        "etfOpen": 1.6231,
-        "etfClose": 1.6704
+        "etfOpen": 1.6232,
+        "etfClose": 1.6705
       },
       {
         "date": "2024-01-31",
         "ultra": 1.8035,
         "enhanced": 1.7199,
-        "etfOpen": 1.6441,
-        "etfClose": 1.6954
+        "etfOpen": 1.6442,
+        "etfClose": 1.6955
       },
       {
         "date": "2024-02-29",
         "ultra": 1.8217,
         "enhanced": 1.7353,
-        "etfOpen": 1.6625,
-        "etfClose": 1.7151
+        "etfOpen": 1.6626,
+        "etfClose": 1.7152
       },
       {
         "date": "2024-03-31",
         "ultra": 1.8326,
         "enhanced": 1.746,
         "etfOpen": 1.671,
-        "etfClose": 1.7332
+        "etfClose": 1.7333
       },
       {
         "date": "2024-04-30",
@@ -3248,35 +3248,35 @@
         "ultra": 1.8493,
         "enhanced": 1.7677,
         "etfOpen": 1.6761,
-        "etfClose": 1.7361
+        "etfClose": 1.7362
       },
       {
         "date": "2024-07-31",
         "ultra": 1.8455,
         "enhanced": 1.768,
         "etfOpen": 1.6666,
-        "etfClose": 1.7214
+        "etfClose": 1.7215
       },
       {
         "date": "2024-08-31",
         "ultra": 1.8779,
         "enhanced": 1.7998,
         "etfOpen": 1.7022,
-        "etfClose": 1.7533
+        "etfClose": 1.7534
       },
       {
         "date": "2024-09-30",
         "ultra": 1.8599,
         "enhanced": 1.7806,
         "etfOpen": 1.6991,
-        "etfClose": 1.742
+        "etfClose": 1.7421
       },
       {
         "date": "2024-10-31",
         "ultra": 1.8216,
         "enhanced": 1.7438,
         "etfOpen": 1.6625,
-        "etfClose": 1.703
+        "etfClose": 1.7031
       },
       {
         "date": "2024-11-30",
@@ -3290,27 +3290,27 @@
         "ultra": 1.8103,
         "enhanced": 1.7276,
         "etfOpen": 1.673,
-        "etfClose": 1.698
+        "etfClose": 1.6981
       },
       {
         "date": "2025-01-31",
         "ultra": 1.8291,
         "enhanced": 1.7419,
         "etfOpen": 1.698,
-        "etfClose": 1.7168
+        "etfClose": 1.7169
       },
       {
         "date": "2025-02-28",
         "ultra": 1.8549,
         "enhanced": 1.7675,
         "etfOpen": 1.7193,
-        "etfClose": 1.7467
+        "etfClose": 1.7468
       },
       {
         "date": "2025-03-31",
         "ultra": 1.8775,
         "enhanced": 1.7858,
-        "etfOpen": 1.7561,
+        "etfOpen": 1.7562,
         "etfClose": 1.7804
       },
       {
@@ -3325,56 +3325,56 @@
         "ultra": 1.9055,
         "enhanced": 1.8166,
         "etfOpen": 1.8188,
-        "etfClose": 1.8379
+        "etfClose": 1.838
       },
       {
         "date": "2025-06-30",
         "ultra": 1.905,
         "enhanced": 1.8152,
         "etfOpen": 1.8238,
-        "etfClose": 1.8378
+        "etfClose": 1.8379
       },
       {
         "date": "2025-07-31",
         "ultra": 1.9252,
         "enhanced": 1.8321,
-        "etfOpen": 1.8456,
-        "etfClose": 1.8622
+        "etfOpen": 1.8457,
+        "etfClose": 1.8623
       },
       {
         "date": "2025-08-31",
         "ultra": 1.924,
         "enhanced": 1.8283,
         "etfOpen": 1.8651,
-        "etfClose": 1.8642
+        "etfClose": 1.8643
       },
       {
         "date": "2025-09-30",
         "ultra": 1.9331,
         "enhanced": 1.8442,
         "etfOpen": 1.8609,
-        "etfClose": 1.8761
+        "etfClose": 1.8762
       },
       {
         "date": "2025-10-31",
         "ultra": 1.9151,
         "enhanced": 1.8273,
-        "etfOpen": 1.8469,
-        "etfClose": 1.8581
+        "etfOpen": 1.847,
+        "etfClose": 1.8582
       },
       {
         "date": "2025-11-30",
         "ultra": 1.9122,
         "enhanced": 1.8242,
         "etfOpen": 1.8456,
-        "etfClose": 1.8529
+        "etfClose": 1.853
       },
       {
         "date": "2025-12-31",
         "ultra": 1.9093,
         "enhanced": 1.8209,
         "etfOpen": 1.8523,
-        "etfClose": 1.855
+        "etfClose": 1.8551
       },
       {
         "date": "2026-01-31",
@@ -3395,14 +3395,14 @@
         "ultra": 1.9263,
         "enhanced": 1.8405,
         "etfOpen": 1.8631,
-        "etfClose": 1.8824
+        "etfClose": 1.8825
       },
       {
         "date": "2026-04-30",
         "ultra": 1.9264,
         "enhanced": 1.8397,
         "etfOpen": 1.8463,
-        "etfClose": 1.8689
+        "etfClose": 1.869
       },
       {
         "date": "2026-05-31",
@@ -3416,7 +3416,7 @@
         "ultra": 1.979,
         "enhanced": 1.8855,
         "etfOpen": 1.8973,
-        "etfClose": 1.9026
+        "etfClose": 1.9027
       },
       {
         "date": "2026-07-31",
@@ -3429,36 +3429,36 @@
         "date": "2026-08-31",
         "ultra": 1.9851,
         "enhanced": 1.8887,
-        "etfOpen": 1.9053,
-        "etfClose": 1.9149
+        "etfOpen": 1.9054,
+        "etfClose": 1.915
       },
       {
         "date": "2026-09-30",
         "ultra": 1.9789,
         "enhanced": 1.8956,
         "etfOpen": 1.8527,
-        "etfClose": 1.8652
+        "etfClose": 1.8653
       },
       {
         "date": "2026-10-31",
         "ultra": 1.9861,
         "enhanced": 1.9004,
         "etfOpen": 1.8637,
-        "etfClose": 1.8701
+        "etfClose": 1.8702
       },
       {
         "date": "2026-11-30",
-        "ultra": 2.0078,
-        "enhanced": 1.9235,
+        "ultra": 2.0101,
+        "enhanced": 1.9254,
         "etfOpen": 1.8797,
-        "etfClose": 1.8971
+        "etfClose": 1.8972
       },
       {
         "date": "2026-11-25",
-        "ultra": 2.0078,
-        "enhanced": 1.9235,
+        "ultra": 2.0101,
+        "enhanced": 1.9254,
         "etfOpen": 1.8797,
-        "etfClose": 1.8971
+        "etfClose": 1.8972
       }
     ]
   }
