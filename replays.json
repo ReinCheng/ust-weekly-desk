@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T21:35:43.929Z",
-  "curveThrough": "2026-11-27",
+  "generatedAt": "2026-12-01T03:02:42.942Z",
+  "curveThrough": "2026-11-30",
   "series": {
     "auction:10y-nominal": {
       "key": "auction:10y-nominal",
@@ -3249,9 +3249,7 @@
           "be10Bp": -1,
           "regimeTag": "牛平 Bull Flat",
           "regimeTone": "bull",
-          "confounders": [
-            "初请失业金"
-          ],
+          "confounders": [],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261008_3.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
         },
