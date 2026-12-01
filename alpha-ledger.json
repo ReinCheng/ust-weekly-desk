@@ -467,12 +467,12 @@
       "status": "SETTLED_VERIFIED",
       "settlement": {
         "settledAtUtc": "2026-11-30T23:29:51.087673+00:00",
-        "cmeGrossUsd": -31.3,
+        "cmeGrossUsd": 14250.0,
         "cmeCostUsd": 22.4,
-        "cmeNetUsd": -53.7,
-        "cmeNetPct": -0.0005,
-        "etfOpenNetUsd": -832.8,
-        "etfOpenNetPct": -0.0083,
+        "cmeNetUsd": 14227.6,
+        "cmeNetPct": 0.1423,
+        "etfOpenNetUsd": -879.9,
+        "etfOpenNetPct": -0.0088,
         "etfCloseNetUsd": 7158.1,
         "etfCloseNetPct": 0.0716,
         "legs": [
@@ -481,36 +481,36 @@
             "leg": "TU",
             "lots": 52,
             "entrySettle": 102.011719,
-            "exitSettle": 101.90625,
+            "exitSettle": 101.949219,
             "exitDate": "2026-11-30",
-            "pnlUsd": -10968.8
+            "pnlUsd": -6500.0
           },
           {
             "symbol": "ZFH27.CBT",
             "leg": "FV",
             "lots": -104,
             "entrySettle": 104.75,
-            "exitSettle": 104.554688,
+            "exitSettle": 104.640625,
             "exitDate": "2026-11-30",
-            "pnlUsd": 20312.4
+            "pnlUsd": 11375.0
           },
           {
             "symbol": "TNH27.CBT",
             "leg": "UXY",
             "lots": 24,
             "entrySettle": 108.015625,
-            "exitSettle": 107.84375,
+            "exitSettle": 108.0625,
             "exitDate": "2026-11-30",
-            "pnlUsd": -4125.0
+            "pnlUsd": 1125.0
           },
           {
             "symbol": "UBH27.CBT",
             "leg": "WN",
             "lots": 24,
             "entrySettle": 108.6875,
-            "exitSettle": 108.46875,
+            "exitSettle": 109.03125,
             "exitDate": "2026-11-30",
-            "pnlUsd": -5250.0
+            "pnlUsd": 8250.0
           }
         ]
       }
@@ -694,12 +694,12 @@
       "status": "SETTLED_VERIFIED",
       "settlement": {
         "settledAtUtc": "2026-11-30T23:29:51.087945+00:00",
-        "cmeGrossUsd": -476.6,
+        "cmeGrossUsd": 12515.6,
         "cmeCostUsd": 20.7,
-        "cmeNetUsd": -497.3,
-        "cmeNetPct": -0.005,
-        "etfOpenNetUsd": -832.8,
-        "etfOpenNetPct": -0.0083,
+        "cmeNetUsd": 12495.0,
+        "cmeNetPct": 0.1249,
+        "etfOpenNetUsd": -879.9,
+        "etfOpenNetPct": -0.0088,
         "etfCloseNetUsd": 7158.1,
         "etfCloseNetPct": 0.0716,
         "legs": [
@@ -708,36 +708,36 @@
             "leg": "TU",
             "lots": 52,
             "entrySettle": 102.011719,
-            "exitSettle": 101.90625,
+            "exitSettle": 101.949219,
             "exitDate": "2026-11-30",
-            "pnlUsd": -10968.8
+            "pnlUsd": -6500.0
           },
           {
             "symbol": "ZFH27.CBT",
             "leg": "FV",
             "lots": -107,
             "entrySettle": 104.75,
-            "exitSettle": 104.554688,
+            "exitSettle": 104.640625,
             "exitDate": "2026-11-30",
-            "pnlUsd": 20898.4
+            "pnlUsd": 11703.1
           },
           {
             "symbol": "ZNH27.CBT",
             "leg": "TY",
             "lots": 30,
             "entrySettle": 106.53125,
-            "exitSettle": 106.359375,
+            "exitSettle": 106.5,
             "exitDate": "2026-11-30",
-            "pnlUsd": -5156.2
+            "pnlUsd": -937.5
           },
           {
             "symbol": "UBH27.CBT",
             "leg": "WN",
             "lots": 24,
             "entrySettle": 108.6875,
-            "exitSettle": 108.46875,
+            "exitSettle": 109.03125,
             "exitDate": "2026-11-30",
-            "pnlUsd": -5250.0
+            "pnlUsd": 8250.0
           }
         ]
       }
@@ -914,8 +914,56 @@
       },
       "netDv01Usd": 60.0,
       "grossDv01Usd": 8906.7,
-      "status": "IN_SESSION",
-      "settlement": null
+      "status": "SETTLED_VERIFIED",
+      "settlement": {
+        "settledAtUtc": "2026-12-01T10:00:51.170112+00:00",
+        "cmeGrossUsd": -2281.2,
+        "cmeCostUsd": 212.8,
+        "cmeNetUsd": -2494.1,
+        "cmeNetPct": -0.0249,
+        "etfOpenNetUsd": null,
+        "etfOpenNetPct": null,
+        "etfCloseNetUsd": null,
+        "etfCloseNetPct": null,
+        "legs": [
+          {
+            "symbol": "ZTH27.CBT",
+            "leg": "TU",
+            "lots": 0,
+            "entrySettle": 101.949219,
+            "exitSettle": 101.875,
+            "exitDate": "2026-12-01",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "ZFH27.CBT",
+            "leg": "FV",
+            "lots": -108,
+            "entrySettle": 104.640625,
+            "exitSettle": 104.4375,
+            "exitDate": "2026-12-01",
+            "pnlUsd": 21937.5
+          },
+          {
+            "symbol": "TNH27.CBT",
+            "leg": "UXY",
+            "lots": 0,
+            "entrySettle": 108.0625,
+            "exitSettle": 107.59375,
+            "exitDate": "2026-12-01",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "UBH27.CBT",
+            "leg": "WN",
+            "lots": 25,
+            "entrySettle": 109.03125,
+            "exitSettle": 108.0625,
+            "exitDate": "2026-12-01",
+            "pnlUsd": -24218.8
+          }
+        ]
+      }
     },
     {
       "mode": "enhanced",
@@ -1089,8 +1137,56 @@
       },
       "netDv01Usd": -21.9,
       "grossDv01Usd": 8988.7,
-      "status": "IN_SESSION",
-      "settlement": null
+      "status": "SETTLED_VERIFIED",
+      "settlement": {
+        "settledAtUtc": "2026-12-01T10:00:51.170535+00:00",
+        "cmeGrossUsd": -1875.0,
+        "cmeCostUsd": 202.6,
+        "cmeNetUsd": -2077.6,
+        "cmeNetPct": -0.0208,
+        "etfOpenNetUsd": null,
+        "etfOpenNetPct": null,
+        "etfCloseNetUsd": null,
+        "etfCloseNetPct": null,
+        "legs": [
+          {
+            "symbol": "ZTH27.CBT",
+            "leg": "TU",
+            "lots": 0,
+            "entrySettle": 101.949219,
+            "exitSettle": 101.875,
+            "exitDate": "2026-12-01",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "ZFH27.CBT",
+            "leg": "FV",
+            "lots": -110,
+            "entrySettle": 104.640625,
+            "exitSettle": 104.4375,
+            "exitDate": "2026-12-01",
+            "pnlUsd": 22343.8
+          },
+          {
+            "symbol": "ZNH27.CBT",
+            "leg": "TY",
+            "lots": 0,
+            "entrySettle": 106.5,
+            "exitSettle": 106.171875,
+            "exitDate": "2026-12-01",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "UBH27.CBT",
+            "leg": "WN",
+            "lots": 25,
+            "entrySettle": 109.03125,
+            "exitSettle": 108.0625,
+            "exitDate": "2026-12-01",
+            "pnlUsd": -24218.8
+          }
+        ]
+      }
     },
     {
       "mode": "ultra",
@@ -1435,5 +1531,5 @@
       "settlement": null
     }
   ],
-  "updatedAtUtc": "2026-11-30T23:29:51.088014+00:00"
+  "updatedAtUtc": "2026-12-01T10:00:51.170608+00:00"
 }
