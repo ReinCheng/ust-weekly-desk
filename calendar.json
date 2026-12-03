@@ -5322,6 +5322,40 @@
         "source": "treasury",
         "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261201_1.pdf",
         "officialDate": "2026-12-03",
+        "actual": "最高贴现率 4.100% · 投标倍数 2.96× · Dealer 29.6% / 间接 66.3%",
+        "readings": [
+          {
+            "label": "最高贴现率",
+            "value": 4.1,
+            "unit": "%",
+            "digits": 3
+          },
+          {
+            "label": "投标倍数",
+            "value": 2.96,
+            "unit": "×",
+            "digits": 2
+          },
+          {
+            "label": "一级交易商",
+            "value": 29.6,
+            "unit": "%",
+            "digits": 1
+          },
+          {
+            "label": "间接投标",
+            "value": 66.3,
+            "unit": "%",
+            "digits": 1
+          },
+          {
+            "label": "直接投标",
+            "value": 4.1,
+            "unit": "%",
+            "digits": 1
+          }
+        ],
+        "resultUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261203_1.pdf",
         "auctionKey": "4w-bill"
       },
       {
@@ -5337,6 +5371,40 @@
         "source": "treasury",
         "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261201_3.pdf",
         "officialDate": "2026-12-03",
+        "actual": "最高贴现率 4.160% · 投标倍数 2.79× · Dealer 30.9% / 间接 65.0%",
+        "readings": [
+          {
+            "label": "最高贴现率",
+            "value": 4.16,
+            "unit": "%",
+            "digits": 3
+          },
+          {
+            "label": "投标倍数",
+            "value": 2.79,
+            "unit": "×",
+            "digits": 2
+          },
+          {
+            "label": "一级交易商",
+            "value": 30.9,
+            "unit": "%",
+            "digits": 1
+          },
+          {
+            "label": "间接投标",
+            "value": 65,
+            "unit": "%",
+            "digits": 1
+          },
+          {
+            "label": "直接投标",
+            "value": 4.1,
+            "unit": "%",
+            "digits": 1
+          }
+        ],
+        "resultUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261203_2.pdf",
         "auctionKey": "8w-bill"
       },
       {
@@ -5372,76 +5440,76 @@
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.384Z",
+        "checkedAt": "2026-12-03T17:28:10.384Z",
         "officialUpdate": "2026-12-03",
         "count": 6
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.384Z",
+        "checkedAt": "2026-12-03T17:28:10.384Z",
         "officialUpdate": "2026-11-05",
         "count": 6
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.384Z",
+        "checkedAt": "2026-12-03T17:28:10.384Z",
         "officialUpdate": "2026-11-09",
         "count": 2
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.384Z",
+        "checkedAt": "2026-12-03T17:28:10.384Z",
         "officialUpdate": "2026-12-03",
         "count": 0
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.384Z",
+        "checkedAt": "2026-12-03T17:28:10.384Z",
         "officialUpdate": "2026-12-03",
         "count": 0
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.384Z",
+        "checkedAt": "2026-12-03T17:28:10.384Z",
         "officialUpdate": "2026-11-25",
         "count": 1
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.384Z",
+        "checkedAt": "2026-12-03T17:28:10.384Z",
         "officialUpdate": "2026-11-18",
         "count": 0
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.384Z",
+        "checkedAt": "2026-12-03T17:28:10.384Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.384Z",
+        "checkedAt": "2026-12-03T17:28:10.384Z",
         "officialUpdate": "2026-11-12",
         "count": 0
       },
       {
         "id": "nyse",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.384Z",
+        "checkedAt": "2026-12-03T17:28:10.384Z",
         "count": 0
       },
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.384Z",
+        "checkedAt": "2026-12-03T17:28:10.384Z",
         "count": 0
       },
       {
@@ -5559,7 +5627,7 @@
         ]
       }
     ],
-    "refreshedAt": "2026-12-03T16:25:26.384Z"
+    "refreshedAt": "2026-12-03T17:28:10.384Z"
   },
   "2026-12-07": {
     "week": "2026-12-07",
