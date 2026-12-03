@@ -5321,7 +5321,7 @@
         "status": "confirmed",
         "source": "treasury",
         "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261201_1.pdf",
-        "officialDate": "2026-12-01",
+        "officialDate": "2026-12-03",
         "auctionKey": "4w-bill"
       },
       {
@@ -5336,7 +5336,7 @@
         "status": "confirmed",
         "source": "treasury",
         "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261201_3.pdf",
-        "officialDate": "2026-12-01",
+        "officialDate": "2026-12-03",
         "auctionKey": "8w-bill"
       },
       {
@@ -5372,76 +5372,76 @@
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.671Z",
-        "officialUpdate": "2026-12-02",
+        "checkedAt": "2026-12-03T16:25:26.384Z",
+        "officialUpdate": "2026-12-03",
         "count": 6
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.671Z",
+        "checkedAt": "2026-12-03T16:25:26.384Z",
         "officialUpdate": "2026-11-05",
         "count": 6
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.671Z",
+        "checkedAt": "2026-12-03T16:25:26.384Z",
         "officialUpdate": "2026-11-09",
         "count": 2
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.671Z",
+        "checkedAt": "2026-12-03T16:25:26.384Z",
         "officialUpdate": "2026-12-03",
         "count": 0
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.671Z",
+        "checkedAt": "2026-12-03T16:25:26.384Z",
         "officialUpdate": "2026-12-03",
         "count": 0
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.671Z",
+        "checkedAt": "2026-12-03T16:25:26.384Z",
         "officialUpdate": "2026-11-25",
         "count": 1
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.671Z",
+        "checkedAt": "2026-12-03T16:25:26.384Z",
         "officialUpdate": "2026-11-18",
         "count": 0
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.671Z",
+        "checkedAt": "2026-12-03T16:25:26.384Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.671Z",
+        "checkedAt": "2026-12-03T16:25:26.384Z",
         "officialUpdate": "2026-11-12",
         "count": 0
       },
       {
         "id": "nyse",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.671Z",
+        "checkedAt": "2026-12-03T16:25:26.384Z",
         "count": 0
       },
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.671Z",
+        "checkedAt": "2026-12-03T16:25:26.384Z",
         "count": 0
       },
       {
@@ -5559,55 +5559,55 @@
         ]
       }
     ],
-    "refreshedAt": "2026-12-03T15:16:50.671Z"
+    "refreshedAt": "2026-12-03T16:25:26.384Z"
   },
   "2026-12-07": {
     "week": "2026-12-07",
     "events": [
       {
-        "id": "tsy-3y-nominal-2026-12-07",
-        "date": "2026-12-07",
-        "time": null,
-        "title": "3 年期国债拍卖",
-        "detail": "财政部暂定表 · 预计公告 2026-12-03 · 预计结算 2026-12-15",
-        "category": "auction",
-        "kind": "coupon",
-        "impact": 3,
-        "status": "tentative",
-        "source": "tentative",
-        "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
-        "officialDate": "2026-11-05",
-        "auctionKey": "3y-nominal"
-      },
-      {
         "id": "tsy-13w-bill-2026-12-07",
         "date": "2026-12-07",
-        "time": null,
+        "time": "11:30",
         "title": "13 周 T-bill 拍卖",
-        "detail": "财政部暂定表 · 预计公告 2026-12-03 · 预计结算 2026-12-10",
+        "detail": "$95bn · 续发 · 结算 2026-12-10 · CUSIP 912797WK9",
         "category": "auction",
         "kind": "bills",
         "impact": 2,
-        "status": "tentative",
-        "source": "tentative",
-        "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
-        "officialDate": "2026-11-05",
+        "status": "confirmed",
+        "source": "treasury",
+        "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261203_2.pdf",
+        "officialDate": "2026-12-03",
         "auctionKey": "13w-bill"
       },
       {
         "id": "tsy-26w-bill-2026-12-07",
         "date": "2026-12-07",
-        "time": null,
+        "time": "11:30",
         "title": "26 周 T-bill 拍卖",
-        "detail": "财政部暂定表 · 预计公告 2026-12-03 · 预计结算 2026-12-10",
+        "detail": "$82bn · 续发 · 结算 2026-12-10 · CUSIP 912797VF1",
         "category": "auction",
         "kind": "bills",
         "impact": 2,
-        "status": "tentative",
-        "source": "tentative",
-        "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
-        "officialDate": "2026-11-05",
+        "status": "confirmed",
+        "source": "treasury",
+        "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261203_3.pdf",
+        "officialDate": "2026-12-03",
         "auctionKey": "26w-bill"
+      },
+      {
+        "id": "tsy-3y-nominal-2026-12-07",
+        "date": "2026-12-07",
+        "time": "13:00",
+        "title": "3 年期国债拍卖",
+        "detail": "$58bn · 新发 · 结算 2026-12-15 · CUSIP 91282CSB8",
+        "category": "auction",
+        "kind": "coupon",
+        "impact": 3,
+        "status": "confirmed",
+        "source": "treasury",
+        "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261203_4.pdf",
+        "officialDate": "2026-12-03",
+        "auctionKey": "3y-nominal"
       },
       {
         "id": "bls-productivity-and-costs-r-for-third-quarter-2026-2026-12-08",
@@ -5638,34 +5638,34 @@
         "officialDate": "2026-12-03"
       },
       {
-        "id": "tsy-10y-nominal-2026-12-08",
-        "date": "2026-12-08",
-        "time": null,
-        "title": "10 年期国债拍卖",
-        "detail": "财政部暂定表 · 预计公告 2026-12-03 · 预计结算 2026-12-15",
-        "category": "auction",
-        "kind": "coupon",
-        "impact": 4,
-        "status": "tentative",
-        "source": "tentative",
-        "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
-        "officialDate": "2026-11-05",
-        "auctionKey": "10y-nominal"
-      },
-      {
         "id": "tsy-6w-bill-2026-12-08",
         "date": "2026-12-08",
-        "time": null,
+        "time": "11:30",
         "title": "6 周 T-bill 拍卖",
-        "detail": "财政部暂定表 · 预计公告 2026-12-03 · 预计结算 2026-12-10",
+        "detail": "$90bn · 续发 · 结算 2026-12-10 · CUSIP 912797TM9",
         "category": "auction",
         "kind": "bills",
         "impact": 2,
-        "status": "tentative",
-        "source": "tentative",
-        "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
-        "officialDate": "2026-11-05",
+        "status": "confirmed",
+        "source": "treasury",
+        "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261203_1.pdf",
+        "officialDate": "2026-12-03",
         "auctionKey": "6w-bill"
+      },
+      {
+        "id": "tsy-10y-nominal-2026-12-08",
+        "date": "2026-12-08",
+        "time": "13:00",
+        "title": "10 年期国债拍卖",
+        "detail": "$39bn · 续发 · 结算 2026-12-15 · CUSIP 91282CRX1",
+        "category": "auction",
+        "kind": "coupon",
+        "impact": 4,
+        "status": "confirmed",
+        "source": "treasury",
+        "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261203_5.pdf",
+        "officialDate": "2026-12-03",
+        "auctionKey": "10y-nominal"
       },
       {
         "id": "fomc-start-2026-12-08",
@@ -5772,6 +5772,21 @@
         "officialDate": "2026-09-11"
       },
       {
+        "id": "tsy-30y-nominal-2026-12-10",
+        "date": "2026-12-10",
+        "time": "13:00",
+        "title": "30 年期国债拍卖",
+        "detail": "$22bn · 续发 · 结算 2026-12-15 · CUSIP 912810UY2",
+        "category": "auction",
+        "kind": "longAuction",
+        "impact": 5,
+        "status": "confirmed",
+        "source": "treasury",
+        "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261203_6.pdf",
+        "officialDate": "2026-12-03",
+        "auctionKey": "30y-nominal"
+      },
+      {
         "id": "fed-h41-2026-12-10",
         "date": "2026-12-10",
         "time": "16:30",
@@ -5784,21 +5799,6 @@
         "source": "fed",
         "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
         "officialDate": "2026-11-25"
-      },
-      {
-        "id": "tsy-30y-nominal-2026-12-10",
-        "date": "2026-12-10",
-        "time": null,
-        "title": "30 年期国债拍卖",
-        "detail": "财政部暂定表 · 预计公告 2026-12-03 · 预计结算 2026-12-15",
-        "category": "auction",
-        "kind": "longAuction",
-        "impact": 5,
-        "status": "tentative",
-        "source": "tentative",
-        "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
-        "officialDate": "2026-11-05",
-        "auctionKey": "30y-nominal"
       },
       {
         "id": "tsy-4w-bill-2026-12-10",
@@ -5835,76 +5835,76 @@
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:52.117Z",
-        "officialUpdate": "2026-11-12",
-        "count": 0
+        "checkedAt": "2026-12-03T16:25:26.750Z",
+        "officialUpdate": "2026-12-03",
+        "count": 6
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:52.117Z",
+        "checkedAt": "2026-12-03T16:25:26.750Z",
         "officialUpdate": "2026-11-05",
         "count": 9
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:52.117Z",
+        "checkedAt": "2026-12-03T16:25:26.750Z",
         "officialUpdate": "2026-11-09",
         "count": 2
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:52.117Z",
+        "checkedAt": "2026-12-03T16:25:26.750Z",
         "officialUpdate": "2026-12-03",
         "count": 1
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:52.117Z",
+        "checkedAt": "2026-12-03T16:25:26.750Z",
         "officialUpdate": "2026-12-03",
         "count": 2
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:52.117Z",
+        "checkedAt": "2026-12-03T16:25:26.750Z",
         "officialUpdate": "2026-11-25",
         "count": 3
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:52.117Z",
+        "checkedAt": "2026-12-03T16:25:26.750Z",
         "officialUpdate": "2026-11-18",
         "count": 2
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:52.117Z",
+        "checkedAt": "2026-12-03T16:25:26.750Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:52.117Z",
+        "checkedAt": "2026-12-03T16:25:26.750Z",
         "officialUpdate": "2026-11-12",
         "count": 0
       },
       {
         "id": "nyse",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:52.117Z",
+        "checkedAt": "2026-12-03T16:25:26.750Z",
         "count": 0
       },
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:52.117Z",
+        "checkedAt": "2026-12-03T16:25:26.750Z",
         "count": 0
       },
       {
@@ -5938,7 +5938,7 @@
         ]
       }
     ],
-    "refreshedAt": "2026-12-03T15:16:52.117Z"
+    "refreshedAt": "2026-12-03T16:25:26.750Z"
   },
   "2026-12-14": {
     "week": "2026-12-14",
