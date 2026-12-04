@@ -4244,7 +4244,7 @@
         "status": "confirmed",
         "source": "bea",
         "url": "https://www.bea.gov/news/schedule/full",
-        "officialDate": "2026-12-03",
+        "officialDate": "2026-12-04",
         "resultUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
         "readings": [
           {
@@ -4330,7 +4330,7 @@
         "status": "confirmed",
         "source": "bea",
         "url": "https://www.bea.gov/news/schedule/full",
-        "officialDate": "2026-12-03",
+        "officialDate": "2026-12-04",
         "resultUrl": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
         "readings": [
           {
@@ -4766,76 +4766,76 @@
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.018Z",
+        "checkedAt": "2026-12-04T09:58:27.363Z",
         "officialUpdate": "2026-11-25",
         "count": 11
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.018Z",
+        "checkedAt": "2026-12-04T09:58:27.363Z",
         "officialUpdate": "2026-11-05",
         "count": 11
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.018Z",
+        "checkedAt": "2026-12-04T09:58:27.363Z",
         "officialUpdate": "2026-11-03",
         "count": 0
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.018Z",
-        "officialUpdate": "2026-12-03",
+        "checkedAt": "2026-12-04T09:58:27.363Z",
+        "officialUpdate": "2026-12-04",
         "count": 2
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.018Z",
+        "checkedAt": "2026-12-04T09:58:27.363Z",
         "officialUpdate": "2026-12-03",
         "count": 3
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.018Z",
+        "checkedAt": "2026-12-04T09:58:27.363Z",
         "officialUpdate": "2026-11-24",
         "count": 3
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.018Z",
+        "checkedAt": "2026-12-04T09:58:27.363Z",
         "officialUpdate": "2026-11-18",
         "count": 0
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.018Z",
+        "checkedAt": "2026-12-04T09:58:27.363Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.018Z",
+        "checkedAt": "2026-12-04T09:58:27.363Z",
         "officialUpdate": "2026-11-12",
         "count": 2
       },
       {
         "id": "nyse",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.018Z",
+        "checkedAt": "2026-12-04T09:58:27.363Z",
         "count": 2
       },
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-03T15:16:50.018Z",
+        "checkedAt": "2026-12-04T09:58:27.363Z",
         "count": 2
       },
       {
@@ -5037,7 +5037,7 @@
         ]
       }
     ],
-    "refreshedAt": "2026-12-03T15:16:50.018Z"
+    "refreshedAt": "2026-12-04T09:58:27.363Z"
   },
   "2026-11-30": {
     "week": "2026-11-30",
@@ -5419,7 +5419,7 @@
         "status": "confirmed",
         "source": "fed",
         "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-        "officialDate": "2026-11-25"
+        "officialDate": "2026-12-03"
       },
       {
         "id": "bls-employment-situation-for-november-2026-2026-12-04",
@@ -5440,76 +5440,76 @@
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-03T17:28:10.384Z",
+        "checkedAt": "2026-12-04T09:58:28.094Z",
         "officialUpdate": "2026-12-03",
         "count": 6
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-03T17:28:10.384Z",
+        "checkedAt": "2026-12-04T09:58:28.094Z",
         "officialUpdate": "2026-11-05",
         "count": 6
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-03T17:28:10.384Z",
+        "checkedAt": "2026-12-04T09:58:28.094Z",
         "officialUpdate": "2026-11-09",
         "count": 2
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-03T17:28:10.384Z",
-        "officialUpdate": "2026-12-03",
+        "checkedAt": "2026-12-04T09:58:28.094Z",
+        "officialUpdate": "2026-12-04",
         "count": 0
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-03T17:28:10.384Z",
+        "checkedAt": "2026-12-04T09:58:28.094Z",
         "officialUpdate": "2026-12-03",
         "count": 0
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-03T17:28:10.384Z",
-        "officialUpdate": "2026-11-25",
+        "checkedAt": "2026-12-04T09:58:28.094Z",
+        "officialUpdate": "2026-12-03",
         "count": 1
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-03T17:28:10.384Z",
+        "checkedAt": "2026-12-04T09:58:28.094Z",
         "officialUpdate": "2026-11-18",
         "count": 0
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-03T17:28:10.384Z",
+        "checkedAt": "2026-12-04T09:58:28.094Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-03T17:28:10.384Z",
+        "checkedAt": "2026-12-04T09:58:28.094Z",
         "officialUpdate": "2026-11-12",
         "count": 0
       },
       {
         "id": "nyse",
         "state": "verified",
-        "checkedAt": "2026-12-03T17:28:10.384Z",
+        "checkedAt": "2026-12-04T09:58:28.094Z",
         "count": 0
       },
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-03T17:28:10.384Z",
+        "checkedAt": "2026-12-04T09:58:28.094Z",
         "count": 0
       },
       {
@@ -5627,7 +5627,7 @@
         ]
       }
     ],
-    "refreshedAt": "2026-12-03T17:28:10.384Z"
+    "refreshedAt": "2026-12-04T09:58:28.094Z"
   },
   "2026-12-07": {
     "week": "2026-12-07",
@@ -5775,7 +5775,7 @@
         "status": "confirmed",
         "source": "fed",
         "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-        "officialDate": "2026-11-25"
+        "officialDate": "2026-12-03"
       },
       {
         "id": "fed-press-conference-2026-12-09",
@@ -5789,7 +5789,7 @@
         "status": "confirmed",
         "source": "fed",
         "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-        "officialDate": "2026-11-25"
+        "officialDate": "2026-12-03"
       },
       {
         "id": "tsy-17w-bill-2026-12-09",
@@ -5866,7 +5866,7 @@
         "status": "confirmed",
         "source": "fed",
         "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-        "officialDate": "2026-11-25"
+        "officialDate": "2026-12-03"
       },
       {
         "id": "tsy-4w-bill-2026-12-10",
@@ -5897,82 +5897,110 @@
         "url": "https://home.treasury.gov/system/files/221/Tentative-Auction-Schedule.pdf",
         "officialDate": "2026-11-05",
         "auctionKey": "8w-bill"
+      },
+      {
+        "id": "fed-waller-2026-12-11-1400",
+        "date": "2026-12-11",
+        "time": "14:00",
+        "title": "Christopher J. Waller 公开讨论",
+        "detail": "Payments · Governor Christopher J. Waller",
+        "category": "fed",
+        "kind": "technicalSpeech",
+        "impact": 2,
+        "status": "confirmed",
+        "source": "fed",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "officialDate": "2026-12-03"
+      },
+      {
+        "id": "fed-cook-2026-12-11-1415",
+        "date": "2026-12-11",
+        "time": "14:15",
+        "title": "Lisa D. Cook 公开讲话",
+        "detail": "Continuous Improvement in Financial Stability Analysis · Governor Lisa D. Cook",
+        "category": "fed",
+        "kind": "technicalSpeech",
+        "impact": 2,
+        "status": "confirmed",
+        "source": "fed",
+        "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "officialDate": "2026-12-03"
       }
     ],
     "sources": [
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.750Z",
+        "checkedAt": "2026-12-04T09:58:28.636Z",
         "officialUpdate": "2026-12-03",
         "count": 6
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.750Z",
+        "checkedAt": "2026-12-04T09:58:28.636Z",
         "officialUpdate": "2026-11-05",
         "count": 9
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.750Z",
+        "checkedAt": "2026-12-04T09:58:28.636Z",
         "officialUpdate": "2026-11-09",
         "count": 2
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.750Z",
-        "officialUpdate": "2026-12-03",
+        "checkedAt": "2026-12-04T09:58:28.636Z",
+        "officialUpdate": "2026-12-04",
         "count": 1
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.750Z",
+        "checkedAt": "2026-12-04T09:58:28.636Z",
         "officialUpdate": "2026-12-03",
         "count": 2
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.750Z",
-        "officialUpdate": "2026-11-25",
-        "count": 3
+        "checkedAt": "2026-12-04T09:58:28.636Z",
+        "officialUpdate": "2026-12-03",
+        "count": 5
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.750Z",
+        "checkedAt": "2026-12-04T09:58:28.636Z",
         "officialUpdate": "2026-11-18",
         "count": 2
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.750Z",
+        "checkedAt": "2026-12-04T09:58:28.636Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.750Z",
+        "checkedAt": "2026-12-04T09:58:28.636Z",
         "officialUpdate": "2026-11-12",
         "count": 0
       },
       {
         "id": "nyse",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.750Z",
+        "checkedAt": "2026-12-04T09:58:28.636Z",
         "count": 0
       },
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-03T16:25:26.750Z",
+        "checkedAt": "2026-12-04T09:58:28.636Z",
         "count": 0
       },
       {
@@ -6006,7 +6034,7 @@
         ]
       }
     ],
-    "refreshedAt": "2026-12-03T16:25:26.750Z"
+    "refreshedAt": "2026-12-04T09:58:28.636Z"
   },
   "2026-12-14": {
     "week": "2026-12-14",
