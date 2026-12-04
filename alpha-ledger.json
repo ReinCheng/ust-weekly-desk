@@ -917,21 +917,21 @@
       "status": "SETTLED_VERIFIED",
       "settlement": {
         "settledAtUtc": "2026-12-01T10:00:51.170112+00:00",
-        "cmeGrossUsd": -2281.2,
+        "cmeGrossUsd": 9656.2,
         "cmeCostUsd": 212.8,
-        "cmeNetUsd": -2494.1,
-        "cmeNetPct": -0.0249,
-        "etfOpenNetUsd": null,
-        "etfOpenNetPct": null,
-        "etfCloseNetUsd": null,
-        "etfCloseNetPct": null,
+        "cmeNetUsd": 9443.4,
+        "cmeNetPct": 0.0944,
+        "etfOpenNetUsd": 2181.0,
+        "etfOpenNetPct": 0.0218,
+        "etfCloseNetUsd": 11654.8,
+        "etfCloseNetPct": 0.1165,
         "legs": [
           {
             "symbol": "ZTH27.CBT",
             "leg": "TU",
             "lots": 0,
             "entrySettle": 101.949219,
-            "exitSettle": 101.875,
+            "exitSettle": 101.75,
             "exitDate": "2026-12-01",
             "pnlUsd": -0.0
           },
@@ -940,16 +940,16 @@
             "leg": "FV",
             "lots": -108,
             "entrySettle": 104.640625,
-            "exitSettle": 104.4375,
+            "exitSettle": 104.117188,
             "exitDate": "2026-12-01",
-            "pnlUsd": 21937.5
+            "pnlUsd": 56531.2
           },
           {
             "symbol": "TNH27.CBT",
             "leg": "UXY",
             "lots": 0,
             "entrySettle": 108.0625,
-            "exitSettle": 107.59375,
+            "exitSettle": 106.984375,
             "exitDate": "2026-12-01",
             "pnlUsd": -0.0
           },
@@ -958,9 +958,9 @@
             "leg": "WN",
             "lots": 25,
             "entrySettle": 109.03125,
-            "exitSettle": 108.0625,
+            "exitSettle": 107.15625,
             "exitDate": "2026-12-01",
-            "pnlUsd": -24218.8
+            "pnlUsd": -46875.0
           }
         ]
       }
@@ -1140,21 +1140,21 @@
       "status": "SETTLED_VERIFIED",
       "settlement": {
         "settledAtUtc": "2026-12-01T10:00:51.170535+00:00",
-        "cmeGrossUsd": -1875.0,
+        "cmeGrossUsd": 10703.1,
         "cmeCostUsd": 202.6,
-        "cmeNetUsd": -2077.6,
-        "cmeNetPct": -0.0208,
-        "etfOpenNetUsd": null,
-        "etfOpenNetPct": null,
-        "etfCloseNetUsd": null,
-        "etfCloseNetPct": null,
+        "cmeNetUsd": 10500.5,
+        "cmeNetPct": 0.105,
+        "etfOpenNetUsd": 2181.0,
+        "etfOpenNetPct": 0.0218,
+        "etfCloseNetUsd": 11654.8,
+        "etfCloseNetPct": 0.1165,
         "legs": [
           {
             "symbol": "ZTH27.CBT",
             "leg": "TU",
             "lots": 0,
             "entrySettle": 101.949219,
-            "exitSettle": 101.875,
+            "exitSettle": 101.75,
             "exitDate": "2026-12-01",
             "pnlUsd": -0.0
           },
@@ -1163,16 +1163,16 @@
             "leg": "FV",
             "lots": -110,
             "entrySettle": 104.640625,
-            "exitSettle": 104.4375,
+            "exitSettle": 104.117188,
             "exitDate": "2026-12-01",
-            "pnlUsd": 22343.8
+            "pnlUsd": 57578.1
           },
           {
             "symbol": "ZNH27.CBT",
             "leg": "TY",
             "lots": 0,
             "entrySettle": 106.5,
-            "exitSettle": 106.171875,
+            "exitSettle": 105.6875,
             "exitDate": "2026-12-01",
             "pnlUsd": -0.0
           },
@@ -1181,9 +1181,9 @@
             "leg": "WN",
             "lots": 25,
             "entrySettle": 109.03125,
-            "exitSettle": 108.0625,
+            "exitSettle": 107.15625,
             "exitDate": "2026-12-01",
-            "pnlUsd": -24218.8
+            "pnlUsd": -46875.0
           }
         ]
       }
@@ -1356,8 +1356,56 @@
       },
       "netDv01Usd": 0.0,
       "grossDv01Usd": 0.0,
-      "status": "PENDING",
-      "settlement": null
+      "status": "SETTLED_VERIFIED",
+      "settlement": {
+        "settledAtUtc": "2026-12-04T10:43:19.786117+00:00",
+        "cmeGrossUsd": 0.0,
+        "cmeCostUsd": 486.2,
+        "cmeNetUsd": -486.2,
+        "cmeNetPct": -0.0049,
+        "etfOpenNetUsd": -572.4,
+        "etfOpenNetPct": -0.0057,
+        "etfCloseNetUsd": -470.0,
+        "etfCloseNetPct": -0.0047,
+        "legs": [
+          {
+            "symbol": "ZTZ26.CBT",
+            "leg": "TU",
+            "lots": 0,
+            "entrySettle": 101.890625,
+            "exitSettle": 101.832031,
+            "exitDate": "2026-12-02",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "ZFZ26.CBT",
+            "leg": "FV",
+            "lots": 0,
+            "entrySettle": 104.257812,
+            "exitSettle": 104.132812,
+            "exitDate": "2026-12-02",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "TNZ26.CBT",
+            "leg": "UXY",
+            "lots": 0,
+            "entrySettle": 107.21875,
+            "exitSettle": 107.0625,
+            "exitDate": "2026-12-02",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "UBZ26.CBT",
+            "leg": "WN",
+            "lots": 0,
+            "entrySettle": 107.5,
+            "exitSettle": 107.34375,
+            "exitDate": "2026-12-02",
+            "pnlUsd": -0.0
+          }
+        ]
+      }
     },
     {
       "mode": "enhanced",
@@ -1527,9 +1575,403 @@
       },
       "netDv01Usd": 0.0,
       "grossDv01Usd": 0.0,
+      "status": "SETTLED_VERIFIED",
+      "settlement": {
+        "settledAtUtc": "2026-12-04T10:43:19.786592+00:00",
+        "cmeGrossUsd": 0.0,
+        "cmeCostUsd": 490.3,
+        "cmeNetUsd": -490.3,
+        "cmeNetPct": -0.0049,
+        "etfOpenNetUsd": -572.4,
+        "etfOpenNetPct": -0.0057,
+        "etfCloseNetUsd": -470.0,
+        "etfCloseNetPct": -0.0047,
+        "legs": [
+          {
+            "symbol": "ZTZ26.CBT",
+            "leg": "TU",
+            "lots": 0,
+            "entrySettle": 101.890625,
+            "exitSettle": 101.832031,
+            "exitDate": "2026-12-02",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "ZFZ26.CBT",
+            "leg": "FV",
+            "lots": 0,
+            "entrySettle": 104.257812,
+            "exitSettle": 104.132812,
+            "exitDate": "2026-12-02",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "ZNZ26.CBT",
+            "leg": "TY",
+            "lots": 0,
+            "entrySettle": 105.828125,
+            "exitSettle": 105.65625,
+            "exitDate": "2026-12-02",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "UBZ26.CBT",
+            "leg": "WN",
+            "lots": 0,
+            "entrySettle": 107.5,
+            "exitSettle": 107.34375,
+            "exitDate": "2026-12-02",
+            "pnlUsd": -0.0
+          }
+        ]
+      }
+    },
+    {
+      "mode": "ultra",
+      "venue": "cme_ultra",
+      "frozenAtUtc": "2026-12-04T10:43:19.099607+00:00",
+      "panelSha256": "f7a6e680495b9fd3",
+      "g1Passed": true,
+      "riskNavUsd": 10000000.0,
+      "signalAsOfDate": "2026-12-03",
+      "execDate": "2026-12-04",
+      "valuationEndDate": "2026-12-07",
+      "orderWindowEt": "2026-12-04 07:00-17:00 ET",
+      "signals": {
+        "eom": 0,
+        "eomBdaysLeftOnExec": 18,
+        "preAuction": -1,
+        "curve2s10s": 0,
+        "curve5s30s": 0,
+        "z2s10s": 0.1,
+        "z5s30s": 0.99,
+        "damper": 0.774,
+        "move": 92.72,
+        "calRollWindow": false
+      },
+      "rpWeights": {
+        "P2_Flow": 0.62,
+        "P5a_2s10s": 0.511,
+        "P5c_5s30s": 0.416
+      },
+      "contracts": [
+        {
+          "leg": "TU",
+          "symbol": "ZTZ26.CBT",
+          "contractCode": "TUZ26",
+          "rolledAheadOfFnd": false,
+          "refPrice": 101.847656,
+          "refDate": "2026-12-03",
+          "pointValueUsd": 2000.0,
+          "dv01PerLotUsd": 34.02,
+          "prevTargetLots": 0,
+          "targetLots": 0,
+          "deltaLots": 0,
+          "actionCode": "FLAT",
+          "targetDv01Usd": 0.0,
+          "owners": [],
+          "unwindHint": "\u5f53\u524d\u65e0\u6d3b\u8dc3\u652f\u67f1\uff08\u7a7a\u4ed3\uff09"
+        },
+        {
+          "leg": "FV",
+          "symbol": "ZFZ26.CBT",
+          "contractCode": "FVZ26",
+          "rolledAheadOfFnd": false,
+          "refPrice": 104.125,
+          "refDate": "2026-12-03",
+          "pointValueUsd": 1000.0,
+          "dv01PerLotUsd": 40.71,
+          "prevTargetLots": 0,
+          "targetLots": 0,
+          "deltaLots": 0,
+          "actionCode": "FLAT",
+          "targetDv01Usd": 0.0,
+          "owners": [],
+          "unwindHint": "\u5f53\u524d\u65e0\u6d3b\u8dc3\u652f\u67f1\uff08\u7a7a\u4ed3\uff09"
+        },
+        {
+          "leg": "UXY",
+          "symbol": "TNZ26.CBT",
+          "contractCode": "UXYZ26",
+          "rolledAheadOfFnd": false,
+          "refPrice": 107.078125,
+          "refDate": "2026-12-03",
+          "pointValueUsd": 1000.0,
+          "dv01PerLotUsd": 86.95,
+          "prevTargetLots": 0,
+          "targetLots": -46,
+          "deltaLots": -46,
+          "actionCode": "NEW_SHORT",
+          "targetDv01Usd": -3999.6,
+          "owners": [
+            "\u62cd\u524d\u7a7a\u5934"
+          ],
+          "unwindHint": "\u62cd\u524d \u7b2c1/3\u5929 \u00b7 12-09\u5e73\u4ed3"
+        },
+        {
+          "leg": "WN",
+          "symbol": "UBZ26.CBT",
+          "contractCode": "WNZ26",
+          "rolledAheadOfFnd": false,
+          "refPrice": 107.46875,
+          "refDate": "2026-12-03",
+          "pointValueUsd": 1000.0,
+          "dv01PerLotUsd": 177.32,
+          "prevTargetLots": 0,
+          "targetLots": 0,
+          "deltaLots": 0,
+          "actionCode": "FLAT",
+          "targetDv01Usd": 0.0,
+          "owners": [],
+          "unwindHint": "\u5f53\u524d\u65e0\u6d3b\u8dc3\u652f\u67f1\uff08\u7a7a\u4ed3\uff09"
+        }
+      ],
+      "lifecycle": {
+        "actionSummary": {
+          "verdict": "TRADE_REQUIRED",
+          "headline": "\u4eca\u65e5\u9700\u8c03\u4ed3\u6267\u884c\uff08\u53d8\u52a8\uff1aUXY -46\u624b\uff09",
+          "subtext": "\u6d3b\u8dc3\u652f\u67f1\uff1a\u62cd\u524d\u7a7a\u5934(\u7b2c1/3\u5929)\u3002\u8bf7\u4e8e\u7ebd\u7ea6\u76d8 08:30\u201311:30 ET \u6d41\u52a8\u6027\u5145\u88d5\u65f6\u6bb5\u6309\u4e0b\u65b9\u300c\u4eca\u65e5\u52a8\u4f5c\u300d\u5217\u5b8c\u6210\u8c03\u4ed3\u3002",
+          "totalAbsDeltaLots": 46,
+          "optimalWindowEt": "08:30\u201311:30 ET\uff08\u65e9\u76d8\u6570\u636e\u6d88\u5316\u540e\u3001\u5348\u76d8\u524d\uff09",
+          "isPreHolidayThin": false,
+          "preHolidayNote": null,
+          "nextUnwindSummary": "\u62cd\u524d\u7a7a\u5934 \u2192 2026-12-09 \u5e73\u4ed3"
+        },
+        "pillars": {
+          "eom": {
+            "active": false,
+            "state": 0,
+            "daysHeld": 0,
+            "maxDays": 3,
+            "entryDate": null,
+            "expectedUnwindDate": null,
+            "unwindText": "\u975e\u6708\u672b\u7a97\u53e3\uff08\u8ddd\u6708\u672b\u5269 18 \u4ea4\u6613\u65e5 \u00b7 \u6700\u540e 3 \u65e5\u81ea\u52a8\u89e6\u53d1\uff09"
+          },
+          "preAuction": {
+            "active": true,
+            "state": -1,
+            "daysHeld": 1,
+            "maxDays": 3,
+            "entryDate": "2026-12-04",
+            "expectedUnwindDate": "2026-12-09",
+            "unwindText": "\u7b2c 1/3 \u5929 \u00b7 \u9884\u8ba1 2026-12-09 (\u62cd\u5356\u524d\u4e00\u65e5) \u5e73\u4ed3"
+          },
+          "curve2s10s": {
+            "active": false,
+            "state": 0,
+            "daysHeld": 0,
+            "maxDays": 10,
+            "entryDate": null,
+            "hardStopDate": null,
+            "move5dBp": -2.0,
+            "bpGapToExit": null,
+            "exitDirection": null,
+            "unwindText": "Z \u5728\u6b7b\u533a\u5185\uff08\u9700\u7a81\u7834 \u00b11.25 \u5165\u573a\uff09"
+          },
+          "curve5s30s": {
+            "active": false,
+            "state": 0,
+            "daysHeld": 0,
+            "maxDays": 10,
+            "entryDate": null,
+            "hardStopDate": null,
+            "move5dBp": -9.0,
+            "bpGapToExit": null,
+            "exitDirection": null,
+            "unwindText": "Z \u5728\u6b7b\u533a\u5185\uff08\u9700\u7a81\u7834 \u00b11.25 \u5165\u573a\uff09"
+          }
+        }
+      },
+      "etfOpenNotional": {
+        "2Y": 0.0,
+        "5Y": 0.0,
+        "10Y": -0.42246,
+        "30Y": -0.0
+      },
+      "etfCloseNotional": {
+        "2Y": 0.0,
+        "5Y": 0.0,
+        "10Y": -0.51325,
+        "30Y": -0.0
+      },
+      "netDv01Usd": -3999.6,
+      "grossDv01Usd": 3999.6,
+      "status": "PENDING",
+      "settlement": null
+    },
+    {
+      "mode": "enhanced",
+      "venue": "cme_enhanced",
+      "frozenAtUtc": "2026-12-04T10:43:19.779235+00:00",
+      "panelSha256": "f7a6e680495b9fd3",
+      "g1Passed": true,
+      "riskNavUsd": 10000000.0,
+      "signalAsOfDate": "2026-12-03",
+      "execDate": "2026-12-04",
+      "valuationEndDate": "2026-12-07",
+      "orderWindowEt": "2026-12-04 07:00-17:00 ET",
+      "signals": {
+        "eom": 0,
+        "eomBdaysLeftOnExec": 18,
+        "preAuction": -1,
+        "curve2s10s": 0,
+        "curve5s30s": 0,
+        "z2s10s": 0.1,
+        "z5s30s": 0.99,
+        "damper": 0.774,
+        "move": 92.72,
+        "calRollWindow": false
+      },
+      "rpWeights": {
+        "P2_Flow": 0.626,
+        "P5a_2s10s": 0.494,
+        "P5c_5s30s": 0.428
+      },
+      "contracts": [
+        {
+          "leg": "TU",
+          "symbol": "ZTZ26.CBT",
+          "contractCode": "TUZ26",
+          "rolledAheadOfFnd": false,
+          "refPrice": 101.847656,
+          "refDate": "2026-12-03",
+          "pointValueUsd": 2000.0,
+          "dv01PerLotUsd": 34.02,
+          "prevTargetLots": 0,
+          "targetLots": 0,
+          "deltaLots": 0,
+          "actionCode": "FLAT",
+          "targetDv01Usd": 0.0,
+          "owners": [],
+          "unwindHint": "\u5f53\u524d\u65e0\u6d3b\u8dc3\u652f\u67f1\uff08\u7a7a\u4ed3\uff09"
+        },
+        {
+          "leg": "FV",
+          "symbol": "ZFZ26.CBT",
+          "contractCode": "FVZ26",
+          "rolledAheadOfFnd": false,
+          "refPrice": 104.125,
+          "refDate": "2026-12-03",
+          "pointValueUsd": 1000.0,
+          "dv01PerLotUsd": 40.71,
+          "prevTargetLots": 0,
+          "targetLots": 0,
+          "deltaLots": 0,
+          "actionCode": "FLAT",
+          "targetDv01Usd": 0.0,
+          "owners": [],
+          "unwindHint": "\u5f53\u524d\u65e0\u6d3b\u8dc3\u652f\u67f1\uff08\u7a7a\u4ed3\uff09"
+        },
+        {
+          "leg": "TY",
+          "symbol": "ZNZ26.CBT",
+          "contractCode": "TYZ26",
+          "rolledAheadOfFnd": false,
+          "refPrice": 105.640625,
+          "refDate": "2026-12-03",
+          "pointValueUsd": 1000.0,
+          "dv01PerLotUsd": 64.23,
+          "prevTargetLots": 0,
+          "targetLots": -59,
+          "deltaLots": -59,
+          "actionCode": "NEW_SHORT",
+          "targetDv01Usd": -3789.5,
+          "owners": [
+            "\u62cd\u524d\u7a7a\u5934"
+          ],
+          "unwindHint": "\u62cd\u524d \u7b2c1/3\u5929 \u00b7 12-09\u5e73\u4ed3"
+        },
+        {
+          "leg": "WN",
+          "symbol": "UBZ26.CBT",
+          "contractCode": "WNZ26",
+          "rolledAheadOfFnd": false,
+          "refPrice": 107.46875,
+          "refDate": "2026-12-03",
+          "pointValueUsd": 1000.0,
+          "dv01PerLotUsd": 177.32,
+          "prevTargetLots": 0,
+          "targetLots": 0,
+          "deltaLots": 0,
+          "actionCode": "FLAT",
+          "targetDv01Usd": 0.0,
+          "owners": [],
+          "unwindHint": "\u5f53\u524d\u65e0\u6d3b\u8dc3\u652f\u67f1\uff08\u7a7a\u4ed3\uff09"
+        }
+      ],
+      "lifecycle": {
+        "actionSummary": {
+          "verdict": "TRADE_REQUIRED",
+          "headline": "\u4eca\u65e5\u9700\u8c03\u4ed3\u6267\u884c\uff08\u53d8\u52a8\uff1aTY -59\u624b\uff09",
+          "subtext": "\u6d3b\u8dc3\u652f\u67f1\uff1a\u62cd\u524d\u7a7a\u5934(\u7b2c1/3\u5929)\u3002\u8bf7\u4e8e\u7ebd\u7ea6\u76d8 08:30\u201311:30 ET \u6d41\u52a8\u6027\u5145\u88d5\u65f6\u6bb5\u6309\u4e0b\u65b9\u300c\u4eca\u65e5\u52a8\u4f5c\u300d\u5217\u5b8c\u6210\u8c03\u4ed3\u3002",
+          "totalAbsDeltaLots": 59,
+          "optimalWindowEt": "08:30\u201311:30 ET\uff08\u65e9\u76d8\u6570\u636e\u6d88\u5316\u540e\u3001\u5348\u76d8\u524d\uff09",
+          "isPreHolidayThin": false,
+          "preHolidayNote": null,
+          "nextUnwindSummary": "\u62cd\u524d\u7a7a\u5934 \u2192 2026-12-09 \u5e73\u4ed3"
+        },
+        "pillars": {
+          "eom": {
+            "active": false,
+            "state": 0,
+            "daysHeld": 0,
+            "maxDays": 3,
+            "entryDate": null,
+            "expectedUnwindDate": null,
+            "unwindText": "\u975e\u6708\u672b\u7a97\u53e3\uff08\u8ddd\u6708\u672b\u5269 18 \u4ea4\u6613\u65e5 \u00b7 \u6700\u540e 3 \u65e5\u81ea\u52a8\u89e6\u53d1\uff09"
+          },
+          "preAuction": {
+            "active": true,
+            "state": -1,
+            "daysHeld": 1,
+            "maxDays": 3,
+            "entryDate": "2026-12-04",
+            "expectedUnwindDate": "2026-12-09",
+            "unwindText": "\u7b2c 1/3 \u5929 \u00b7 \u9884\u8ba1 2026-12-09 (\u62cd\u5356\u524d\u4e00\u65e5) \u5e73\u4ed3"
+          },
+          "curve2s10s": {
+            "active": false,
+            "state": 0,
+            "daysHeld": 0,
+            "maxDays": 10,
+            "entryDate": null,
+            "hardStopDate": null,
+            "move5dBp": -2.0,
+            "bpGapToExit": null,
+            "exitDirection": null,
+            "unwindText": "Z \u5728\u6b7b\u533a\u5185\uff08\u9700\u7a81\u7834 \u00b11.25 \u5165\u573a\uff09"
+          },
+          "curve5s30s": {
+            "active": false,
+            "state": 0,
+            "daysHeld": 0,
+            "maxDays": 10,
+            "entryDate": null,
+            "hardStopDate": null,
+            "move5dBp": -9.0,
+            "bpGapToExit": null,
+            "exitDirection": null,
+            "unwindText": "Z \u5728\u6b7b\u533a\u5185\uff08\u9700\u7a81\u7834 \u00b11.25 \u5165\u573a\uff09"
+          }
+        }
+      },
+      "etfOpenNotional": {
+        "2Y": 0.0,
+        "5Y": 0.0,
+        "10Y": -0.42246,
+        "30Y": -0.0
+      },
+      "etfCloseNotional": {
+        "2Y": 0.0,
+        "5Y": 0.0,
+        "10Y": -0.51325,
+        "30Y": -0.0
+      },
+      "netDv01Usd": -3789.5,
+      "grossDv01Usd": 3789.5,
       "status": "PENDING",
       "settlement": null
     }
   ],
-  "updatedAtUtc": "2026-12-01T10:00:51.170608+00:00"
+  "updatedAtUtc": "2026-12-04T10:43:19.786649+00:00"
 }
