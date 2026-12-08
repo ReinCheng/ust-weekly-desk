@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T09:59:43.451Z",
-  "curveThrough": "2026-12-03",
+  "generatedAt": "2026-12-08T02:30:52.375Z",
+  "curveThrough": "2026-12-07",
   "series": {
     "auction:10y-nominal": {
       "key": "auction:10y-nominal",
@@ -10220,7 +10220,6 @@
           "regimeTag": "牛平 Bull Flat",
           "regimeTone": "bull",
           "confounders": [
-            "初请失业金",
             "美国零售销售"
           ],
           "sourceUrl": "https://www.bls.gov/news.release/archives/ppi_10152026.htm",
@@ -10871,7 +10870,6 @@
           "regimeTag": "牛平 Bull Flat",
           "regimeTone": "bull",
           "confounders": [
-            "初请失业金",
             "美国 PPI"
           ],
           "sourceUrl": "https://www.census.gov/retail/index.html",
