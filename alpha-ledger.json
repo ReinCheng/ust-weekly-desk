@@ -1799,12 +1799,12 @@
       "status": "SETTLED_VERIFIED",
       "settlement": {
         "settledAtUtc": "2026-12-07T23:54:42.889895+00:00",
-        "cmeGrossUsd": -6468.8,
+        "cmeGrossUsd": -7906.2,
         "cmeCostUsd": 200.8,
-        "cmeNetUsd": -6669.5,
-        "cmeNetPct": -0.0667,
-        "etfOpenNetUsd": -6916.4,
-        "etfOpenNetPct": -0.0692,
+        "cmeNetUsd": -8107.0,
+        "cmeNetPct": -0.0811,
+        "etfOpenNetUsd": -7149.5,
+        "etfOpenNetPct": -0.0715,
         "etfCloseNetUsd": -4715.8,
         "etfCloseNetPct": -0.0472,
         "legs": [
@@ -1813,7 +1813,7 @@
             "leg": "TU",
             "lots": 0,
             "entrySettle": 101.949219,
-            "exitSettle": 101.96875,
+            "exitSettle": 101.972656,
             "exitDate": "2026-12-07",
             "pnlUsd": 0.0
           },
@@ -1822,7 +1822,7 @@
             "leg": "FV",
             "lots": 0,
             "entrySettle": 104.382812,
-            "exitSettle": 104.507812,
+            "exitSettle": 104.492188,
             "exitDate": "2026-12-07",
             "pnlUsd": 0.0
           },
@@ -1831,16 +1831,16 @@
             "leg": "UXY",
             "lots": -46,
             "entrySettle": 107.515625,
-            "exitSettle": 107.65625,
+            "exitSettle": 107.6875,
             "exitDate": "2026-12-07",
-            "pnlUsd": -6468.8
+            "pnlUsd": -7906.2
           },
           {
             "symbol": "UBZ26.CBT",
             "leg": "WN",
             "lots": 0,
             "entrySettle": 108.09375,
-            "exitSettle": 108.5,
+            "exitSettle": 108.3125,
             "exitDate": "2026-12-07",
             "pnlUsd": 0.0
           }
@@ -2020,12 +2020,12 @@
       "status": "SETTLED_VERIFIED",
       "settlement": {
         "settledAtUtc": "2026-12-07T23:54:42.890731+00:00",
-        "cmeGrossUsd": -9218.8,
+        "cmeGrossUsd": -8296.9,
         "cmeCostUsd": 190.1,
-        "cmeNetUsd": -9408.9,
-        "cmeNetPct": -0.0941,
-        "etfOpenNetUsd": -6916.4,
-        "etfOpenNetPct": -0.0692,
+        "cmeNetUsd": -8487.0,
+        "cmeNetPct": -0.0849,
+        "etfOpenNetUsd": -7149.5,
+        "etfOpenNetPct": -0.0715,
         "etfCloseNetUsd": -4715.8,
         "etfCloseNetPct": -0.0472,
         "legs": [
@@ -2034,7 +2034,7 @@
             "leg": "TU",
             "lots": 0,
             "entrySettle": 101.949219,
-            "exitSettle": 101.96875,
+            "exitSettle": 101.972656,
             "exitDate": "2026-12-07",
             "pnlUsd": 0.0
           },
@@ -2043,7 +2043,7 @@
             "leg": "FV",
             "lots": 0,
             "entrySettle": 104.382812,
-            "exitSettle": 104.507812,
+            "exitSettle": 104.492188,
             "exitDate": "2026-12-07",
             "pnlUsd": 0.0
           },
@@ -2052,16 +2052,16 @@
             "leg": "TY",
             "lots": -59,
             "entrySettle": 106.015625,
-            "exitSettle": 106.171875,
+            "exitSettle": 106.15625,
             "exitDate": "2026-12-07",
-            "pnlUsd": -9218.8
+            "pnlUsd": -8296.9
           },
           {
             "symbol": "UBZ26.CBT",
             "leg": "WN",
             "lots": 0,
             "entrySettle": 108.09375,
-            "exitSettle": 108.5,
+            "exitSettle": 108.3125,
             "exitDate": "2026-12-07",
             "pnlUsd": 0.0
           }
@@ -2415,5 +2415,5 @@
       "settlement": null
     }
   ],
-  "updatedAtUtc": "2026-12-07T23:54:42.890809+00:00"
+  "updatedAtUtc": "2026-12-08T07:10:38.620918+00:00"
 }

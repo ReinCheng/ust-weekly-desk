@@ -1,6 +1,6 @@
 {
   "schemaVersion": "4.1_web_paper_glassbox",
-  "generatedAtUtc": "2026-12-07T23:54:46.213011+00:00",
+  "generatedAtUtc": "2026-12-08T07:10:40.907253+00:00",
   "defaultMode": "ultra",
   "freezeDate": "2026-11-25",
   "panelAsOfDate": "2026-12-07",
@@ -63,7 +63,7 @@
           "symbol": "ZTZ26.CBT",
           "contractCode": "TUZ26",
           "rolledAheadOfFnd": false,
-          "refPrice": 101.96875,
+          "refPrice": 101.972656,
           "refDate": "2026-12-07",
           "pointValueUsd": 2000.0,
           "dv01PerLotUsd": 34.06,
@@ -80,7 +80,7 @@
           "symbol": "ZFZ26.CBT",
           "contractCode": "FVZ26",
           "rolledAheadOfFnd": false,
-          "refPrice": 104.507812,
+          "refPrice": 104.492188,
           "refDate": "2026-12-07",
           "pointValueUsd": 1000.0,
           "dv01PerLotUsd": 40.86,
@@ -97,7 +97,7 @@
           "symbol": "TNZ26.CBT",
           "contractCode": "UXYZ26",
           "rolledAheadOfFnd": false,
-          "refPrice": 107.65625,
+          "refPrice": 107.6875,
           "refDate": "2026-12-07",
           "pointValueUsd": 1000.0,
           "dv01PerLotUsd": 87.42,
@@ -116,7 +116,7 @@
           "symbol": "UBZ26.CBT",
           "contractCode": "WNZ26",
           "rolledAheadOfFnd": false,
-          "refPrice": 108.5,
+          "refPrice": 108.3125,
           "refDate": "2026-12-07",
           "pointValueUsd": 1000.0,
           "dv01PerLotUsd": 179.03,
@@ -236,7 +236,7 @@
           "symbol": "ZTZ26.CBT",
           "contractCode": "TUZ26",
           "rolledAheadOfFnd": false,
-          "refPrice": 101.96875,
+          "refPrice": 101.972656,
           "refDate": "2026-12-07",
           "pointValueUsd": 2000.0,
           "dv01PerLotUsd": 34.06,
@@ -253,7 +253,7 @@
           "symbol": "ZFZ26.CBT",
           "contractCode": "FVZ26",
           "rolledAheadOfFnd": false,
-          "refPrice": 104.507812,
+          "refPrice": 104.492188,
           "refDate": "2026-12-07",
           "pointValueUsd": 1000.0,
           "dv01PerLotUsd": 40.86,
@@ -270,7 +270,7 @@
           "symbol": "ZNZ26.CBT",
           "contractCode": "TYZ26",
           "rolledAheadOfFnd": false,
-          "refPrice": 106.171875,
+          "refPrice": 106.15625,
           "refDate": "2026-12-07",
           "pointValueUsd": 1000.0,
           "dv01PerLotUsd": 64.55,
@@ -289,7 +289,7 @@
           "symbol": "UBZ26.CBT",
           "contractCode": "WNZ26",
           "rolledAheadOfFnd": false,
-          "refPrice": 108.5,
+          "refPrice": 108.3125,
           "refDate": "2026-12-07",
           "pointValueUsd": 1000.0,
           "dv01PerLotUsd": 179.03,
@@ -649,29 +649,29 @@
           4.17
         ],
         "raw_w": [
-          0.4005,
-          0.3302,
-          0.2693
+          0.4002,
+          0.3304,
+          0.2694
         ],
-        "est_port_vol_ann": 2.25,
+        "est_port_vol_ann": 2.26,
         "port_scale": 2.0,
         "damper": 0.764,
         "w_eff": [
-          0.6119,
-          0.5046,
-          0.4114
+          0.6114,
+          0.5049,
+          0.4116
         ],
         "vol_scales": {
-          "leg2": 3.355,
-          "leg10": 0.798,
-          "c2s": 1.624,
-          "c5s": 1.735
+          "leg2": 3.372,
+          "leg10": 0.797,
+          "c2s": 1.661,
+          "c5s": 1.731
         },
         "inst_vols_60_ann": {
-          "leg2": 1.79,
-          "leg10": 7.51,
-          "c2s": 3.69,
-          "c5s": 3.46
+          "leg2": 1.78,
+          "leg10": 7.52,
+          "c2s": 3.61,
+          "c5s": 3.47
         },
         "pillar_leg_dv01": {
           "P2_EOM": [
@@ -683,7 +683,7 @@
           "P2_PreAuction": [
             0.0,
             0.0,
-            -3967.4,
+            -3959.5,
             0.0
           ],
           "P5a_2s10s": [
@@ -717,34 +717,34 @@
           "WN"
         ],
         "vols_252_ann": [
-          2.85,
+          2.86,
           3.62,
           4.17
         ],
         "raw_w": [
-          0.4046,
-          0.3188,
-          0.2766
+          0.4043,
+          0.319,
+          0.2767
         ],
         "est_port_vol_ann": 2.27,
         "port_scale": 2.0,
         "damper": 0.764,
         "w_eff": [
-          0.6182,
-          0.4872,
-          0.4226
+          0.6177,
+          0.4874,
+          0.4228
         ],
         "vol_scales": {
-          "leg2": 3.355,
-          "leg10": 0.993,
-          "c2s": 1.793,
-          "c5s": 1.735
+          "leg2": 3.372,
+          "leg10": 0.992,
+          "c2s": 1.853,
+          "c5s": 1.731
         },
         "inst_vols_60_ann": {
-          "leg2": 1.79,
-          "leg10": 6.04,
-          "c2s": 3.35,
-          "c5s": 3.46
+          "leg2": 1.78,
+          "leg10": 6.05,
+          "c2s": 3.24,
+          "c5s": 3.47
         },
         "pillar_leg_dv01": {
           "P2_EOM": [
@@ -756,7 +756,7 @@
           "P2_PreAuction": [
             0.0,
             0.0,
-            -3732.6,
+            -3725.8,
             0.0
           ],
           "P5a_2s10s": [
@@ -791,11 +791,11 @@
       "g6TargetSessions": 20,
       "g6ProgressPct": 25,
       "g6Status": "IN_PROGRESS",
-      "cumCmeNetUsd": -18288.6,
-      "cumCmeNetPct": -0.183,
-      "cumEtfOpenNetUsd": -10584.0,
+      "cumCmeNetUsd": -19726.1,
+      "cumCmeNetPct": -0.197,
+      "cumEtfOpenNetUsd": -10817.1,
       "cumEtfCloseNetUsd": -8654.5,
-      "forwardSharpe": -3.02,
+      "forwardSharpe": -3.24,
       "forwardMaxDdPct": -0.1,
       "forwardHitRatePct": 40.0,
       "equityCurve": [
@@ -825,8 +825,8 @@
         },
         {
           "date": "2026-12-04",
-          "cmeCumUsd": -18288.6,
-          "etfOpenCumUsd": -10584.0,
+          "cmeCumUsd": -19726.1,
+          "etfOpenCumUsd": -10817.1,
           "etfCloseCumUsd": -8654.5
         }
       ],
@@ -1177,12 +1177,12 @@
           "status": "SETTLED_VERIFIED",
           "settlement": {
             "settledAtUtc": "2026-12-07T23:54:42.889895+00:00",
-            "cmeGrossUsd": -6468.8,
+            "cmeGrossUsd": -7906.2,
             "cmeCostUsd": 200.8,
-            "cmeNetUsd": -6669.5,
-            "cmeNetPct": -0.0667,
-            "etfOpenNetUsd": -6916.4,
-            "etfOpenNetPct": -0.0692,
+            "cmeNetUsd": -8107.0,
+            "cmeNetPct": -0.0811,
+            "etfOpenNetUsd": -7149.5,
+            "etfOpenNetPct": -0.0715,
             "etfCloseNetUsd": -4715.8,
             "etfCloseNetPct": -0.0472,
             "legs": [
@@ -1191,7 +1191,7 @@
                 "leg": "TU",
                 "lots": 0,
                 "entrySettle": 101.949219,
-                "exitSettle": 101.96875,
+                "exitSettle": 101.972656,
                 "exitDate": "2026-12-07",
                 "pnlUsd": 0.0
               },
@@ -1200,7 +1200,7 @@
                 "leg": "FV",
                 "lots": 0,
                 "entrySettle": 104.382812,
-                "exitSettle": 104.507812,
+                "exitSettle": 104.492188,
                 "exitDate": "2026-12-07",
                 "pnlUsd": 0.0
               },
@@ -1209,16 +1209,16 @@
                 "leg": "UXY",
                 "lots": -46,
                 "entrySettle": 107.515625,
-                "exitSettle": 107.65625,
+                "exitSettle": 107.6875,
                 "exitDate": "2026-12-07",
-                "pnlUsd": -6468.8
+                "pnlUsd": -7906.2
               },
               {
                 "symbol": "UBZ26.CBT",
                 "leg": "WN",
                 "lots": 0,
                 "entrySettle": 108.09375,
-                "exitSettle": 108.5,
+                "exitSettle": 108.3125,
                 "exitDate": "2026-12-07",
                 "pnlUsd": 0.0
               }
@@ -2045,11 +2045,11 @@
       "g6TargetSessions": 20,
       "g6ProgressPct": 25,
       "g6Status": "IN_PROGRESS",
-      "cumCmeNetUsd": -19808.7,
-      "cumCmeNetPct": -0.198,
-      "cumEtfOpenNetUsd": -10584.0,
+      "cumCmeNetUsd": -18886.8,
+      "cumCmeNetPct": -0.189,
+      "cumEtfOpenNetUsd": -10817.1,
       "cumEtfCloseNetUsd": -8654.5,
-      "forwardSharpe": -3.41,
+      "forwardSharpe": -3.27,
       "forwardMaxDdPct": -0.1,
       "forwardHitRatePct": 40.0,
       "equityCurve": [
@@ -2079,8 +2079,8 @@
         },
         {
           "date": "2026-12-04",
-          "cmeCumUsd": -19808.7,
-          "etfOpenCumUsd": -10584.0,
+          "cmeCumUsd": -18886.8,
+          "etfOpenCumUsd": -10817.1,
           "etfCloseCumUsd": -8654.5
         }
       ],
@@ -2431,12 +2431,12 @@
           "status": "SETTLED_VERIFIED",
           "settlement": {
             "settledAtUtc": "2026-12-07T23:54:42.890731+00:00",
-            "cmeGrossUsd": -9218.8,
+            "cmeGrossUsd": -8296.9,
             "cmeCostUsd": 190.1,
-            "cmeNetUsd": -9408.9,
-            "cmeNetPct": -0.0941,
-            "etfOpenNetUsd": -6916.4,
-            "etfOpenNetPct": -0.0692,
+            "cmeNetUsd": -8487.0,
+            "cmeNetPct": -0.0849,
+            "etfOpenNetUsd": -7149.5,
+            "etfOpenNetPct": -0.0715,
             "etfCloseNetUsd": -4715.8,
             "etfCloseNetPct": -0.0472,
             "legs": [
@@ -2445,7 +2445,7 @@
                 "leg": "TU",
                 "lots": 0,
                 "entrySettle": 101.949219,
-                "exitSettle": 101.96875,
+                "exitSettle": 101.972656,
                 "exitDate": "2026-12-07",
                 "pnlUsd": 0.0
               },
@@ -2454,7 +2454,7 @@
                 "leg": "FV",
                 "lots": 0,
                 "entrySettle": 104.382812,
-                "exitSettle": 104.507812,
+                "exitSettle": 104.492188,
                 "exitDate": "2026-12-07",
                 "pnlUsd": 0.0
               },
@@ -2463,16 +2463,16 @@
                 "leg": "TY",
                 "lots": -59,
                 "entrySettle": 106.015625,
-                "exitSettle": 106.171875,
+                "exitSettle": 106.15625,
                 "exitDate": "2026-12-07",
-                "pnlUsd": -9218.8
+                "pnlUsd": -8296.9
               },
               {
                 "symbol": "UBZ26.CBT",
                 "leg": "WN",
                 "lots": 0,
                 "entrySettle": 108.09375,
-                "exitSettle": 108.5,
+                "exitSettle": 108.3125,
                 "exitDate": "2026-12-07",
                 "pnlUsd": 0.0
               }
@@ -3324,7 +3324,7 @@
         "2026-12-02": 101.832031,
         "2026-12-03": 101.847656,
         "2026-12-04": 101.949219,
-        "2026-12-07": 101.96875
+        "2026-12-07": 101.972656
       }
     },
     "ZTH27.CBT": {
@@ -3332,7 +3332,6 @@
       "pointValueUsd": 2000.0,
       "ctdModDur": 1.67,
       "prices": {
-        "2026-11-02": 102.167969,
         "2026-11-03": 102.097656,
         "2026-11-04": 102.167969,
         "2026-11-05": 102.398438,
@@ -3356,7 +3355,8 @@
         "2026-12-02": 101.679688,
         "2026-12-03": 101.6875,
         "2026-12-04": 101.808594,
-        "2026-12-07": 101.839844
+        "2026-12-07": 101.832031,
+        "2026-12-08": 101.824219
       }
     },
     "ZFZ26.CBT": {
@@ -3388,7 +3388,7 @@
         "2026-12-02": 104.132812,
         "2026-12-03": 104.125,
         "2026-12-04": 104.382812,
-        "2026-12-07": 104.507812
+        "2026-12-07": 104.492188
       }
     },
     "ZFH27.CBT": {
@@ -3396,7 +3396,6 @@
       "pointValueUsd": 1000.0,
       "ctdModDur": 3.91,
       "prices": {
-        "2026-11-02": 104.851562,
         "2026-11-03": 104.65625,
         "2026-11-04": 104.890625,
         "2026-11-05": 105.25,
@@ -3420,7 +3419,8 @@
         "2026-12-02": 103.976562,
         "2026-12-03": 103.96875,
         "2026-12-04": 104.234375,
-        "2026-12-07": 104.375
+        "2026-12-07": 104.335938,
+        "2026-12-08": 104.335938
       }
     },
     "ZNZ26.CBT": {
@@ -3428,7 +3428,6 @@
       "pointValueUsd": 1000.0,
       "ctdModDur": 6.08,
       "prices": {
-        "2026-11-02": 106.859375,
         "2026-11-03": 106.5,
         "2026-11-04": 106.890625,
         "2026-11-05": 107.328125,
@@ -3452,7 +3451,8 @@
         "2026-12-02": 105.65625,
         "2026-12-03": 105.640625,
         "2026-12-04": 106.015625,
-        "2026-12-07": 106.171875
+        "2026-12-07": 106.15625,
+        "2026-12-08": 106.203125
       }
     },
     "ZNH27.CBT": {
@@ -3460,7 +3460,6 @@
       "pointValueUsd": 1000.0,
       "ctdModDur": 6.08,
       "prices": {
-        "2026-11-02": 106.6875,
         "2026-11-03": 106.3125,
         "2026-11-04": 106.71875,
         "2026-11-05": 107.15625,
@@ -3484,7 +3483,8 @@
         "2026-12-02": 105.515625,
         "2026-12-03": 105.5,
         "2026-12-04": 105.875,
-        "2026-12-07": 106.0625
+        "2026-12-07": 106.015625,
+        "2026-12-08": 106.03125
       }
     },
     "TNZ26.CBT": {
@@ -3516,7 +3516,7 @@
         "2026-12-02": 107.0625,
         "2026-12-03": 107.078125,
         "2026-12-04": 107.515625,
-        "2026-12-07": 107.65625
+        "2026-12-07": 107.6875
       }
     },
     "TNH27.CBT": {
@@ -3524,7 +3524,6 @@
       "pointValueUsd": 1000.0,
       "ctdModDur": 8.12,
       "prices": {
-        "2026-11-02": 108.15625,
         "2026-11-03": 107.6875,
         "2026-11-04": 108.1875,
         "2026-11-05": 108.703125,
@@ -3548,7 +3547,8 @@
         "2026-12-02": 106.828125,
         "2026-12-03": 106.828125,
         "2026-12-04": 107.265625,
-        "2026-12-07": 107.53125
+        "2026-12-07": 107.4375,
+        "2026-12-08": 107.46875
       }
     },
     "ZBZ26.CBT": {
@@ -3580,7 +3580,7 @@
         "2026-12-02": 106.125,
         "2026-12-03": 106.15625,
         "2026-12-04": 106.71875,
-        "2026-12-07": 107.03125
+        "2026-12-07": 106.9375
       }
     },
     "ZBH27.CBT": {
@@ -3588,7 +3588,6 @@
       "pointValueUsd": 1000.0,
       "ctdModDur": 12.22,
       "prices": {
-        "2026-11-02": 107.75,
         "2026-11-03": 107.0,
         "2026-11-04": 107.6875,
         "2026-11-05": 108.15625,
@@ -3612,7 +3611,8 @@
         "2026-12-02": 105.5,
         "2026-12-03": 105.53125,
         "2026-12-04": 106.125,
-        "2026-12-07": 106.53125
+        "2026-12-07": 106.34375,
+        "2026-12-08": 106.4375
       }
     },
     "UBZ26.CBT": {
@@ -3644,7 +3644,7 @@
         "2026-12-02": 107.34375,
         "2026-12-03": 107.46875,
         "2026-12-04": 108.09375,
-        "2026-12-07": 108.5
+        "2026-12-07": 108.3125
       }
     },
     "UBH27.CBT": {
@@ -3652,7 +3652,6 @@
       "pointValueUsd": 1000.0,
       "ctdModDur": 16.5,
       "prices": {
-        "2026-11-02": 109.46875,
         "2026-11-03": 108.53125,
         "2026-11-04": 109.25,
         "2026-11-05": 109.78125,
@@ -3676,7 +3675,8 @@
         "2026-12-02": 107.0,
         "2026-12-03": 107.125,
         "2026-12-04": 107.75,
-        "2026-12-07": 108.1875
+        "2026-12-07": 107.96875,
+        "2026-12-08": 108.125
       }
     }
   },
@@ -3690,8 +3690,8 @@
         "max_dd_pct": -4.1,
         "worst_day_pct": -1.8,
         "calmar": 1.81,
-        "hac_t": 6.11,
-        "r4Sr": 1.08,
+        "hac_t": 6.1,
+        "r4Sr": 1.07,
         "posYears": 10,
         "totalYears": 10,
         "yearly": {
@@ -3732,16 +3732,16 @@
             "sr": 1.48
           },
           "2026": {
-            "retPct": 5.52,
-            "sr": 1.33
+            "retPct": 5.44,
+            "sr": 1.31
           }
         },
         "nEff": 2.77
       },
       "enhanced_50k": {
         "n": 2481,
-        "sharpe": 1.68,
-        "cagr_pct": 6.9,
+        "sharpe": 1.67,
+        "cagr_pct": 6.89,
         "max_dd_pct": -4.5,
         "worst_day_pct": -1.94,
         "calmar": 1.54,
@@ -3787,8 +3787,8 @@
             "sr": 1.54
           },
           "2026": {
-            "retPct": 5.93,
-            "sr": 1.44
+            "retPct": 5.87,
+            "sr": 1.43
           }
         },
         "nEff": 2.86
@@ -3800,7 +3800,7 @@
         "max_dd_pct": -4.4,
         "worst_day_pct": -1.81,
         "calmar": 1.35,
-        "hac_t": 5.05,
+        "hac_t": 5.04,
         "r4Sr": 0.77,
         "posYears": 10,
         "totalYears": 10,
@@ -3842,8 +3842,8 @@
             "sr": 1.17
           },
           "2026": {
-            "retPct": 4.02,
-            "sr": 0.98
+            "retPct": 3.94,
+            "sr": 0.96
           }
         },
         "nEff": 2.77
@@ -3851,11 +3851,11 @@
       "enhanced_3x": {
         "n": 2481,
         "sharpe": 1.33,
-        "cagr_pct": 5.42,
+        "cagr_pct": 5.41,
         "max_dd_pct": -4.9,
         "worst_day_pct": -1.95,
         "calmar": 1.11,
-        "hac_t": 4.63,
+        "hac_t": 4.62,
         "r4Sr": 0.8,
         "posYears": 10,
         "totalYears": 10,
@@ -3897,8 +3897,8 @@
             "sr": 1.2
           },
           "2026": {
-            "retPct": 4.32,
-            "sr": 1.06
+            "retPct": 4.26,
+            "sr": 1.05
           }
         },
         "nEff": 2.86
@@ -3910,7 +3910,7 @@
         "max_dd_pct": -4.3,
         "worst_day_pct": -1.8,
         "calmar": 1.57,
-        "hac_t": 5.71,
+        "hac_t": 5.7,
         "r4Sr": 1.03,
         "posYears": 10,
         "totalYears": 10,
@@ -3952,8 +3952,8 @@
             "sr": 1.43
           },
           "2026": {
-            "retPct": 5.97,
-            "sr": 1.51
+            "retPct": 5.9,
+            "sr": 1.49
           }
         },
         "nEff": 2.77
@@ -3975,7 +3975,7 @@
             "sr": 1.58
           },
           "2018": {
-            "retPct": 12.07,
+            "retPct": 12.08,
             "sr": 2.86
           },
           "2019": {
@@ -4034,7 +4034,7 @@
             "sr": 2.52
           },
           "2019": {
-            "retPct": 5.69,
+            "retPct": 5.68,
             "sr": 1.33
           },
           "2020": {
@@ -4095,7 +4095,7 @@
         "ultra": 0.9958,
         "enhanced": 0.9948,
         "etfOpen": 0.9951,
-        "etfClose": 0.9978
+        "etfClose": 0.9979
       },
       {
         "date": "2017-02-28",
@@ -4116,7 +4116,7 @@
         "ultra": 1.007,
         "enhanced": 1.0057,
         "etfOpen": 1.0104,
-        "etfClose": 1.0026
+        "etfClose": 1.0025
       },
       {
         "date": "2017-05-31",
@@ -4143,28 +4143,28 @@
         "date": "2017-08-31",
         "ultra": 1.0334,
         "enhanced": 1.0284,
-        "etfOpen": 0.9966,
-        "etfClose": 1.0038
+        "etfOpen": 0.9965,
+        "etfClose": 1.0037
       },
       {
         "date": "2017-09-30",
         "ultra": 1.0413,
         "enhanced": 1.0353,
         "etfOpen": 1.0084,
-        "etfClose": 1.0053
+        "etfClose": 1.0052
       },
       {
         "date": "2017-10-31",
         "ultra": 1.0686,
         "enhanced": 1.0609,
         "etfOpen": 1.0213,
-        "etfClose": 1.0246
+        "etfClose": 1.0245
       },
       {
         "date": "2017-11-30",
         "ultra": 1.0709,
         "enhanced": 1.0628,
-        "etfOpen": 1.0078,
+        "etfOpen": 1.0077,
         "etfClose": 1.0272
       },
       {
@@ -4186,7 +4186,7 @@
         "ultra": 1.1114,
         "enhanced": 1.0937,
         "etfOpen": 1.0586,
-        "etfClose": 1.0821
+        "etfClose": 1.082
       },
       {
         "date": "2018-03-31",
@@ -4207,7 +4207,7 @@
         "ultra": 1.1435,
         "enhanced": 1.1197,
         "etfOpen": 1.0896,
-        "etfClose": 1.1142
+        "etfClose": 1.1141
       },
       {
         "date": "2018-06-30",
@@ -4255,7 +4255,7 @@
         "date": "2018-12-31",
         "ultra": 1.211,
         "enhanced": 1.1821,
-        "etfOpen": 1.1381,
+        "etfOpen": 1.1382,
         "etfClose": 1.191
       },
       {
@@ -4311,7 +4311,7 @@
         "date": "2019-08-31",
         "ultra": 1.2711,
         "enhanced": 1.241,
-        "etfOpen": 1.182,
+        "etfOpen": 1.1821,
         "etfClose": 1.2541
       },
       {
@@ -4339,21 +4339,21 @@
         "date": "2019-12-31",
         "ultra": 1.31,
         "enhanced": 1.2735,
-        "etfOpen": 1.2028,
+        "etfOpen": 1.2029,
         "etfClose": 1.2996
       },
       {
         "date": "2020-01-31",
         "ultra": 1.3094,
         "enhanced": 1.2741,
-        "etfOpen": 1.2025,
+        "etfOpen": 1.2026,
         "etfClose": 1.3083
       },
       {
         "date": "2020-02-29",
         "ultra": 1.3136,
         "enhanced": 1.2779,
-        "etfOpen": 1.1957,
+        "etfOpen": 1.1958,
         "etfClose": 1.3226
       },
       {
@@ -4437,7 +4437,7 @@
         "date": "2021-02-28",
         "ultra": 1.4631,
         "enhanced": 1.3727,
-        "etfOpen": 1.4072,
+        "etfOpen": 1.4073,
         "etfClose": 1.4692
       },
       {
@@ -4445,7 +4445,7 @@
         "ultra": 1.4889,
         "enhanced": 1.3978,
         "etfOpen": 1.4171,
-        "etfClose": 1.4816
+        "etfClose": 1.4815
       },
       {
         "date": "2021-04-30",
@@ -4528,7 +4528,7 @@
         "date": "2022-03-31",
         "ultra": 1.6073,
         "enhanced": 1.5253,
-        "etfOpen": 1.512,
+        "etfOpen": 1.5121,
         "etfClose": 1.5548
       },
       {
@@ -4543,7 +4543,7 @@
         "ultra": 1.6236,
         "enhanced": 1.5395,
         "etfOpen": 1.5118,
-        "etfClose": 1.5632
+        "etfClose": 1.5631
       },
       {
         "date": "2022-06-30",
@@ -4571,13 +4571,13 @@
         "ultra": 1.6816,
         "enhanced": 1.5996,
         "etfOpen": 1.5318,
-        "etfClose": 1.5983
+        "etfClose": 1.5982
       },
       {
         "date": "2022-10-31",
         "ultra": 1.6967,
         "enhanced": 1.6133,
-        "etfOpen": 1.5532,
+        "etfOpen": 1.5533,
         "etfClose": 1.6163
       },
       {
@@ -4585,14 +4585,14 @@
         "ultra": 1.7033,
         "enhanced": 1.614,
         "etfOpen": 1.5596,
-        "etfClose": 1.6217
+        "etfClose": 1.6216
       },
       {
         "date": "2022-12-31",
         "ultra": 1.6997,
         "enhanced": 1.6101,
         "etfOpen": 1.5505,
-        "etfClose": 1.613
+        "etfClose": 1.6129
       },
       {
         "date": "2023-01-31",
@@ -4613,7 +4613,7 @@
         "ultra": 1.7783,
         "enhanced": 1.6932,
         "etfOpen": 1.6052,
-        "etfClose": 1.692
+        "etfClose": 1.6919
       },
       {
         "date": "2023-04-30",
@@ -4655,7 +4655,7 @@
         "ultra": 1.7698,
         "enhanced": 1.6823,
         "etfOpen": 1.6045,
-        "etfClose": 1.6631
+        "etfClose": 1.663
       },
       {
         "date": "2023-10-31",
@@ -4676,7 +4676,7 @@
         "ultra": 1.7748,
         "enhanced": 1.6934,
         "etfOpen": 1.6231,
-        "etfClose": 1.6705
+        "etfClose": 1.6704
       },
       {
         "date": "2024-01-31",
@@ -4704,14 +4704,14 @@
         "ultra": 1.8574,
         "enhanced": 1.7737,
         "etfOpen": 1.6992,
-        "etfClose": 1.7487
+        "etfClose": 1.7486
       },
       {
         "date": "2024-05-31",
         "ultra": 1.8643,
         "enhanced": 1.7814,
         "etfOpen": 1.6874,
-        "etfClose": 1.7533
+        "etfClose": 1.7532
       },
       {
         "date": "2024-06-30",
@@ -4746,7 +4746,7 @@
         "ultra": 1.8216,
         "enhanced": 1.7438,
         "etfOpen": 1.6625,
-        "etfClose": 1.703
+        "etfClose": 1.7029
       },
       {
         "date": "2024-11-30",
@@ -4774,14 +4774,14 @@
         "ultra": 1.8549,
         "enhanced": 1.7675,
         "etfOpen": 1.7192,
-        "etfClose": 1.7467
+        "etfClose": 1.7466
       },
       {
         "date": "2025-03-31",
         "ultra": 1.8775,
         "enhanced": 1.7858,
         "etfOpen": 1.7561,
-        "etfClose": 1.7804
+        "etfClose": 1.7803
       },
       {
         "date": "2025-04-30",
@@ -4816,7 +4816,7 @@
         "ultra": 1.924,
         "enhanced": 1.8283,
         "etfOpen": 1.865,
-        "etfClose": 1.8642
+        "etfClose": 1.8641
       },
       {
         "date": "2025-09-30",
@@ -4830,7 +4830,7 @@
         "ultra": 1.9151,
         "enhanced": 1.8273,
         "etfOpen": 1.8469,
-        "etfClose": 1.8581
+        "etfClose": 1.858
       },
       {
         "date": "2025-11-30",
@@ -4844,7 +4844,7 @@
         "ultra": 1.9093,
         "enhanced": 1.8209,
         "etfOpen": 1.8522,
-        "etfClose": 1.855
+        "etfClose": 1.8549
       },
       {
         "date": "2026-01-31",
@@ -4872,14 +4872,14 @@
         "ultra": 1.9264,
         "enhanced": 1.8397,
         "etfOpen": 1.8463,
-        "etfClose": 1.8689
+        "etfClose": 1.8688
       },
       {
         "date": "2026-05-31",
         "ultra": 1.9541,
         "enhanced": 1.8666,
         "etfOpen": 1.8815,
-        "etfClose": 1.8925
+        "etfClose": 1.8924
       },
       {
         "date": "2026-06-30",
@@ -4907,35 +4907,35 @@
         "ultra": 1.9789,
         "enhanced": 1.8956,
         "etfOpen": 1.8526,
-        "etfClose": 1.8652
+        "etfClose": 1.8651
       },
       {
         "date": "2026-10-31",
         "ultra": 1.9861,
         "enhanced": 1.9004,
         "etfOpen": 1.8636,
-        "etfClose": 1.8701
+        "etfClose": 1.87
       },
       {
         "date": "2026-11-30",
         "ultra": 2.0149,
         "enhanced": 1.9295,
         "etfOpen": 1.8799,
-        "etfClose": 1.9007
+        "etfClose": 1.9006
       },
       {
         "date": "2026-12-31",
-        "ultra": 2.0146,
-        "enhanced": 1.9289,
-        "etfOpen": 1.8785,
-        "etfClose": 1.8997
+        "ultra": 2.0132,
+        "enhanced": 1.9278,
+        "etfOpen": 1.8784,
+        "etfClose": 1.8996
       },
       {
         "date": "2026-12-04",
-        "ultra": 2.0146,
-        "enhanced": 1.9289,
-        "etfOpen": 1.8785,
-        "etfClose": 1.8997
+        "ultra": 2.0132,
+        "enhanced": 1.9278,
+        "etfOpen": 1.8784,
+        "etfClose": 1.8996
       }
     ]
   }
