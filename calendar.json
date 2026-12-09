@@ -5838,15 +5838,29 @@
         "date": "2026-12-08",
         "time": "08:30",
         "title": "美国商品和服务贸易",
-        "detail": "U.S. International Trade in Goods and Services, October 2026",
+        "detail": "U.S. International Trade in Goods and Services · October 2026",
         "category": "macro",
         "kind": "growth",
         "impact": 3,
         "status": "confirmed",
-        "source": "bea",
-        "url": "https://www.bea.gov/news/schedule/full",
+        "source": "census",
+        "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
         "officialDate": "2026-12-08",
-        "resultUrl": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+        "resultUrl": "https://www.census.gov/foreign-trade/index.html",
+        "readings": [
+          {
+            "label": "贸易差额月率",
+            "value": 15,
+            "unit": "%",
+            "signed": true
+          },
+          {
+            "label": "前月修正",
+            "value": -0.8,
+            "unit": "%",
+            "signed": true
+          }
+        ]
       },
       {
         "id": "tsy-6w-bill-2026-12-08",
@@ -6142,63 +6156,63 @@
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-08T23:44:07.083Z",
+        "checkedAt": "2026-12-09T00:36:49.357Z",
         "officialUpdate": "2026-12-08",
         "count": 9
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-08T23:44:07.083Z",
+        "checkedAt": "2026-12-09T00:36:49.357Z",
         "officialUpdate": "2026-11-05",
         "count": 9
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-08T23:44:07.083Z",
+        "checkedAt": "2026-12-09T00:36:49.357Z",
         "officialUpdate": "2026-12-07",
         "count": 2
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-08T23:44:07.083Z",
+        "checkedAt": "2026-12-09T00:36:49.357Z",
         "officialUpdate": "2026-12-08",
         "count": 1
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-08T23:44:07.083Z",
+        "checkedAt": "2026-12-09T00:36:49.357Z",
         "officialUpdate": "2026-12-08",
         "count": 2
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-08T23:44:07.083Z",
+        "checkedAt": "2026-12-09T00:36:49.357Z",
         "officialUpdate": "2026-12-07",
         "count": 5
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-08T23:44:07.083Z",
+        "checkedAt": "2026-12-09T00:36:49.357Z",
         "officialUpdate": "2026-11-18",
         "count": 2
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-08T23:44:07.083Z",
+        "checkedAt": "2026-12-09T00:36:49.357Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-08T23:44:07.083Z",
+        "checkedAt": "2026-12-09T00:36:49.357Z",
         "officialUpdate": "2026-11-12",
         "count": 0
       },
@@ -6211,7 +6225,7 @@
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-08T23:44:07.083Z",
+        "checkedAt": "2026-12-09T00:36:49.357Z",
         "count": 0
       },
       {
@@ -6245,7 +6259,7 @@
         ]
       }
     ],
-    "refreshedAt": "2026-12-08T23:44:07.083Z"
+    "refreshedAt": "2026-12-09T00:36:49.357Z"
   },
   "2026-12-14": {
     "week": "2026-12-14",
