@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:32:43.242Z",
+  "generatedAt": "2026-12-10T05:56:34.032Z",
   "curveThrough": "2026-12-09",
   "series": {
     "auction:10y-nominal": {
@@ -1162,6 +1162,83 @@
       "methodology": "中标收益率、投标倍数与一/二/三级获配占比直采 TreasuryDirect 官方拍卖结果；市场反应取财政部日终平价与 TIPS 曲线 T-1 → T 变动。",
       "items": [
         {
+          "date": "2026-12-09",
+          "prevDate": "2026-12-08",
+          "period": "新发 · $75bn",
+          "headline": "4.335% · BTC 2.83× · Dealer 34.8%",
+          "readings": [
+            {
+              "label": "最高贴现率",
+              "valueText": "4.335%",
+              "num": 4.335
+            },
+            {
+              "label": "投标倍数",
+              "valueText": "2.83×",
+              "num": 2.83,
+              "deltaText": "较近5次均值 -0.08×"
+            },
+            {
+              "label": "一级交易商",
+              "valueText": "34.8%",
+              "num": 34.8,
+              "deltaText": "较均值 -2.3pct"
+            },
+            {
+              "label": "间接投标",
+              "valueText": "59.3%",
+              "num": 59.3
+            },
+            {
+              "label": "直接投标",
+              "valueText": "6.0%",
+              "num": 6
+            }
+          ],
+          "prevCurve": [
+            4.37,
+            4.71,
+            4.83,
+            4.81,
+            4.85,
+            4.92,
+            5.01,
+            5.42,
+            5.38
+          ],
+          "curve": [
+            4.38,
+            4.7,
+            4.78,
+            4.74,
+            4.78,
+            4.84,
+            4.92,
+            5.35,
+            5.31
+          ],
+          "shiftsBp": [
+            1,
+            -1,
+            -5,
+            -7,
+            -7,
+            -8,
+            -9,
+            -7,
+            -7
+          ],
+          "real10Bp": -7,
+          "be10Bp": -2,
+          "regimeTag": "超短端平稳",
+          "regimeTone": "mixed",
+          "confounders": [
+            "FOMC 利率决议"
+          ],
+          "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261209_1.pdf",
+          "sourceName": "TreasuryDirect 拍卖结果 PDF"
+        },
+        {
           "date": "2026-12-02",
           "prevDate": "2026-12-01",
           "period": "新发 · $75bn",
@@ -1176,13 +1253,13 @@
               "label": "投标倍数",
               "valueText": "2.90×",
               "num": 2.9,
-              "deltaText": "较近5次均值 -0.10×"
+              "deltaText": "较近5次均值 -0.01×"
             },
             {
               "label": "一级交易商",
               "valueText": "35.2%",
               "num": 35.2,
-              "deltaText": "较均值 -3.5pct"
+              "deltaText": "较均值 -1.9pct"
             },
             {
               "label": "间接投标",
@@ -1251,13 +1328,13 @@
               "label": "投标倍数",
               "valueText": "3.01×",
               "num": 3.01,
-              "deltaText": "较近5次均值 +0.01×"
+              "deltaText": "较近5次均值 +0.10×"
             },
             {
               "label": "一级交易商",
               "valueText": "35.9%",
               "num": 35.9,
-              "deltaText": "较均值 -2.8pct"
+              "deltaText": "较均值 -1.2pct"
             },
             {
               "label": "间接投标",
@@ -1332,13 +1409,13 @@
               "label": "投标倍数",
               "valueText": "3.05×",
               "num": 3.05,
-              "deltaText": "较近5次均值 +0.05×"
+              "deltaText": "较近5次均值 +0.14×"
             },
             {
               "label": "一级交易商",
               "valueText": "37.5%",
               "num": 37.5,
-              "deltaText": "较均值 -1.2pct"
+              "deltaText": "较均值 +0.4pct"
             },
             {
               "label": "间接投标",
@@ -1410,13 +1487,13 @@
               "label": "投标倍数",
               "valueText": "2.78×",
               "num": 2.78,
-              "deltaText": "较近5次均值 -0.22×"
+              "deltaText": "较近5次均值 -0.13×"
             },
             {
               "label": "一级交易商",
               "valueText": "42.3%",
               "num": 42.3,
-              "deltaText": "较均值 +3.6pct"
+              "deltaText": "较均值 +5.2pct"
             },
             {
               "label": "间接投标",
@@ -1471,81 +1548,6 @@
             "30 年期国债拍卖"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261112_3.pdf",
-          "sourceName": "TreasuryDirect 拍卖结果 PDF"
-        },
-        {
-          "date": "2026-11-04",
-          "prevDate": "2026-11-03",
-          "period": "新发 · $75bn",
-          "headline": "4.090% · BTC 3.26× · Dealer 42.5%",
-          "readings": [
-            {
-              "label": "最高贴现率",
-              "valueText": "4.090%",
-              "num": 4.09
-            },
-            {
-              "label": "投标倍数",
-              "valueText": "3.26×",
-              "num": 3.26,
-              "deltaText": "较近5次均值 +0.26×"
-            },
-            {
-              "label": "一级交易商",
-              "valueText": "42.5%",
-              "num": 42.5,
-              "deltaText": "较均值 +3.8pct"
-            },
-            {
-              "label": "间接投标",
-              "valueText": "49.4%",
-              "num": 49.4
-            },
-            {
-              "label": "直接投标",
-              "valueText": "8.1%",
-              "num": 8.1
-            }
-          ],
-          "prevCurve": [
-            4.21,
-            4.4,
-            4.61,
-            4.68,
-            4.74,
-            4.83,
-            4.95,
-            5.35,
-            5.32
-          ],
-          "curve": [
-            4.21,
-            4.39,
-            4.58,
-            4.64,
-            4.69,
-            4.77,
-            4.9,
-            5.3,
-            5.28
-          ],
-          "shiftsBp": [
-            0,
-            -1,
-            -3,
-            -4,
-            -5,
-            -6,
-            -5,
-            -5,
-            -4
-          ],
-          "real10Bp": -1,
-          "be10Bp": -4,
-          "regimeTag": "超短端平稳",
-          "regimeTone": "mixed",
-          "confounders": [],
-          "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261104_1.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
         }
       ]
@@ -9668,6 +9670,71 @@
       "methodology": "决议区间与票委分歧采自美联储官方 FOMC 声明；市场反应取美国财政部官方日终平价与 TIPS 曲线 T-1 → T 变动。",
       "items": [
         {
+          "date": "2026-12-09",
+          "prevDate": "2026-12-08",
+          "period": "含 SEP 点阵图",
+          "headline": "加息 +25bp · 4.00%–4.25%",
+          "readings": [
+            {
+              "label": "利率决策",
+              "valueText": "加息 +25bp",
+              "num": 25
+            },
+            {
+              "label": "目标区间",
+              "valueText": "4.00%–4.25%"
+            },
+            {
+              "label": "SEP 点阵图",
+              "valueText": "有发布"
+            },
+            {
+              "label": "票委表决",
+              "valueText": "全票一致"
+            }
+          ],
+          "prevCurve": [
+            4.37,
+            4.71,
+            4.83,
+            4.81,
+            4.85,
+            4.92,
+            5.01,
+            5.42,
+            5.38
+          ],
+          "curve": [
+            4.38,
+            4.7,
+            4.78,
+            4.74,
+            4.78,
+            4.84,
+            4.92,
+            5.35,
+            5.31
+          ],
+          "shiftsBp": [
+            1,
+            -1,
+            -5,
+            -7,
+            -7,
+            -8,
+            -9,
+            -7,
+            -7
+          ],
+          "real10Bp": -7,
+          "be10Bp": -2,
+          "regimeTag": "牛平 Bull Flat",
+          "regimeTone": "bull",
+          "confounders": [],
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "sourceName": "美联储 FOMC 官方声明"
+        },
+        {
           "date": "2026-10-28",
           "prevDate": "2026-10-27",
           "period": "非点阵图会议",
@@ -9929,73 +9996,6 @@
             "美国零售销售"
           ],
           "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
-          "sourceName": "美联储 FOMC 官方声明"
-        },
-        {
-          "date": "2026-04-29",
-          "prevDate": "2026-04-28",
-          "period": "非点阵图会议",
-          "headline": "维持不变 · 3.50%–3.75%",
-          "readings": [
-            {
-              "label": "利率决策",
-              "valueText": "维持不变",
-              "num": 0
-            },
-            {
-              "label": "目标区间",
-              "valueText": "3.50%–3.75%"
-            },
-            {
-              "label": "SEP 点阵图",
-              "valueText": "无"
-            },
-            {
-              "label": "票委表决",
-              "valueText": "存在反对票"
-            }
-          ],
-          "prevCurve": [
-            3.68,
-            3.71,
-            3.84,
-            3.86,
-            3.97,
-            4.16,
-            4.36,
-            4.92,
-            4.94
-          ],
-          "curve": [
-            3.68,
-            3.75,
-            3.92,
-            3.94,
-            4.05,
-            4.23,
-            4.42,
-            4.97,
-            4.98
-          ],
-          "shiftsBp": [
-            0,
-            4,
-            8,
-            8,
-            8,
-            7,
-            6,
-            5,
-            4
-          ],
-          "real10Bp": 4,
-          "be10Bp": 2,
-          "regimeTag": "熊平 Bear Flat",
-          "regimeTone": "bear",
-          "confounders": [
-            "耐用品订单初值"
-          ],
-          "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
           "sourceName": "美联储 FOMC 官方声明"
         }
       ]
