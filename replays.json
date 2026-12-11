@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:47:01.233Z",
+  "generatedAt": "2026-12-11T08:21:17.440Z",
   "curveThrough": "2026-12-10",
   "series": {
     "auction:10y-nominal": {
@@ -466,7 +466,9 @@
           "be10Bp": -3,
           "regimeTag": "实际平 · BE 收窄",
           "regimeTone": "mixed",
-          "confounders": [],
+          "confounders": [
+            "初请失业金"
+          ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261119_3.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
         },
@@ -1383,6 +1385,7 @@
           "regimeTag": "超短端下行",
           "regimeTone": "bull",
           "confounders": [
+            "初请失业金",
             "美国 GDP",
             "PCE 物价 / 个人收支",
             "耐用品订单初值",
@@ -1541,6 +1544,7 @@
           "regimeTag": "超短端上行",
           "regimeTone": "bear",
           "confounders": [
+            "初请失业金",
             "30 年期国债拍卖"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261112_3.pdf",
@@ -3167,6 +3171,7 @@
           "regimeTag": "窄幅震荡",
           "regimeTone": "mixed",
           "confounders": [
+            "初请失业金",
             "美国 CPI"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261210_3.pdf",
@@ -3243,7 +3248,9 @@
           "be10Bp": 4,
           "regimeTag": "全线熊市上移",
           "regimeTone": "bear",
-          "confounders": [],
+          "confounders": [
+            "初请失业金"
+          ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261112_4.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
         },
@@ -4094,6 +4101,7 @@
           "regimeTag": "超短端下行",
           "regimeTone": "bull",
           "confounders": [
+            "初请失业金",
             "美国 CPI",
             "30 年期国债拍卖"
           ],
@@ -4171,7 +4179,9 @@
           "be10Bp": -3,
           "regimeTag": "超短端平稳",
           "regimeTone": "mixed",
-          "confounders": [],
+          "confounders": [
+            "初请失业金"
+          ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261203_1.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
         },
@@ -4247,6 +4257,7 @@
           "regimeTag": "超短端下行",
           "regimeTone": "bull",
           "confounders": [
+            "初请失业金",
             "美国 GDP",
             "PCE 物价 / 个人收支",
             "耐用品订单初值",
@@ -4327,6 +4338,7 @@
           "regimeTag": "超短端平稳",
           "regimeTone": "mixed",
           "confounders": [
+            "初请失业金",
             "10 年期 TIPS 拍卖"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261119_1.pdf",
@@ -4404,6 +4416,7 @@
           "regimeTag": "超短端上行",
           "regimeTone": "bear",
           "confounders": [
+            "初请失业金",
             "30 年期国债拍卖"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261112_2.pdf",
@@ -5267,7 +5280,9 @@
           "be10Bp": -5,
           "regimeTag": "实际与 BE 同降",
           "regimeTone": "bull",
-          "confounders": [],
+          "confounders": [
+            "初请失业金"
+          ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261022_4.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
         },
@@ -5965,6 +5980,7 @@
           "regimeTag": "牛平 Bull Flat",
           "regimeTone": "bull",
           "confounders": [
+            "初请失业金",
             "美国 GDP",
             "PCE 物价 / 个人收支",
             "耐用品订单初值"
@@ -6044,6 +6060,7 @@
           "regimeTag": "全线牛市下行",
           "regimeTone": "bull",
           "confounders": [
+            "初请失业金",
             "美国 GDP",
             "PCE 物价 / 个人收支"
           ],
@@ -6354,6 +6371,7 @@
           "regimeTag": "超短端下行",
           "regimeTone": "bull",
           "confounders": [
+            "初请失业金",
             "美国 CPI",
             "30 年期国债拍卖"
           ],
@@ -6431,7 +6449,9 @@
           "be10Bp": -3,
           "regimeTag": "超短端平稳",
           "regimeTone": "mixed",
-          "confounders": [],
+          "confounders": [
+            "初请失业金"
+          ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261203_2.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
         },
@@ -6507,6 +6527,7 @@
           "regimeTag": "超短端下行",
           "regimeTone": "bull",
           "confounders": [
+            "初请失业金",
             "美国 GDP",
             "PCE 物价 / 个人收支",
             "耐用品订单初值",
@@ -6587,6 +6608,7 @@
           "regimeTag": "超短端平稳",
           "regimeTone": "mixed",
           "confounders": [
+            "初请失业金",
             "10 年期 TIPS 拍卖"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261119_2.pdf",
@@ -6664,6 +6686,7 @@
           "regimeTag": "超短端上行",
           "regimeTone": "bear",
           "confounders": [
+            "初请失业金",
             "30 年期国债拍卖"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261112_1.pdf",
@@ -6798,6 +6821,70 @@
           "sourceName": "DOL / ALFRED 原始口径"
         },
         {
+          "date": "2026-11-25",
+          "prevDate": "2026-11-24",
+          "period": "截至 11-21 周",
+          "headline": "初请 189k (-13k)",
+          "readings": [
+            {
+              "label": "初请失业金",
+              "valueText": "189 千人",
+              "num": 189,
+              "deltaText": "较前周 -13千"
+            },
+            {
+              "label": "续请失业金",
+              "valueText": "1697 千人",
+              "num": 1697
+            }
+          ],
+          "prevCurve": [
+            4.36,
+            4.59,
+            4.63,
+            4.67,
+            4.69,
+            4.79,
+            4.91,
+            5.33,
+            5.3
+          ],
+          "curve": [
+            4.34,
+            4.56,
+            4.61,
+            4.64,
+            4.65,
+            4.74,
+            4.85,
+            5.28,
+            5.24
+          ],
+          "shiftsBp": [
+            -2,
+            -3,
+            -2,
+            -3,
+            -4,
+            -5,
+            -6,
+            -5,
+            -6
+          ],
+          "real10Bp": -6,
+          "be10Bp": 0,
+          "regimeTag": "牛平 Bull Flat",
+          "regimeTone": "bull",
+          "confounders": [
+            "美国 GDP",
+            "PCE 物价 / 个人收支",
+            "耐用品订单初值",
+            "7 年期国债拍卖"
+          ],
+          "sourceUrl": "https://www.dol.gov/ui/data.pdf",
+          "sourceName": "DOL / ALFRED 原始口径"
+        },
+        {
           "date": "2026-11-19",
           "prevDate": "2026-11-18",
           "period": "截至 11-14 周",
@@ -6918,67 +7005,6 @@
           ],
           "sourceUrl": "https://www.dol.gov/ui/data.pdf",
           "sourceName": "DOL / ALFRED 原始口径"
-        },
-        {
-          "date": "2026-11-05",
-          "prevDate": "2026-11-04",
-          "period": "截至 10-31 周",
-          "headline": "初请 189k (-6k)",
-          "readings": [
-            {
-              "label": "初请失业金",
-              "valueText": "189 千人",
-              "num": 189,
-              "deltaText": "较前周 -6千"
-            },
-            {
-              "label": "续请失业金",
-              "valueText": "1718 千人",
-              "num": 1718
-            }
-          ],
-          "prevCurve": [
-            4.21,
-            4.39,
-            4.58,
-            4.64,
-            4.69,
-            4.77,
-            4.9,
-            5.3,
-            5.28
-          ],
-          "curve": [
-            4.17,
-            4.28,
-            4.46,
-            4.53,
-            4.59,
-            4.7,
-            4.84,
-            5.27,
-            5.25
-          ],
-          "shiftsBp": [
-            -4,
-            -11,
-            -12,
-            -11,
-            -10,
-            -7,
-            -6,
-            -3,
-            -3
-          ],
-          "real10Bp": -4,
-          "be10Bp": -2,
-          "regimeTag": "牛陡 Bull Steep",
-          "regimeTone": "bull",
-          "confounders": [
-            "生产率与 ULC 初值"
-          ],
-          "sourceUrl": "https://www.dol.gov/ui/data.pdf",
-          "sourceName": "DOL / ALFRED 原始口径"
         }
       ]
     },
@@ -7058,6 +7084,7 @@
           "regimeTag": "窄幅震荡",
           "regimeTone": "mixed",
           "confounders": [
+            "初请失业金",
             "30 年期国债拍卖"
           ],
           "sourceUrl": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
@@ -7415,6 +7442,7 @@
           "regimeTag": "牛平 Bull Flat",
           "regimeTone": "bull",
           "confounders": [
+            "初请失业金",
             "美国 GDP",
             "PCE 物价 / 个人收支",
             "7 年期国债拍卖"
@@ -8061,6 +8089,7 @@
           "regimeTag": "牛平 Bull Flat",
           "regimeTone": "bull",
           "confounders": [
+            "初请失业金",
             "PCE 物价 / 个人收支",
             "耐用品订单初值",
             "7 年期国债拍卖"
@@ -8129,6 +8158,7 @@
           "regimeTag": "全线牛市下行",
           "regimeTone": "bull",
           "confounders": [
+            "初请失业金",
             "PCE 物价 / 个人收支",
             "7 年期国债拍卖"
           ],
@@ -9407,6 +9437,7 @@
           "regimeTag": "牛平 Bull Flat",
           "regimeTone": "bull",
           "confounders": [
+            "初请失业金",
             "美国 GDP",
             "耐用品订单初值",
             "7 年期国债拍卖"
@@ -9485,6 +9516,7 @@
           "regimeTag": "全线牛市下行",
           "regimeTone": "bull",
           "confounders": [
+            "初请失业金",
             "美国 GDP",
             "7 年期国债拍卖"
           ],
@@ -10533,7 +10565,9 @@
           "be10Bp": -2,
           "regimeTag": "牛陡 Bull Steep",
           "regimeTone": "bull",
-          "confounders": [],
+          "confounders": [
+            "初请失业金"
+          ],
           "sourceUrl": "https://www.bls.gov/news.release/archives/prod2_11052026.htm",
           "sourceName": "BLS 官方发布原文"
         },
