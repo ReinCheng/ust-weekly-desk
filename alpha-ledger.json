@@ -3133,7 +3133,7 @@
             "leg": "TU",
             "lots": 0,
             "entrySettle": 102.011719,
-            "exitSettle": 102.050781,
+            "exitSettle": 102.035156,
             "exitDate": "2026-12-11",
             "pnlUsd": 0.0
           },
@@ -3142,7 +3142,7 @@
             "leg": "FV",
             "lots": 0,
             "entrySettle": 104.71875,
-            "exitSettle": 104.90625,
+            "exitSettle": 104.875,
             "exitDate": "2026-12-11",
             "pnlUsd": 0.0
           },
@@ -3151,7 +3151,7 @@
             "leg": "UXY",
             "lots": 0,
             "entrySettle": 108.296875,
-            "exitSettle": 108.703125,
+            "exitSettle": 108.671875,
             "exitDate": "2026-12-11",
             "pnlUsd": 0.0
           },
@@ -3160,7 +3160,7 @@
             "leg": "WN",
             "lots": 0,
             "entrySettle": 109.4375,
-            "exitSettle": 109.84375,
+            "exitSettle": 110.03125,
             "exitDate": "2026-12-11",
             "pnlUsd": 0.0
           }
@@ -3352,7 +3352,7 @@
             "leg": "TU",
             "lots": 0,
             "entrySettle": 102.011719,
-            "exitSettle": 102.050781,
+            "exitSettle": 102.035156,
             "exitDate": "2026-12-11",
             "pnlUsd": 0.0
           },
@@ -3361,7 +3361,7 @@
             "leg": "FV",
             "lots": 0,
             "entrySettle": 104.71875,
-            "exitSettle": 104.90625,
+            "exitSettle": 104.875,
             "exitDate": "2026-12-11",
             "pnlUsd": 0.0
           },
@@ -3370,7 +3370,7 @@
             "leg": "TY",
             "lots": 0,
             "entrySettle": 106.578125,
-            "exitSettle": 106.8125,
+            "exitSettle": 106.84375,
             "exitDate": "2026-12-11",
             "pnlUsd": 0.0
           },
@@ -3379,7 +3379,7 @@
             "leg": "WN",
             "lots": 0,
             "entrySettle": 109.4375,
-            "exitSettle": 109.84375,
+            "exitSettle": 110.03125,
             "exitDate": "2026-12-11",
             "pnlUsd": 0.0
           }
@@ -4071,5 +4071,5 @@
       "settlement": null
     }
   ],
-  "updatedAtUtc": "2026-12-12T03:31:46.826985+00:00"
+  "updatedAtUtc": "2026-12-12T11:17:03.725240+00:00"
 }
