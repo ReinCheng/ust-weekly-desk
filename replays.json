@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:05:12.301Z",
+  "generatedAt": "2026-12-12T07:06:23.348Z",
   "curveThrough": "2026-12-11",
   "series": {
     "auction:10y-nominal": {
@@ -6700,68 +6700,6 @@
       "methodology": "每周初请/续请均经 ALFRED 发布当日快照核验（严格剔除事后修正）；市场反应取美国财政部官方日终平价与 TIPS 曲线 T-1 → T 变动。",
       "items": [
         {
-          "date": "2026-12-10",
-          "prevDate": "2026-12-09",
-          "period": "截至 12-05 周",
-          "headline": "初请 193k (+12k)",
-          "readings": [
-            {
-              "label": "初请失业金",
-              "valueText": "193 千人",
-              "num": 193,
-              "deltaText": "较前周 +12千"
-            },
-            {
-              "label": "续请失业金",
-              "valueText": "1661 千人",
-              "num": 1661
-            }
-          ],
-          "prevCurve": [
-            4.38,
-            4.7,
-            4.78,
-            4.74,
-            4.78,
-            4.84,
-            4.92,
-            5.35,
-            5.31
-          ],
-          "curve": [
-            4.36,
-            4.7,
-            4.78,
-            4.75,
-            4.78,
-            4.84,
-            4.93,
-            5.35,
-            5.3
-          ],
-          "shiftsBp": [
-            -2,
-            0,
-            0,
-            1,
-            0,
-            0,
-            1,
-            0,
-            -1
-          ],
-          "real10Bp": -1,
-          "be10Bp": 2,
-          "regimeTag": "窄幅震荡",
-          "regimeTone": "mixed",
-          "confounders": [
-            "美国 CPI",
-            "30 年期国债拍卖"
-          ],
-          "sourceUrl": "https://www.dol.gov/ui/data.pdf",
-          "sourceName": "DOL / ALFRED 原始口径"
-        },
-        {
           "date": "2026-12-03",
           "prevDate": "2026-12-02",
           "period": "截至 11-28 周",
@@ -7002,6 +6940,67 @@
           "regimeTone": "bear",
           "confounders": [
             "30 年期国债拍卖"
+          ],
+          "sourceUrl": "https://www.dol.gov/ui/data.pdf",
+          "sourceName": "DOL / ALFRED 原始口径"
+        },
+        {
+          "date": "2026-11-05",
+          "prevDate": "2026-11-04",
+          "period": "截至 10-31 周",
+          "headline": "初请 189k (-6k)",
+          "readings": [
+            {
+              "label": "初请失业金",
+              "valueText": "189 千人",
+              "num": 189,
+              "deltaText": "较前周 -6千"
+            },
+            {
+              "label": "续请失业金",
+              "valueText": "1718 千人",
+              "num": 1718
+            }
+          ],
+          "prevCurve": [
+            4.21,
+            4.39,
+            4.58,
+            4.64,
+            4.69,
+            4.77,
+            4.9,
+            5.3,
+            5.28
+          ],
+          "curve": [
+            4.17,
+            4.28,
+            4.46,
+            4.53,
+            4.59,
+            4.7,
+            4.84,
+            5.27,
+            5.25
+          ],
+          "shiftsBp": [
+            -4,
+            -11,
+            -12,
+            -11,
+            -10,
+            -7,
+            -6,
+            -3,
+            -3
+          ],
+          "real10Bp": -4,
+          "be10Bp": -2,
+          "regimeTag": "牛陡 Bull Steep",
+          "regimeTone": "bull",
+          "confounders": [
+            "生产率与 ULC 初值"
           ],
           "sourceUrl": "https://www.dol.gov/ui/data.pdf",
           "sourceName": "DOL / ALFRED 原始口径"
@@ -7464,8 +7463,7 @@
             {
               "label": "核心资本品订单",
               "valueText": "+0.5%",
-              "num": 0.5,
-              "deltaText": "较前次 -1.1pct"
+              "num": 0.5
             }
           ],
           "prevCurve": [
@@ -7505,185 +7503,6 @@
           "be10Bp": 1,
           "regimeTag": "窄幅震荡",
           "regimeTone": "mixed",
-          "confounders": [],
-          "sourceUrl": "https://www.census.gov/manufacturing/m3/index.html",
-          "sourceName": "Census / ALFRED 原始口径"
-        },
-        {
-          "date": "2026-09-25",
-          "prevDate": "2026-09-24",
-          "period": "2026年8月",
-          "headline": "耐用品 0.0% · 核心资本品 +1.6%",
-          "readings": [
-            {
-              "label": "耐用品订单月率",
-              "valueText": "0.0%",
-              "num": 0
-            },
-            {
-              "label": "核心资本品订单",
-              "valueText": "+1.6%",
-              "num": 1.6,
-              "deltaText": "较前次 +1.4pct"
-            }
-          ],
-          "prevCurve": [
-            4.24,
-            4.51,
-            4.87,
-            4.99,
-            5.03,
-            5.1,
-            5.18,
-            5.53,
-            5.47
-          ],
-          "curve": [
-            4.24,
-            4.5,
-            4.81,
-            4.94,
-            4.98,
-            5.06,
-            5.17,
-            5.54,
-            5.49
-          ],
-          "shiftsBp": [
-            0,
-            -1,
-            -6,
-            -5,
-            -5,
-            -4,
-            -1,
-            1,
-            2
-          ],
-          "real10Bp": -2,
-          "be10Bp": 1,
-          "regimeTag": "曲线扭曲走陡",
-          "regimeTone": "mixed",
-          "confounders": [],
-          "sourceUrl": "https://www.census.gov/manufacturing/m3/index.html",
-          "sourceName": "Census / ALFRED 原始口径"
-        },
-        {
-          "date": "2026-08-26",
-          "prevDate": "2026-08-25",
-          "period": "2026年7月",
-          "headline": "耐用品 +1.1% · 核心资本品 +0.2%",
-          "readings": [
-            {
-              "label": "耐用品订单月率",
-              "valueText": "+1.1%",
-              "num": 1.1
-            },
-            {
-              "label": "核心资本品订单",
-              "valueText": "+0.2%",
-              "num": 0.2,
-              "deltaText": "较前次 -0.7pct"
-            }
-          ],
-          "prevCurve": [
-            3.86,
-            4.01,
-            4.17,
-            4.25,
-            4.35,
-            4.48,
-            4.64,
-            5.16,
-            5.17
-          ],
-          "curve": [
-            3.85,
-            4.02,
-            4.19,
-            4.29,
-            4.37,
-            4.51,
-            4.66,
-            5.17,
-            5.18
-          ],
-          "shiftsBp": [
-            -1,
-            1,
-            2,
-            4,
-            2,
-            3,
-            2,
-            1,
-            1
-          ],
-          "real10Bp": 2,
-          "be10Bp": 0,
-          "regimeTag": "窄幅震荡",
-          "regimeTone": "mixed",
-          "confounders": [
-            "美国 GDP",
-            "PCE 物价 / 个人收支"
-          ],
-          "sourceUrl": "https://www.census.gov/manufacturing/m3/index.html",
-          "sourceName": "Census / ALFRED 原始口径"
-        },
-        {
-          "date": "2026-07-27",
-          "prevDate": "2026-07-24",
-          "period": "2026年6月",
-          "headline": "耐用品 +0.3% · 核心资本品 +0.9%",
-          "readings": [
-            {
-              "label": "耐用品订单月率",
-              "valueText": "+0.3%",
-              "num": 0.3
-            },
-            {
-              "label": "核心资本品订单",
-              "valueText": "+0.9%",
-              "num": 0.9
-            }
-          ],
-          "prevCurve": [
-            3.96,
-            4.14,
-            4.33,
-            4.36,
-            4.43,
-            4.55,
-            4.69,
-            5.18,
-            5.16
-          ],
-          "curve": [
-            3.96,
-            4.14,
-            4.31,
-            4.35,
-            4.4,
-            4.52,
-            4.65,
-            5.15,
-            5.12
-          ],
-          "shiftsBp": [
-            0,
-            0,
-            -2,
-            -1,
-            -3,
-            -3,
-            -4,
-            -3,
-            -4
-          ],
-          "real10Bp": 1,
-          "be10Bp": -5,
-          "regimeTag": "牛平 Bull Flat",
-          "regimeTone": "bull",
           "confounders": [],
           "sourceUrl": "https://www.census.gov/manufacturing/m3/index.html",
           "sourceName": "Census / ALFRED 原始口径"
@@ -10746,336 +10565,6 @@
           "confounders": [],
           "sourceUrl": "https://www.bls.gov/news.release/archives/prod2_06042026.htm",
           "sourceName": "BLS 官方发布原文"
-        }
-      ]
-    },
-    "retail": {
-      "key": "retail",
-      "name": "美国零售销售",
-      "methodology": "月率基于圣路易斯联储 ALFRED 发布当日原始快照（vintage_date = 发布日）计算，杜绝事后修订偏差；反应取财政部日终曲线 T-1 → T。",
-      "items": [
-        {
-          "date": "2026-11-17",
-          "prevDate": "2026-11-16",
-          "period": "2026年10月",
-          "headline": "整体零售 +0.2% · 剔除汽车 +0.6%",
-          "readings": [
-            {
-              "label": "整体零售月率",
-              "valueText": "+0.2%",
-              "num": 0.2,
-              "deltaText": "较前次 -0.6pct"
-            },
-            {
-              "label": "剔除汽车月率",
-              "valueText": "+0.6%",
-              "num": 0.6
-            },
-            {
-              "label": "餐饮服务月率",
-              "valueText": "+0.2%",
-              "num": 0.2
-            }
-          ],
-          "prevCurve": [
-            4.34,
-            4.62,
-            4.83,
-            4.87,
-            4.93,
-            5.01,
-            5.12,
-            5.51,
-            5.46
-          ],
-          "curve": [
-            4.33,
-            4.6,
-            4.8,
-            4.84,
-            4.9,
-            4.99,
-            5.1,
-            5.5,
-            5.46
-          ],
-          "shiftsBp": [
-            -1,
-            -2,
-            -3,
-            -3,
-            -3,
-            -2,
-            -2,
-            -1,
-            0
-          ],
-          "real10Bp": -3,
-          "be10Bp": 1,
-          "regimeTag": "全线牛市下行",
-          "regimeTone": "bull",
-          "confounders": [],
-          "sourceUrl": "https://www.census.gov/retail/index.html",
-          "sourceName": "Census / ALFRED 原始口径"
-        },
-        {
-          "date": "2026-10-15",
-          "prevDate": "2026-10-14",
-          "period": "2026年9月",
-          "headline": "整体零售 +0.8% · 剔除汽车 +0.9%",
-          "readings": [
-            {
-              "label": "整体零售月率",
-              "valueText": "+0.8%",
-              "num": 0.8,
-              "deltaText": "较前次 -0.4pct"
-            },
-            {
-              "label": "剔除汽车月率",
-              "valueText": "+0.9%",
-              "num": 0.9
-            },
-            {
-              "label": "餐饮服务月率",
-              "valueText": "+1.1%",
-              "num": 1.1
-            }
-          ],
-          "prevCurve": [
-            4.28,
-            4.53,
-            4.82,
-            4.92,
-            5,
-            5.09,
-            5.19,
-            5.57,
-            5.52
-          ],
-          "curve": [
-            4.28,
-            4.49,
-            4.77,
-            4.85,
-            4.91,
-            5,
-            5.1,
-            5.48,
-            5.43
-          ],
-          "shiftsBp": [
-            0,
-            -4,
-            -5,
-            -7,
-            -9,
-            -9,
-            -9,
-            -9,
-            -9
-          ],
-          "real10Bp": -6,
-          "be10Bp": -3,
-          "regimeTag": "牛平 Bull Flat",
-          "regimeTone": "bull",
-          "confounders": [
-            "美国 PPI"
-          ],
-          "sourceUrl": "https://www.census.gov/retail/index.html",
-          "sourceName": "Census / ALFRED 原始口径"
-        },
-        {
-          "date": "2026-09-16",
-          "prevDate": "2026-09-15",
-          "period": "2026年8月",
-          "headline": "整体零售 +1.2% · 剔除汽车 +1.4%",
-          "readings": [
-            {
-              "label": "整体零售月率",
-              "valueText": "+1.2%",
-              "num": 1.2,
-              "deltaText": "较前次 +1.8pct"
-            },
-            {
-              "label": "剔除汽车月率",
-              "valueText": "+1.4%",
-              "num": 1.4
-            },
-            {
-              "label": "餐饮服务月率",
-              "valueText": "+1.2%",
-              "num": 1.2
-            }
-          ],
-          "prevCurve": [
-            4.11,
-            4.39,
-            4.67,
-            4.76,
-            4.83,
-            4.91,
-            5,
-            5.4,
-            5.36
-          ],
-          "curve": [
-            4.14,
-            4.45,
-            4.74,
-            4.82,
-            4.86,
-            4.94,
-            5.01,
-            5.39,
-            5.35
-          ],
-          "shiftsBp": [
-            3,
-            6,
-            7,
-            6,
-            3,
-            3,
-            1,
-            -1,
-            -1
-          ],
-          "real10Bp": 6,
-          "be10Bp": -5,
-          "regimeTag": "曲线扭曲趋平",
-          "regimeTone": "mixed",
-          "confounders": [
-            "FOMC 利率决议"
-          ],
-          "sourceUrl": "https://www.census.gov/retail/index.html",
-          "sourceName": "Census / ALFRED 原始口径"
-        },
-        {
-          "date": "2026-08-14",
-          "prevDate": "2026-08-13",
-          "period": "2026年7月",
-          "headline": "整体零售 -0.6% · 剔除汽车 -0.3%",
-          "readings": [
-            {
-              "label": "整体零售月率",
-              "valueText": "-0.6%",
-              "num": -0.6,
-              "deltaText": "较前次 -0.8pct"
-            },
-            {
-              "label": "剔除汽车月率",
-              "valueText": "-0.3%",
-              "num": -0.3
-            },
-            {
-              "label": "餐饮服务月率",
-              "valueText": "+0.5%",
-              "num": 0.5
-            }
-          ],
-          "prevCurve": [
-            3.87,
-            3.97,
-            4.15,
-            4.2,
-            4.32,
-            4.47,
-            4.63,
-            5.2,
-            5.21
-          ],
-          "curve": [
-            3.86,
-            3.98,
-            4.17,
-            4.24,
-            4.36,
-            4.51,
-            4.68,
-            5.25,
-            5.25
-          ],
-          "shiftsBp": [
-            -1,
-            1,
-            2,
-            4,
-            4,
-            4,
-            5,
-            5,
-            4
-          ],
-          "real10Bp": 2,
-          "be10Bp": 3,
-          "regimeTag": "熊陡 Bear Steep",
-          "regimeTone": "bear",
-          "confounders": [],
-          "sourceUrl": "https://www.census.gov/retail/index.html",
-          "sourceName": "Census / ALFRED 原始口径"
-        },
-        {
-          "date": "2026-07-16",
-          "prevDate": "2026-07-15",
-          "period": "2026年6月",
-          "headline": "整体零售 +0.2% · 剔除汽车 -0.2%",
-          "readings": [
-            {
-              "label": "整体零售月率",
-              "valueText": "+0.2%",
-              "num": 0.2
-            },
-            {
-              "label": "剔除汽车月率",
-              "valueText": "-0.2%",
-              "num": -0.2
-            },
-            {
-              "label": "餐饮服务月率",
-              "valueText": "+0.1%",
-              "num": 0.1
-            }
-          ],
-          "prevCurve": [
-            3.83,
-            3.97,
-            4.13,
-            4.18,
-            4.26,
-            4.39,
-            4.55,
-            5.07,
-            5.08
-          ],
-          "curve": [
-            3.84,
-            3.99,
-            4.16,
-            4.2,
-            4.28,
-            4.41,
-            4.57,
-            5.09,
-            5.09
-          ],
-          "shiftsBp": [
-            1,
-            2,
-            3,
-            2,
-            2,
-            2,
-            2,
-            2,
-            1
-          ],
-          "real10Bp": 3,
-          "be10Bp": -1,
-          "regimeTag": "全线熊市上移",
-          "regimeTone": "bear",
-          "confounders": [],
-          "sourceUrl": "https://www.census.gov/retail/index.html",
-          "sourceName": "Census / ALFRED 原始口径"
         }
       ]
     }
