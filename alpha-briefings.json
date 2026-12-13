@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0_cloud_daily_briefings",
-  "updatedAtUtc": "2026-12-12T11:17:06.677326+00:00",
+  "updatedAtUtc": "2026-12-13T02:07:55.078611+00:00",
   "totalCatalogIdeas": 12,
   "latestAsOfDate": "2026-12-11",
   "entries": [
@@ -8,7 +8,7 @@
       "asOfDate": "2026-12-11",
       "execDate": "2026-12-14",
       "valuationEndDate": "2026-12-15",
-      "generatedAtUtc": "2026-12-12T11:17:06.677241+00:00",
+      "generatedAtUtc": "2026-12-13T02:07:55.078538+00:00",
       "g1AllPassed": true,
       "g1Count": "4/4",
       "marketSnapshot": {
