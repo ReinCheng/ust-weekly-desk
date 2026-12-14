@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:36:14.284Z",
+  "generatedAt": "2026-12-14T10:41:28.987Z",
   "curveThrough": "2026-12-11",
   "series": {
     "auction:10y-nominal": {
@@ -10822,23 +10822,13 @@
           "date": "2026-10-15",
           "prevDate": "2026-10-14",
           "period": "2026年9月",
-          "headline": "整体零售 +0.8% · 剔除汽车 +0.9%",
+          "headline": "整体零售 +0.8%",
           "readings": [
             {
               "label": "整体零售月率",
               "valueText": "+0.8%",
               "num": 0.8,
-              "deltaText": "较前次 -0.4pct"
-            },
-            {
-              "label": "剔除汽车月率",
-              "valueText": "+0.9%",
-              "num": 0.9
-            },
-            {
-              "label": "餐饮服务月率",
-              "valueText": "+1.1%",
-              "num": 1.1
+              "deltaText": "较前次 +1.4pct"
             }
           ],
           "prevCurve": [
@@ -10880,72 +10870,6 @@
           "regimeTone": "bull",
           "confounders": [
             "美国 PPI"
-          ],
-          "sourceUrl": "https://www.census.gov/retail/index.html",
-          "sourceName": "Census / ALFRED 原始口径"
-        },
-        {
-          "date": "2026-09-16",
-          "prevDate": "2026-09-15",
-          "period": "2026年8月",
-          "headline": "整体零售 +1.2% · 剔除汽车 +1.4%",
-          "readings": [
-            {
-              "label": "整体零售月率",
-              "valueText": "+1.2%",
-              "num": 1.2,
-              "deltaText": "较前次 +1.8pct"
-            },
-            {
-              "label": "剔除汽车月率",
-              "valueText": "+1.4%",
-              "num": 1.4
-            },
-            {
-              "label": "餐饮服务月率",
-              "valueText": "+1.2%",
-              "num": 1.2
-            }
-          ],
-          "prevCurve": [
-            4.11,
-            4.39,
-            4.67,
-            4.76,
-            4.83,
-            4.91,
-            5,
-            5.4,
-            5.36
-          ],
-          "curve": [
-            4.14,
-            4.45,
-            4.74,
-            4.82,
-            4.86,
-            4.94,
-            5.01,
-            5.39,
-            5.35
-          ],
-          "shiftsBp": [
-            3,
-            6,
-            7,
-            6,
-            3,
-            3,
-            1,
-            -1,
-            -1
-          ],
-          "real10Bp": 6,
-          "be10Bp": -5,
-          "regimeTag": "曲线扭曲趋平",
-          "regimeTone": "mixed",
-          "confounders": [
-            "FOMC 利率决议"
           ],
           "sourceUrl": "https://www.census.gov/retail/index.html",
           "sourceName": "Census / ALFRED 原始口径"
