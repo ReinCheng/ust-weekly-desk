@@ -3992,8 +3992,38 @@
       },
       "netDv01Usd": 0.0,
       "grossDv01Usd": 0.0,
-      "status": "IN_SESSION",
-      "settlement": null
+      "status": "SETTLED_VERIFIED",
+      "settlement": {
+        "settledAtUtc": "2026-12-15T15:31:12.453729+00:00",
+        "cmeGrossUsd": 0.0,
+        "cmeCostUsd": 0.0,
+        "cmeNetUsd": 0.0,
+        "cmeNetPct": 0.0,
+        "etfOpenNetUsd": null,
+        "etfOpenNetPct": null,
+        "etfCloseNetUsd": null,
+        "etfCloseNetPct": null,
+        "legs": [
+          {
+            "symbol": "ZFZ26.CBT",
+            "leg": "FV",
+            "lots": 0,
+            "entrySettle": 105.007812,
+            "exitSettle": 105.03125,
+            "exitDate": "2026-12-15",
+            "pnlUsd": 0.0
+          },
+          {
+            "symbol": "UBZ26.CBT",
+            "leg": "WN",
+            "lots": 0,
+            "entrySettle": 110.5,
+            "exitSettle": 110.21875,
+            "exitDate": "2026-12-15",
+            "pnlUsd": -0.0
+          }
+        ]
+      }
     },
     {
       "mode": "enhanced",
@@ -4176,11 +4206,29 @@
         "etfCloseNetPct": null,
         "legs": [
           {
+            "symbol": "ZFZ26.CBT",
+            "leg": "FV",
+            "lots": 0,
+            "entrySettle": 105.007812,
+            "exitSettle": 105.03125,
+            "exitDate": "2026-12-15",
+            "pnlUsd": 0.0
+          },
+          {
             "symbol": "ZNZ26.CBT",
             "leg": "TY",
             "lots": 0,
             "entrySettle": 107.015625,
-            "exitSettle": 106.96875,
+            "exitSettle": 107.0625,
+            "exitDate": "2026-12-15",
+            "pnlUsd": 0.0
+          },
+          {
+            "symbol": "UBZ26.CBT",
+            "leg": "WN",
+            "lots": 0,
+            "entrySettle": 110.5,
+            "exitSettle": 110.21875,
             "exitDate": "2026-12-15",
             "pnlUsd": -0.0
           }
@@ -4530,5 +4578,5 @@
       "settlement": null
     }
   ],
-  "updatedAtUtc": "2026-12-15T07:48:56.850463+00:00"
+  "updatedAtUtc": "2026-12-15T15:31:12.455299+00:00"
 }
