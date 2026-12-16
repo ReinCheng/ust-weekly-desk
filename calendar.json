@@ -6345,76 +6345,77 @@
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:06.590Z",
+        "checkedAt": "2026-12-16T07:26:55.541Z",
         "officialUpdate": "2026-12-10",
         "count": 9
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:06.590Z",
+        "checkedAt": "2026-12-16T07:26:55.541Z",
         "officialUpdate": "2026-11-05",
         "count": 9
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:06.590Z",
+        "checkedAt": "2026-12-16T07:26:55.541Z",
         "officialUpdate": "2026-12-07",
         "count": 2
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:06.590Z",
+        "checkedAt": "2026-12-16T07:26:55.541Z",
         "officialUpdate": "2026-12-16",
         "count": 1
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:06.590Z",
+        "checkedAt": "2026-12-16T07:26:55.541Z",
         "officialUpdate": "2026-12-15",
         "count": 2
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:06.590Z",
+        "checkedAt": "2026-12-16T07:26:55.541Z",
         "officialUpdate": "2026-12-14",
         "count": 5
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:06.590Z",
+        "checkedAt": "2026-12-16T07:26:55.541Z",
         "officialUpdate": "2026-12-10",
         "count": 2
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:06.590Z",
+        "checkedAt": "2026-12-16T07:26:55.541Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:06.590Z",
+        "checkedAt": "2026-12-16T07:26:55.541Z",
         "officialUpdate": "2026-11-12",
         "count": 0
       },
       {
         "id": "nyse",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:06.590Z",
+        "checkedAt": "2026-12-16T07:26:55.541Z",
+        "officialUpdate": "2026-12-15",
         "count": 0
       },
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:06.590Z",
+        "checkedAt": "2026-12-16T07:26:55.541Z",
         "count": 0
       },
       {
@@ -6448,7 +6449,7 @@
         ]
       }
     ],
-    "refreshedAt": "2026-12-16T06:05:06.590Z"
+    "refreshedAt": "2026-12-16T07:26:55.541Z"
   },
   "2026-12-14": {
     "week": "2026-12-14",
@@ -6829,76 +6830,77 @@
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.235Z",
+        "checkedAt": "2026-12-16T07:26:56.400Z",
         "officialUpdate": "2026-12-15",
         "count": 6
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.235Z",
+        "checkedAt": "2026-12-16T07:26:56.400Z",
         "officialUpdate": "2026-11-05",
         "count": 6
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.235Z",
+        "checkedAt": "2026-12-16T07:26:56.400Z",
         "officialUpdate": "2026-12-07",
         "count": 3
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.235Z",
+        "checkedAt": "2026-12-16T07:26:56.400Z",
         "officialUpdate": "2026-12-16",
         "count": 0
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.235Z",
+        "checkedAt": "2026-12-16T07:26:56.400Z",
         "officialUpdate": "2026-12-15",
         "count": 3
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.235Z",
+        "checkedAt": "2026-12-16T07:26:56.400Z",
         "officialUpdate": "2026-12-14",
         "count": 4
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.235Z",
+        "checkedAt": "2026-12-16T07:26:56.400Z",
         "officialUpdate": "2026-12-10",
         "count": 0
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.235Z",
+        "checkedAt": "2026-12-16T07:26:56.400Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.235Z",
+        "checkedAt": "2026-12-16T07:26:56.400Z",
         "officialUpdate": "2026-11-12",
         "count": 0
       },
       {
         "id": "nyse",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.235Z",
+        "checkedAt": "2026-12-16T07:26:56.400Z",
+        "officialUpdate": "2026-12-15",
         "count": 0
       },
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.235Z",
+        "checkedAt": "2026-12-16T07:26:56.400Z",
         "count": 0
       },
       {
@@ -6910,7 +6912,7 @@
       }
     ],
     "curve": [],
-    "refreshedAt": "2026-12-16T06:05:07.235Z"
+    "refreshedAt": "2026-12-16T07:26:56.400Z"
   },
   "2026-12-21": {
     "week": "2026-12-21",
@@ -7121,7 +7123,8 @@
         "impact": 2,
         "status": "confirmed",
         "source": "nyse",
-        "url": "https://www.nyse.com/trade/hours-calendars"
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "officialDate": "2026-12-15"
       },
       {
         "id": "cme-globex-2026-12-24-1315-closed",
@@ -7203,81 +7206,83 @@
         "impact": 2,
         "status": "confirmed",
         "source": "nyse",
-        "url": "https://www.nyse.com/trade/hours-calendars"
+        "url": "https://www.nyse.com/trade/hours-calendars",
+        "officialDate": "2026-12-15"
       }
     ],
     "sources": [
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.593Z",
+        "checkedAt": "2026-12-16T07:26:56.752Z",
         "count": 0
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.593Z",
+        "checkedAt": "2026-12-16T07:26:56.752Z",
         "officialUpdate": "2026-11-05",
         "count": 10
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.593Z",
+        "checkedAt": "2026-12-16T07:26:56.752Z",
         "officialUpdate": "2026-12-07",
         "count": 0
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.593Z",
+        "checkedAt": "2026-12-16T07:26:56.752Z",
         "officialUpdate": "2026-12-16",
         "count": 2
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.593Z",
+        "checkedAt": "2026-12-16T07:26:56.752Z",
         "officialUpdate": "2026-12-15",
         "count": 2
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.593Z",
+        "checkedAt": "2026-12-16T07:26:56.752Z",
         "officialUpdate": "2026-12-14",
         "count": 0
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.593Z",
+        "checkedAt": "2026-12-16T07:26:56.752Z",
         "officialUpdate": "2026-12-10",
         "count": 0
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.593Z",
+        "checkedAt": "2026-12-16T07:26:56.752Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.593Z",
+        "checkedAt": "2026-12-16T07:26:56.752Z",
         "count": 2
       },
       {
         "id": "nyse",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.593Z",
+        "checkedAt": "2026-12-16T07:26:56.752Z",
+        "officialUpdate": "2026-12-15",
         "count": 3
       },
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-16T06:05:07.593Z",
+        "checkedAt": "2026-12-16T07:26:56.752Z",
         "count": 1
       },
       {
@@ -7288,7 +7293,7 @@
       }
     ],
     "curve": [],
-    "refreshedAt": "2026-12-16T06:05:07.593Z"
+    "refreshedAt": "2026-12-16T07:26:56.752Z"
   },
   "2026-12-28": {
     "week": "2026-12-28",
