@@ -4009,7 +4009,7 @@
             "leg": "TU",
             "lots": 0,
             "entrySettle": 102.082031,
-            "exitSettle": 102.160156,
+            "exitSettle": 102.152344,
             "exitDate": "2026-12-15",
             "pnlUsd": 0.0
           },
@@ -4027,7 +4027,7 @@
             "leg": "UXY",
             "lots": 0,
             "entrySettle": 108.890625,
-            "exitSettle": 109.125,
+            "exitSettle": 109.078125,
             "exitDate": "2026-12-15",
             "pnlUsd": 0.0
           },
@@ -4036,9 +4036,9 @@
             "leg": "WN",
             "lots": 0,
             "entrySettle": 110.5,
-            "exitSettle": 110.53125,
+            "exitSettle": 110.4375,
             "exitDate": "2026-12-15",
-            "pnlUsd": 0.0
+            "pnlUsd": -0.0
           }
         ]
       }
@@ -4228,7 +4228,7 @@
             "leg": "TU",
             "lots": 0,
             "entrySettle": 102.082031,
-            "exitSettle": 102.160156,
+            "exitSettle": 102.152344,
             "exitDate": "2026-12-15",
             "pnlUsd": 0.0
           },
@@ -4246,7 +4246,7 @@
             "leg": "TY",
             "lots": 0,
             "entrySettle": 107.015625,
-            "exitSettle": 107.125,
+            "exitSettle": 107.1875,
             "exitDate": "2026-12-15",
             "pnlUsd": 0.0
           },
@@ -4255,9 +4255,9 @@
             "leg": "WN",
             "lots": 0,
             "entrySettle": 110.5,
-            "exitSettle": 110.53125,
+            "exitSettle": 110.4375,
             "exitDate": "2026-12-15",
-            "pnlUsd": 0.0
+            "pnlUsd": -0.0
           }
         ]
       }
@@ -4601,8 +4601,29 @@
       },
       "netDv01Usd": 0.0,
       "grossDv01Usd": 0.0,
-      "status": "IN_SESSION",
-      "settlement": null
+      "status": "SETTLED_VERIFIED",
+      "settlement": {
+        "settledAtUtc": "2026-12-16T09:33:05.687387+00:00",
+        "cmeGrossUsd": 0.0,
+        "cmeCostUsd": 0.0,
+        "cmeNetUsd": 0.0,
+        "cmeNetPct": 0.0,
+        "etfOpenNetUsd": null,
+        "etfOpenNetPct": null,
+        "etfCloseNetUsd": null,
+        "etfCloseNetPct": null,
+        "legs": [
+          {
+            "symbol": "ZNZ26.CBT",
+            "leg": "TY",
+            "lots": 0,
+            "entrySettle": 107.1875,
+            "exitSettle": 107.203125,
+            "exitDate": "2026-12-16",
+            "pnlUsd": 0.0
+          }
+        ]
+      }
     },
     {
       "mode": "ultra",
@@ -4947,5 +4968,5 @@
       "settlement": null
     }
   ],
-  "updatedAtUtc": "2026-12-16T04:48:48.377490+00:00"
+  "updatedAtUtc": "2026-12-16T09:33:05.687467+00:00"
 }

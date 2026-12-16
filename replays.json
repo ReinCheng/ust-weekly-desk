@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:28:03.570Z",
+  "generatedAt": "2026-12-16T09:32:34.646Z",
   "curveThrough": "2026-12-15",
   "series": {
     "auction:10y-nominal": {
@@ -10876,13 +10876,18 @@
           "date": "2026-08-14",
           "prevDate": "2026-08-13",
           "period": "2026年7月",
-          "headline": "整体零售 -0.6% · 餐饮服务 +0.5%",
+          "headline": "整体零售 -0.6% · 剔除汽车 -0.3%",
           "readings": [
             {
               "label": "整体零售月率",
               "valueText": "-0.6%",
               "num": -0.6,
               "deltaText": "较前次 -0.8pct"
+            },
+            {
+              "label": "剔除汽车月率",
+              "valueText": "-0.3%",
+              "num": -0.3
             },
             {
               "label": "餐饮服务月率",
