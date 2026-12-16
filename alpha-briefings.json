@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0_cloud_daily_briefings",
-  "updatedAtUtc": "2026-12-16T09:33:09.116081+00:00",
+  "updatedAtUtc": "2026-12-16T19:59:19.860681+00:00",
   "totalCatalogIdeas": 12,
   "latestAsOfDate": "2026-12-15",
   "entries": [
@@ -8,7 +8,7 @@
       "asOfDate": "2026-12-15",
       "execDate": "2026-12-16",
       "valuationEndDate": "2026-12-17",
-      "generatedAtUtc": "2026-12-16T09:33:09.116005+00:00",
+      "generatedAtUtc": "2026-12-16T19:59:19.860609+00:00",
       "g1AllPassed": true,
       "g1Count": "4/4",
       "marketSnapshot": {
@@ -19,12 +19,12 @@
         "ust30y": 5.24,
         "s2s10sBp": 17.0,
         "s5s30sBp": 58.0,
-        "move": 92.36
+        "move": 92.6
       },
       "regimeDiagnosis": {
         "volRegime": "偏高波动温和降仓",
         "volTone": "warn",
-        "volNote": "^MOVE=92.4 高于 252d 75 分位 (89.6)，系统自动按 0.82× 轻度降仓，兼顾收益与回撤控制。",
+        "volNote": "^MOVE=92.6 高于 252d 75 分位 (89.6)，系统自动按 0.82× 轻度降仓，兼顾收益与回撤控制。",
         "curveShape": "微陡平坦",
         "dailyMoveSummary": "上一交易日美债收线：2Y 4.67% (-5.0bp) · 10Y 4.84% (-2.0bp) · 30Y 5.24% (+0.0bp)，2s10s=+17.0bp (+3.0bp) / 5s30s=+58.0bp（微陡平坦）。",
         "d2yBp": -5.0,
@@ -34,69 +34,7 @@
       "reviews": {
         "ultra": {
           "hasSettlement": true,
-          "summary": "最新已结算前瞻期 2026-12-14 → 2026-12-15：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 TU（+0 美元），拖累腿 TU（+0 美元）。累计 G6 进度 10 / 20 天，累计净值 -44,538 美元（-0.45%）。",
-          "latestSettled": {
-            "execDate": "2026-12-14",
-            "valuationEndDate": "2026-12-15",
-            "cmeNetUsd": 0.0,
-            "cmeNetPct": 0.0,
-            "cmeCostUsd": 0.0,
-            "etfOpenNetUsd": 0.0,
-            "etfCloseNetUsd": 0.0,
-            "legs": [
-              {
-                "symbol": "ZTZ26.CBT",
-                "leg": "TU",
-                "lots": 0,
-                "entrySettle": 102.082031,
-                "exitSettle": 102.152344,
-                "exitDate": "2026-12-15",
-                "pnlUsd": 0.0
-              },
-              {
-                "symbol": "ZFZ26.CBT",
-                "leg": "FV",
-                "lots": 0,
-                "entrySettle": 105.007812,
-                "exitSettle": 105.15625,
-                "exitDate": "2026-12-15",
-                "pnlUsd": 0.0
-              },
-              {
-                "symbol": "TNZ26.CBT",
-                "leg": "UXY",
-                "lots": 0,
-                "entrySettle": 108.890625,
-                "exitSettle": 109.078125,
-                "exitDate": "2026-12-15",
-                "pnlUsd": 0.0
-              },
-              {
-                "symbol": "UBZ26.CBT",
-                "leg": "WN",
-                "lots": 0,
-                "entrySettle": 110.5,
-                "exitSettle": 110.4375,
-                "exitDate": "2026-12-15",
-                "pnlUsd": -0.0
-              }
-            ]
-          },
-          "cumCmeNetUsd": -44537.5,
-          "cumCmeNetPct": -0.445,
-          "cumEtfOpenNetUsd": -11592.1,
-          "cumEtfCloseNetUsd": -27295.9,
-          "cmeVsEtfCloseUsd": -17241.6,
-          "g6Settled": 10,
-          "g6Target": 20,
-          "forwardSharpe": -4.77,
-          "forwardHitRatePct": 20.0,
-          "histBenchmarkSr": 1.76,
-          "histBenchmarkMaxDd": -4.1
-        },
-        "enhanced": {
-          "hasSettlement": true,
-          "summary": "最新已结算前瞻期 2026-12-15 → 2026-12-16：Auto CME 净盈亏 +0 美元（+0.00%）。累计 G6 进度 11 / 20 天，累计净值 -43,547 美元（-0.43%）。",
+          "summary": "最新已结算前瞻期 2026-12-15 → 2026-12-16：Auto CME 净盈亏 +0 美元（+0.00%）。最佳腿 FV（-0 美元），拖累腿 FV（-0 美元）。累计 G6 进度 11 / 20 天，累计净值 -44,538 美元（-0.45%）。",
           "latestSettled": {
             "execDate": "2026-12-15",
             "valuationEndDate": "2026-12-16",
@@ -107,13 +45,75 @@
             "etfCloseNetUsd": null,
             "legs": [
               {
+                "symbol": "ZFZ26.CBT",
+                "leg": "FV",
+                "lots": 0,
+                "entrySettle": 105.15625,
+                "exitSettle": 105.101562,
+                "exitDate": "2026-12-16",
+                "pnlUsd": -0.0
+              },
+              {
+                "symbol": "UBZ26.CBT",
+                "leg": "WN",
+                "lots": 0,
+                "entrySettle": 110.4375,
+                "exitSettle": 109.75,
+                "exitDate": "2026-12-16",
+                "pnlUsd": -0.0
+              }
+            ]
+          },
+          "cumCmeNetUsd": -44537.5,
+          "cumCmeNetPct": -0.445,
+          "cumEtfOpenNetUsd": -11592.1,
+          "cumEtfCloseNetUsd": -27295.9,
+          "cmeVsEtfCloseUsd": -17241.6,
+          "g6Settled": 11,
+          "g6Target": 20,
+          "forwardSharpe": -4.55,
+          "forwardHitRatePct": 18.2,
+          "histBenchmarkSr": 1.76,
+          "histBenchmarkMaxDd": -4.1
+        },
+        "enhanced": {
+          "hasSettlement": true,
+          "summary": "最新已结算前瞻期 2026-12-15 → 2026-12-16：Auto CME 净盈亏 +0 美元（+0.00%）。最佳腿 FV（-0 美元），拖累腿 FV（-0 美元）。累计 G6 进度 11 / 20 天，累计净值 -43,547 美元（-0.43%）。",
+          "latestSettled": {
+            "execDate": "2026-12-15",
+            "valuationEndDate": "2026-12-16",
+            "cmeNetUsd": 0.0,
+            "cmeNetPct": 0.0,
+            "cmeCostUsd": 0.0,
+            "etfOpenNetUsd": null,
+            "etfCloseNetUsd": null,
+            "legs": [
+              {
+                "symbol": "ZFZ26.CBT",
+                "leg": "FV",
+                "lots": 0,
+                "entrySettle": 105.15625,
+                "exitSettle": 105.101562,
+                "exitDate": "2026-12-16",
+                "pnlUsd": -0.0
+              },
+              {
                 "symbol": "ZNZ26.CBT",
                 "leg": "TY",
                 "lots": 0,
                 "entrySettle": 107.1875,
-                "exitSettle": 107.203125,
+                "exitSettle": 106.8125,
                 "exitDate": "2026-12-16",
-                "pnlUsd": 0.0
+                "pnlUsd": -0.0
+              },
+              {
+                "symbol": "UBZ26.CBT",
+                "leg": "WN",
+                "lots": 0,
+                "entrySettle": 110.4375,
+                "exitSettle": 109.75,
+                "exitDate": "2026-12-16",
+                "pnlUsd": -0.0
               }
             ]
           },

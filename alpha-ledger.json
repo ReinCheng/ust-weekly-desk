@@ -4430,8 +4430,38 @@
       },
       "netDv01Usd": 0.0,
       "grossDv01Usd": 0.0,
-      "status": "IN_SESSION",
-      "settlement": null
+      "status": "SETTLED_VERIFIED",
+      "settlement": {
+        "settledAtUtc": "2026-12-16T19:59:16.986844+00:00",
+        "cmeGrossUsd": 0.0,
+        "cmeCostUsd": 0.0,
+        "cmeNetUsd": 0.0,
+        "cmeNetPct": 0.0,
+        "etfOpenNetUsd": null,
+        "etfOpenNetPct": null,
+        "etfCloseNetUsd": null,
+        "etfCloseNetPct": null,
+        "legs": [
+          {
+            "symbol": "ZFZ26.CBT",
+            "leg": "FV",
+            "lots": 0,
+            "entrySettle": 105.15625,
+            "exitSettle": 105.101562,
+            "exitDate": "2026-12-16",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "UBZ26.CBT",
+            "leg": "WN",
+            "lots": 0,
+            "entrySettle": 110.4375,
+            "exitSettle": 109.75,
+            "exitDate": "2026-12-16",
+            "pnlUsd": -0.0
+          }
+        ]
+      }
     },
     {
       "mode": "enhanced",
@@ -4614,13 +4644,31 @@
         "etfCloseNetPct": null,
         "legs": [
           {
+            "symbol": "ZFZ26.CBT",
+            "leg": "FV",
+            "lots": 0,
+            "entrySettle": 105.15625,
+            "exitSettle": 105.101562,
+            "exitDate": "2026-12-16",
+            "pnlUsd": -0.0
+          },
+          {
             "symbol": "ZNZ26.CBT",
             "leg": "TY",
             "lots": 0,
             "entrySettle": 107.1875,
-            "exitSettle": 107.203125,
+            "exitSettle": 106.8125,
             "exitDate": "2026-12-16",
-            "pnlUsd": 0.0
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "UBZ26.CBT",
+            "leg": "WN",
+            "lots": 0,
+            "entrySettle": 110.4375,
+            "exitSettle": 109.75,
+            "exitDate": "2026-12-16",
+            "pnlUsd": -0.0
           }
         ]
       }
@@ -4968,5 +5016,5 @@
       "settlement": null
     }
   ],
-  "updatedAtUtc": "2026-12-16T09:33:05.687467+00:00"
+  "updatedAtUtc": "2026-12-16T19:59:16.988242+00:00"
 }
