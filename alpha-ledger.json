@@ -4885,7 +4885,7 @@
             "leg": "TU",
             "lots": 0,
             "entrySettle": 102.113281,
-            "exitSettle": 101.945312,
+            "exitSettle": 101.980469,
             "exitDate": "2026-12-17",
             "pnlUsd": -0.0
           },
@@ -4894,7 +4894,7 @@
             "leg": "FV",
             "lots": 0,
             "entrySettle": 104.96875,
-            "exitSettle": 104.609375,
+            "exitSettle": 104.640625,
             "exitDate": "2026-12-17",
             "pnlUsd": -0.0
           },
@@ -4903,7 +4903,16 @@
             "leg": "UXY",
             "lots": 0,
             "entrySettle": 108.609375,
-            "exitSettle": 107.953125,
+            "exitSettle": 107.96875,
+            "exitDate": "2026-12-17",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "UBZ26.CBT",
+            "leg": "WN",
+            "lots": 0,
+            "entrySettle": 109.59375,
+            "exitSettle": 108.46875,
             "exitDate": "2026-12-17",
             "pnlUsd": -0.0
           }
@@ -5095,7 +5104,7 @@
             "leg": "TU",
             "lots": 0,
             "entrySettle": 102.113281,
-            "exitSettle": 101.945312,
+            "exitSettle": 101.980469,
             "exitDate": "2026-12-17",
             "pnlUsd": -0.0
           },
@@ -5104,7 +5113,7 @@
             "leg": "FV",
             "lots": 0,
             "entrySettle": 104.96875,
-            "exitSettle": 104.609375,
+            "exitSettle": 104.640625,
             "exitDate": "2026-12-17",
             "pnlUsd": -0.0
           },
@@ -5113,7 +5122,16 @@
             "leg": "TY",
             "lots": 0,
             "entrySettle": 106.84375,
-            "exitSettle": 106.265625,
+            "exitSettle": 106.375,
+            "exitDate": "2026-12-17",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "UBZ26.CBT",
+            "leg": "WN",
+            "lots": 0,
+            "entrySettle": 109.59375,
+            "exitSettle": 108.46875,
             "exitDate": "2026-12-17",
             "pnlUsd": -0.0
           }
@@ -5288,8 +5306,47 @@
       },
       "netDv01Usd": 0.0,
       "grossDv01Usd": 0.0,
-      "status": "IN_SESSION",
-      "settlement": null
+      "status": "SETTLED_VERIFIED",
+      "settlement": {
+        "settledAtUtc": "2026-12-18T16:24:44.155190+00:00",
+        "cmeGrossUsd": 0.0,
+        "cmeCostUsd": 0.0,
+        "cmeNetUsd": 0.0,
+        "cmeNetPct": 0.0,
+        "etfOpenNetUsd": null,
+        "etfOpenNetPct": null,
+        "etfCloseNetUsd": null,
+        "etfCloseNetPct": null,
+        "legs": [
+          {
+            "symbol": "ZFZ26.CBT",
+            "leg": "FV",
+            "lots": 0,
+            "entrySettle": 104.640625,
+            "exitSettle": 104.617188,
+            "exitDate": "2026-12-18",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "TNZ26.CBT",
+            "leg": "UXY",
+            "lots": 0,
+            "entrySettle": 107.96875,
+            "exitSettle": 107.921875,
+            "exitDate": "2026-12-18",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "UBZ26.CBT",
+            "leg": "WN",
+            "lots": 0,
+            "entrySettle": 108.46875,
+            "exitSettle": 108.375,
+            "exitDate": "2026-12-18",
+            "pnlUsd": -0.0
+          }
+        ]
+      }
     },
     {
       "mode": "enhanced",
@@ -5459,8 +5516,47 @@
       },
       "netDv01Usd": 0.0,
       "grossDv01Usd": 0.0,
-      "status": "IN_SESSION",
-      "settlement": null
+      "status": "SETTLED_VERIFIED",
+      "settlement": {
+        "settledAtUtc": "2026-12-18T16:24:44.156225+00:00",
+        "cmeGrossUsd": 0.0,
+        "cmeCostUsd": 0.0,
+        "cmeNetUsd": 0.0,
+        "cmeNetPct": 0.0,
+        "etfOpenNetUsd": null,
+        "etfOpenNetPct": null,
+        "etfCloseNetUsd": null,
+        "etfCloseNetPct": null,
+        "legs": [
+          {
+            "symbol": "ZFZ26.CBT",
+            "leg": "FV",
+            "lots": 0,
+            "entrySettle": 104.640625,
+            "exitSettle": 104.617188,
+            "exitDate": "2026-12-18",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "ZNZ26.CBT",
+            "leg": "TY",
+            "lots": 0,
+            "entrySettle": 106.375,
+            "exitSettle": 106.296875,
+            "exitDate": "2026-12-18",
+            "pnlUsd": -0.0
+          },
+          {
+            "symbol": "UBZ26.CBT",
+            "leg": "WN",
+            "lots": 0,
+            "entrySettle": 108.46875,
+            "exitSettle": 108.375,
+            "exitDate": "2026-12-18",
+            "pnlUsd": -0.0
+          }
+        ]
+      }
     },
     {
       "mode": "ultra",
@@ -5805,5 +5901,5 @@
       "settlement": null
     }
   ],
-  "updatedAtUtc": "2026-12-18T00:49:36.013042+00:00"
+  "updatedAtUtc": "2026-12-18T16:24:44.156278+00:00"
 }
