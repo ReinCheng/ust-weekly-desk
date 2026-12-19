@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0_cloud_daily_briefings",
-  "updatedAtUtc": "2026-12-19T00:44:47.100352+00:00",
+  "updatedAtUtc": "2026-12-19T15:32:06.953262+00:00",
   "totalCatalogIdeas": 12,
   "latestAsOfDate": "2026-12-18",
   "entries": [
@@ -8,7 +8,7 @@
       "asOfDate": "2026-12-18",
       "execDate": "2026-12-21",
       "valuationEndDate": "2026-12-22",
-      "generatedAtUtc": "2026-12-19T00:44:47.100234+00:00",
+      "generatedAtUtc": "2026-12-19T15:32:06.953204+00:00",
       "g1AllPassed": true,
       "g1Count": "4/4",
       "marketSnapshot": {
@@ -34,7 +34,7 @@
       "reviews": {
         "ultra": {
           "hasSettlement": true,
-          "summary": "最新已结算前瞻期 2026-12-17 → 2026-12-18：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 FV（-0 美元），拖累腿 FV（-0 美元）。累计 G6 进度 13 / 20 天，累计净值 -44,538 美元（-0.45%）。",
+          "summary": "最新已结算前瞻期 2026-12-17 → 2026-12-18：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 TU（-0 美元），拖累腿 TU（-0 美元）。累计 G6 进度 13 / 20 天，累计净值 -44,538 美元（-0.45%）。",
           "latestSettled": {
             "execDate": "2026-12-17",
             "valuationEndDate": "2026-12-18",
@@ -45,11 +45,20 @@
             "etfCloseNetUsd": 0.0,
             "legs": [
               {
+                "symbol": "ZTZ26.CBT",
+                "leg": "TU",
+                "lots": 0,
+                "entrySettle": 101.980469,
+                "exitSettle": 101.941406,
+                "exitDate": "2026-12-18",
+                "pnlUsd": -0.0
+              },
+              {
                 "symbol": "ZFZ26.CBT",
                 "leg": "FV",
                 "lots": 0,
                 "entrySettle": 104.640625,
-                "exitSettle": 104.617188,
+                "exitSettle": 104.59375,
                 "exitDate": "2026-12-18",
                 "pnlUsd": -0.0
               },
@@ -67,7 +76,7 @@
                 "leg": "WN",
                 "lots": 0,
                 "entrySettle": 108.46875,
-                "exitSettle": 108.375,
+                "exitSettle": 108.34375,
                 "exitDate": "2026-12-18",
                 "pnlUsd": -0.0
               }
@@ -75,9 +84,9 @@
           },
           "cumCmeNetUsd": -44537.5,
           "cumCmeNetPct": -0.445,
-          "cumEtfOpenNetUsd": -11592.1,
-          "cumEtfCloseNetUsd": -27295.9,
-          "cmeVsEtfCloseUsd": -17241.6,
+          "cumEtfOpenNetUsd": -11591.8,
+          "cumEtfCloseNetUsd": -27295.6,
+          "cmeVsEtfCloseUsd": -17241.9,
           "g6Settled": 13,
           "g6Target": 20,
           "forwardSharpe": -4.19,
@@ -87,7 +96,7 @@
         },
         "enhanced": {
           "hasSettlement": true,
-          "summary": "最新已结算前瞻期 2026-12-17 → 2026-12-18：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 FV（-0 美元），拖累腿 FV（-0 美元）。累计 G6 进度 13 / 20 天，累计净值 -43,547 美元（-0.43%）。",
+          "summary": "最新已结算前瞻期 2026-12-17 → 2026-12-18：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 TU（-0 美元），拖累腿 TU（-0 美元）。累计 G6 进度 13 / 20 天，累计净值 -43,547 美元（-0.43%）。",
           "latestSettled": {
             "execDate": "2026-12-17",
             "valuationEndDate": "2026-12-18",
@@ -98,11 +107,20 @@
             "etfCloseNetUsd": 0.0,
             "legs": [
               {
+                "symbol": "ZTZ26.CBT",
+                "leg": "TU",
+                "lots": 0,
+                "entrySettle": 101.980469,
+                "exitSettle": 101.941406,
+                "exitDate": "2026-12-18",
+                "pnlUsd": -0.0
+              },
+              {
                 "symbol": "ZFZ26.CBT",
                 "leg": "FV",
                 "lots": 0,
                 "entrySettle": 104.640625,
-                "exitSettle": 104.617188,
+                "exitSettle": 104.59375,
                 "exitDate": "2026-12-18",
                 "pnlUsd": -0.0
               },
@@ -120,7 +138,7 @@
                 "leg": "WN",
                 "lots": 0,
                 "entrySettle": 108.46875,
-                "exitSettle": 108.375,
+                "exitSettle": 108.34375,
                 "exitDate": "2026-12-18",
                 "pnlUsd": -0.0
               }
@@ -128,9 +146,9 @@
           },
           "cumCmeNetUsd": -43546.7,
           "cumCmeNetPct": -0.435,
-          "cumEtfOpenNetUsd": -11592.1,
-          "cumEtfCloseNetUsd": -27295.9,
-          "cmeVsEtfCloseUsd": -16250.8,
+          "cumEtfOpenNetUsd": -11591.8,
+          "cumEtfCloseNetUsd": -27295.6,
+          "cmeVsEtfCloseUsd": -16251.1,
           "g6Settled": 13,
           "g6Target": 20,
           "forwardSharpe": -4.26,
@@ -203,8 +221,8 @@
               "symbol": "ZTZ26.CBT",
               "contractCode": "TUZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 101.980469,
-              "refDate": "2026-12-17",
+              "refPrice": 101.941406,
+              "refDate": "2026-12-18",
               "pointValueUsd": 2000.0,
               "dv01PerLotUsd": 34.06,
               "prevTargetLots": 0,
@@ -220,7 +238,7 @@
               "symbol": "ZFZ26.CBT",
               "contractCode": "FVZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 104.617188,
+              "refPrice": 104.59375,
               "refDate": "2026-12-18",
               "pointValueUsd": 1000.0,
               "dv01PerLotUsd": 40.91,
@@ -254,7 +272,7 @@
               "symbol": "UBZ26.CBT",
               "contractCode": "WNZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 108.375,
+              "refPrice": 108.34375,
               "refDate": "2026-12-18",
               "pointValueUsd": 1000.0,
               "dv01PerLotUsd": 178.82,
@@ -331,8 +349,8 @@
               "symbol": "ZTZ26.CBT",
               "contractCode": "TUZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 101.980469,
-              "refDate": "2026-12-17",
+              "refPrice": 101.941406,
+              "refDate": "2026-12-18",
               "pointValueUsd": 2000.0,
               "dv01PerLotUsd": 34.06,
               "prevTargetLots": 0,
@@ -348,7 +366,7 @@
               "symbol": "ZFZ26.CBT",
               "contractCode": "FVZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 104.617188,
+              "refPrice": 104.59375,
               "refDate": "2026-12-18",
               "pointValueUsd": 1000.0,
               "dv01PerLotUsd": 40.91,
@@ -382,7 +400,7 @@
               "symbol": "UBZ26.CBT",
               "contractCode": "WNZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 108.375,
+              "refPrice": 108.34375,
               "refDate": "2026-12-18",
               "pointValueUsd": 1000.0,
               "dv01PerLotUsd": 178.82,
