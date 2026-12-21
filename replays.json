@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:56:13.859Z",
+  "generatedAt": "2026-12-21T01:57:56.325Z",
   "curveThrough": "2026-12-18",
   "series": {
     "auction:10y-nominal": {
@@ -5222,13 +5222,13 @@
               "label": "投标倍数",
               "valueText": "2.41×",
               "num": 2.41,
-              "deltaText": "较近4次均值 -0.14×"
+              "deltaText": "较近3次均值 -0.12×"
             },
             {
               "label": "一级交易商",
               "valueText": "5.5%",
               "num": 5.5,
-              "deltaText": "较均值 -0.2pct"
+              "deltaText": "较均值 -0.3pct"
             },
             {
               "label": "间接投标",
@@ -5297,13 +5297,13 @@
               "label": "投标倍数",
               "valueText": "2.61×",
               "num": 2.61,
-              "deltaText": "较近4次均值 +0.06×"
+              "deltaText": "较近3次均值 +0.08×"
             },
             {
               "label": "一级交易商",
               "valueText": "3.4%",
               "num": 3.4,
-              "deltaText": "较均值 -2.3pct"
+              "deltaText": "较均值 -2.4pct"
             },
             {
               "label": "间接投标",
@@ -5372,13 +5372,13 @@
               "label": "投标倍数",
               "valueText": "2.57×",
               "num": 2.57,
-              "deltaText": "较近4次均值 +0.02×"
+              "deltaText": "较近3次均值 +0.04×"
             },
             {
               "label": "一级交易商",
               "valueText": "8.5%",
               "num": 8.5,
-              "deltaText": "较均值 +2.8pct"
+              "deltaText": "较均值 +2.7pct"
             },
             {
               "label": "间接投标",
@@ -5430,83 +5430,6 @@
           "regimeTone": "mixed",
           "confounders": [],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20260423_3.pdf",
-          "sourceName": "TreasuryDirect 拍卖结果 PDF"
-        },
-        {
-          "date": "2025-12-18",
-          "prevDate": "2025-12-17",
-          "period": "续发 · $24bn",
-          "headline": "1.433% · BTC 2.62× · Dealer 5.4%",
-          "readings": [
-            {
-              "label": "中标实际收益率",
-              "valueText": "1.433%",
-              "num": 1.433
-            },
-            {
-              "label": "投标倍数",
-              "valueText": "2.62×",
-              "num": 2.62,
-              "deltaText": "较近4次均值 +0.07×"
-            },
-            {
-              "label": "一级交易商",
-              "valueText": "5.4%",
-              "num": 5.4,
-              "deltaText": "较均值 -0.3pct"
-            },
-            {
-              "label": "间接投标",
-              "valueText": "72.6%",
-              "num": 72.6
-            },
-            {
-              "label": "直接投标",
-              "valueText": "21.9%",
-              "num": 21.9
-            }
-          ],
-          "prevCurve": [
-            3.64,
-            3.51,
-            3.49,
-            3.53,
-            3.7,
-            3.91,
-            4.16,
-            4.78,
-            4.83
-          ],
-          "curve": [
-            3.62,
-            3.49,
-            3.46,
-            3.5,
-            3.66,
-            3.87,
-            4.12,
-            4.74,
-            4.8
-          ],
-          "shiftsBp": [
-            -2,
-            -2,
-            -3,
-            -3,
-            -4,
-            -4,
-            -4,
-            -4,
-            -3
-          ],
-          "real10Bp": -4,
-          "be10Bp": 0,
-          "regimeTag": "实际利率下行",
-          "regimeTone": "bull",
-          "confounders": [
-            "美国 CPI"
-          ],
-          "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2025/R_20251218_3.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
         }
       ]
