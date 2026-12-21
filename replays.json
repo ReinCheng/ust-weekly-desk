@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T01:57:56.325Z",
-  "curveThrough": "2026-12-18",
+  "generatedAt": "2026-12-21T21:16:39.119Z",
+  "curveThrough": "2026-12-21",
   "series": {
     "auction:10y-nominal": {
       "key": "auction:10y-nominal",
@@ -5981,7 +5981,6 @@
           "regimeTag": "全线牛市下行",
           "regimeTone": "bull",
           "confounders": [
-            "初请失业金",
             "美国 GDP",
             "PCE 物价 / 个人收支"
           ],
@@ -8076,7 +8075,6 @@
           "regimeTag": "全线牛市下行",
           "regimeTone": "bull",
           "confounders": [
-            "初请失业金",
             "PCE 物价 / 个人收支",
             "7 年期国债拍卖"
           ],
@@ -9434,7 +9432,6 @@
           "regimeTag": "全线牛市下行",
           "regimeTone": "bull",
           "confounders": [
-            "初请失业金",
             "美国 GDP",
             "7 年期国债拍卖"
           ],
