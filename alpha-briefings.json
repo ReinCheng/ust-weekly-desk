@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0_cloud_daily_briefings",
-  "updatedAtUtc": "2026-12-23T01:30:02.017412+00:00",
+  "updatedAtUtc": "2026-12-23T17:28:51.199508+00:00",
   "totalCatalogIdeas": 12,
   "latestAsOfDate": "2026-12-22",
   "entries": [
@@ -8,7 +8,7 @@
       "asOfDate": "2026-12-22",
       "execDate": "2026-12-23",
       "valuationEndDate": "2026-12-24",
-      "generatedAtUtc": "2026-12-23T01:30:02.017322+00:00",
+      "generatedAtUtc": "2026-12-23T17:28:51.199428+00:00",
       "g1AllPassed": true,
       "g1Count": "4/4",
       "marketSnapshot": {
@@ -19,7 +19,7 @@
         "ust30y": 5.41,
         "s2s10sBp": 17.0,
         "s5s30sBp": 55.0,
-        "move": 86.89
+        "move": 86.93
       },
       "regimeDiagnosis": {
         "volRegime": "偏高波动温和降仓",
@@ -34,33 +34,24 @@
       "reviews": {
         "ultra": {
           "hasSettlement": true,
-          "summary": "最新已结算前瞻期 2026-12-21 → 2026-12-22：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 TU（-0 美元），拖累腿 TU（-0 美元）。累计 G6 进度 15 / 20 天，累计净值 -44,538 美元（-0.45%）。",
+          "summary": "最新已结算前瞻期 2026-12-22 → 2026-12-23：Auto CME 净盈亏 +0 美元（+0.00%）。累计 G6 进度 16 / 20 天，累计净值 -44,538 美元（-0.45%）。",
           "latestSettled": {
-            "execDate": "2026-12-21",
-            "valuationEndDate": "2026-12-22",
+            "execDate": "2026-12-22",
+            "valuationEndDate": "2026-12-23",
             "cmeNetUsd": 0.0,
             "cmeNetPct": 0.0,
             "cmeCostUsd": 0.0,
-            "etfOpenNetUsd": 0.0,
-            "etfCloseNetUsd": 0.0,
+            "etfOpenNetUsd": null,
+            "etfCloseNetUsd": null,
             "legs": [
               {
                 "symbol": "ZTZ26.CBT",
                 "leg": "TU",
                 "lots": 0,
-                "entrySettle": 101.890625,
-                "exitSettle": 101.886719,
-                "exitDate": "2026-12-22",
-                "pnlUsd": -0.0
-              },
-              {
-                "symbol": "ZFZ26.CBT",
-                "leg": "FV",
-                "lots": 0,
-                "entrySettle": 104.4375,
-                "exitSettle": 104.265625,
-                "exitDate": "2026-12-22",
-                "pnlUsd": -0.0
+                "entrySettle": 101.871094,
+                "exitSettle": 101.875,
+                "exitDate": "2026-12-23",
+                "pnlUsd": 0.0
               }
             ]
           },
@@ -69,42 +60,33 @@
           "cumEtfOpenNetUsd": -11591.8,
           "cumEtfCloseNetUsd": -27295.6,
           "cmeVsEtfCloseUsd": -17241.9,
-          "g6Settled": 15,
+          "g6Settled": 16,
           "g6Target": 20,
-          "forwardSharpe": -3.9,
-          "forwardHitRatePct": 13.3,
+          "forwardSharpe": -3.78,
+          "forwardHitRatePct": 12.5,
           "histBenchmarkSr": 1.76,
           "histBenchmarkMaxDd": -4.1
         },
         "enhanced": {
           "hasSettlement": true,
-          "summary": "最新已结算前瞻期 2026-12-21 → 2026-12-22：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 TU（-0 美元），拖累腿 TU（-0 美元）。累计 G6 进度 15 / 20 天，累计净值 -43,547 美元（-0.43%）。",
+          "summary": "最新已结算前瞻期 2026-12-22 → 2026-12-23：Auto CME 净盈亏 +0 美元（+0.00%）。累计 G6 进度 16 / 20 天，累计净值 -43,547 美元（-0.43%）。",
           "latestSettled": {
-            "execDate": "2026-12-21",
-            "valuationEndDate": "2026-12-22",
+            "execDate": "2026-12-22",
+            "valuationEndDate": "2026-12-23",
             "cmeNetUsd": 0.0,
             "cmeNetPct": 0.0,
             "cmeCostUsd": 0.0,
-            "etfOpenNetUsd": 0.0,
-            "etfCloseNetUsd": 0.0,
+            "etfOpenNetUsd": null,
+            "etfCloseNetUsd": null,
             "legs": [
               {
                 "symbol": "ZTZ26.CBT",
                 "leg": "TU",
                 "lots": 0,
-                "entrySettle": 101.890625,
-                "exitSettle": 101.886719,
-                "exitDate": "2026-12-22",
-                "pnlUsd": -0.0
-              },
-              {
-                "symbol": "ZFZ26.CBT",
-                "leg": "FV",
-                "lots": 0,
-                "entrySettle": 104.4375,
-                "exitSettle": 104.265625,
-                "exitDate": "2026-12-22",
-                "pnlUsd": -0.0
+                "entrySettle": 101.871094,
+                "exitSettle": 101.875,
+                "exitDate": "2026-12-23",
+                "pnlUsd": 0.0
               }
             ]
           },
@@ -113,10 +95,10 @@
           "cumEtfOpenNetUsd": -11591.8,
           "cumEtfCloseNetUsd": -27295.6,
           "cmeVsEtfCloseUsd": -16251.1,
-          "g6Settled": 15,
+          "g6Settled": 16,
           "g6Target": 20,
-          "forwardSharpe": -3.96,
-          "forwardHitRatePct": 13.3,
+          "forwardSharpe": -3.84,
+          "forwardHitRatePct": 12.5,
           "histBenchmarkSr": 1.66,
           "histBenchmarkMaxDd": -4.5
         }
@@ -185,7 +167,7 @@
               "symbol": "ZTZ26.CBT",
               "contractCode": "TUZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 101.886719,
+              "refPrice": 101.871094,
               "refDate": "2026-12-22",
               "pointValueUsd": 2000.0,
               "dv01PerLotUsd": 34.03,
@@ -202,7 +184,7 @@
               "symbol": "ZFZ26.CBT",
               "contractCode": "FVZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 104.265625,
+              "refPrice": 104.445312,
               "refDate": "2026-12-22",
               "pointValueUsd": 1000.0,
               "dv01PerLotUsd": 40.77,
@@ -313,7 +295,7 @@
               "symbol": "ZTZ26.CBT",
               "contractCode": "TUZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 101.886719,
+              "refPrice": 101.871094,
               "refDate": "2026-12-22",
               "pointValueUsd": 2000.0,
               "dv01PerLotUsd": 34.03,
@@ -330,7 +312,7 @@
               "symbol": "ZFZ26.CBT",
               "contractCode": "FVZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 104.265625,
+              "refPrice": 104.445312,
               "refDate": "2026-12-22",
               "pointValueUsd": 1000.0,
               "dv01PerLotUsd": 40.77,
