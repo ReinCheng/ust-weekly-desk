@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:00:18.715Z",
+  "generatedAt": "2026-12-23T19:16:15.164Z",
   "curveThrough": "2026-12-22",
   "series": {
     "auction:10y-nominal": {
@@ -1557,6 +1557,81 @@
       "methodology": "中标收益率、投标倍数与一/二/三级获配占比直采 TreasuryDirect 官方拍卖结果；市场反应取财政部日终平价与 TIPS 曲线 T-1 → T 变动。",
       "items": [
         {
+          "date": "2026-12-22",
+          "prevDate": "2026-12-21",
+          "period": "续发 · $13bn",
+          "headline": "5.440% · BTC 2.80× · Dealer 6.3%",
+          "readings": [
+            {
+              "label": "中标收益率",
+              "valueText": "5.440%",
+              "num": 5.44
+            },
+            {
+              "label": "投标倍数",
+              "valueText": "2.80×",
+              "num": 2.8,
+              "deltaText": "较近5次均值 +0.15×"
+            },
+            {
+              "label": "一级交易商",
+              "valueText": "6.3%",
+              "num": 6.3,
+              "deltaText": "较均值 -5.5pct"
+            },
+            {
+              "label": "间接投标",
+              "valueText": "61.6%",
+              "num": 61.6
+            },
+            {
+              "label": "直接投标",
+              "valueText": "32.2%",
+              "num": 32.2
+            }
+          ],
+          "prevCurve": [
+            4.45,
+            4.76,
+            4.86,
+            4.86,
+            4.86,
+            4.93,
+            5.02,
+            5.44,
+            5.41
+          ],
+          "curve": [
+            4.45,
+            4.74,
+            4.85,
+            4.85,
+            4.86,
+            4.92,
+            5.02,
+            5.44,
+            5.41
+          ],
+          "shiftsBp": [
+            0,
+            -2,
+            -1,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "real10Bp": -1,
+          "be10Bp": 1,
+          "regimeTag": "窄幅震荡",
+          "regimeTone": "mixed",
+          "confounders": [],
+          "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261222_3.pdf",
+          "sourceName": "TreasuryDirect 拍卖结果 PDF"
+        },
+        {
           "date": "2026-11-18",
           "prevDate": "2026-11-17",
           "period": "新发 · $16bn",
@@ -1571,13 +1646,13 @@
               "label": "投标倍数",
               "valueText": "2.63×",
               "num": 2.63,
-              "deltaText": "较近5次均值 +0.01×"
+              "deltaText": "较近5次均值 -0.02×"
             },
             {
               "label": "一级交易商",
               "valueText": "13.1%",
               "num": 13.1,
-              "deltaText": "较均值 -0.4pct"
+              "deltaText": "较均值 +1.3pct"
             },
             {
               "label": "间接投标",
@@ -1648,13 +1723,13 @@
               "label": "投标倍数",
               "valueText": "2.73×",
               "num": 2.73,
-              "deltaText": "较近5次均值 +0.11×"
+              "deltaText": "较近5次均值 +0.08×"
             },
             {
               "label": "一级交易商",
               "valueText": "10.3%",
               "num": 10.3,
-              "deltaText": "较均值 -3.2pct"
+              "deltaText": "较均值 -1.5pct"
             },
             {
               "label": "间接投标",
@@ -1723,13 +1798,13 @@
               "label": "投标倍数",
               "valueText": "2.57×",
               "num": 2.57,
-              "deltaText": "较近5次均值 -0.05×"
+              "deltaText": "较近5次均值 -0.08×"
             },
             {
               "label": "一级交易商",
               "valueText": "16.9%",
               "num": 16.9,
-              "deltaText": "较均值 +3.4pct"
+              "deltaText": "较均值 +5.1pct"
             },
             {
               "label": "间接投标",
@@ -1798,13 +1873,13 @@
               "label": "投标倍数",
               "valueText": "2.53×",
               "num": 2.53,
-              "deltaText": "较近5次均值 -0.09×"
+              "deltaText": "较近5次均值 -0.12×"
             },
             {
               "label": "一级交易商",
               "valueText": "12.5%",
               "num": 12.5,
-              "deltaText": "较均值 -1.0pct"
+              "deltaText": "较均值 +0.7pct"
             },
             {
               "label": "间接投标",
@@ -1858,81 +1933,6 @@
             "FOMC 会议纪要"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20260819_2.pdf",
-          "sourceName": "TreasuryDirect 拍卖结果 PDF"
-        },
-        {
-          "date": "2026-07-22",
-          "prevDate": "2026-07-21",
-          "period": "续发 · $13bn",
-          "headline": "5.163% · BTC 2.64× · Dealer 14.7%",
-          "readings": [
-            {
-              "label": "中标收益率",
-              "valueText": "5.163%",
-              "num": 5.163
-            },
-            {
-              "label": "投标倍数",
-              "valueText": "2.64×",
-              "num": 2.64,
-              "deltaText": "较近5次均值 +0.02×"
-            },
-            {
-              "label": "一级交易商",
-              "valueText": "14.7%",
-              "num": 14.7,
-              "deltaText": "较均值 +1.2pct"
-            },
-            {
-              "label": "间接投标",
-              "valueText": "69.1%",
-              "num": 69.1
-            },
-            {
-              "label": "直接投标",
-              "valueText": "16.2%",
-              "num": 16.2
-            }
-          ],
-          "prevCurve": [
-            3.87,
-            4.08,
-            4.26,
-            4.31,
-            4.37,
-            4.5,
-            4.63,
-            5.14,
-            5.13
-          ],
-          "curve": [
-            3.89,
-            4.11,
-            4.31,
-            4.34,
-            4.41,
-            4.53,
-            4.67,
-            5.17,
-            5.15
-          ],
-          "shiftsBp": [
-            2,
-            3,
-            5,
-            3,
-            4,
-            3,
-            4,
-            3,
-            2
-          ],
-          "real10Bp": 2,
-          "be10Bp": 2,
-          "regimeTag": "全线熊市上移",
-          "regimeTone": "bear",
-          "confounders": [],
-          "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20260722_2.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
         }
       ]
@@ -4350,6 +4350,83 @@
       "methodology": "中标收益率、投标倍数与一/二/三级获配占比直采 TreasuryDirect 官方拍卖结果；市场反应取财政部日终平价与 TIPS 曲线 T-1 → T 变动。",
       "items": [
         {
+          "date": "2026-12-22",
+          "prevDate": "2026-12-21",
+          "period": "新发 · $54bn",
+          "headline": "4.515% · BTC 3.25× · Dealer 24.3%",
+          "readings": [
+            {
+              "label": "最高贴现率",
+              "valueText": "4.515%",
+              "num": 4.515
+            },
+            {
+              "label": "投标倍数",
+              "valueText": "3.25×",
+              "num": 3.25,
+              "deltaText": "较近5次均值 +0.03×"
+            },
+            {
+              "label": "一级交易商",
+              "valueText": "24.3%",
+              "num": 24.3,
+              "deltaText": "较均值 -0.6pct"
+            },
+            {
+              "label": "间接投标",
+              "valueText": "71.7%",
+              "num": 71.7
+            },
+            {
+              "label": "直接投标",
+              "valueText": "4.0%",
+              "num": 4
+            }
+          ],
+          "prevCurve": [
+            4.45,
+            4.76,
+            4.86,
+            4.86,
+            4.86,
+            4.93,
+            5.02,
+            5.44,
+            5.41
+          ],
+          "curve": [
+            4.45,
+            4.74,
+            4.85,
+            4.85,
+            4.86,
+            4.92,
+            5.02,
+            5.44,
+            5.41
+          ],
+          "shiftsBp": [
+            0,
+            -2,
+            -1,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "real10Bp": -1,
+          "be10Bp": 1,
+          "regimeTag": "超短端平稳",
+          "regimeTone": "mixed",
+          "confounders": [
+            "20 年期国债拍卖"
+          ],
+          "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261222_2.pdf",
+          "sourceName": "TreasuryDirect 拍卖结果 PDF"
+        },
+        {
           "date": "2026-11-24",
           "prevDate": "2026-11-23",
           "period": "新发 · $54bn",
@@ -4364,13 +4441,13 @@
               "label": "投标倍数",
               "valueText": "3.04×",
               "num": 3.04,
-              "deltaText": "较近5次均值 -0.26×"
+              "deltaText": "较近5次均值 -0.18×"
             },
             {
               "label": "一级交易商",
               "valueText": "30.4%",
               "num": 30.4,
-              "deltaText": "较均值 +4.9pct"
+              "deltaText": "较均值 +5.5pct"
             },
             {
               "label": "间接投标",
@@ -4439,13 +4516,13 @@
               "label": "投标倍数",
               "valueText": "3.15×",
               "num": 3.15,
-              "deltaText": "较近5次均值 -0.15×"
+              "deltaText": "较近5次均值 -0.07×"
             },
             {
               "label": "一级交易商",
               "valueText": "23.9%",
               "num": 23.9,
-              "deltaText": "较均值 -1.6pct"
+              "deltaText": "较均值 -1.0pct"
             },
             {
               "label": "间接投标",
@@ -4516,13 +4593,13 @@
               "label": "投标倍数",
               "valueText": "3.07×",
               "num": 3.07,
-              "deltaText": "较近5次均值 -0.23×"
+              "deltaText": "较近5次均值 -0.15×"
             },
             {
               "label": "一级交易商",
               "valueText": "24.6%",
               "num": 24.6,
-              "deltaText": "较均值 -0.9pct"
+              "deltaText": "较均值 -0.3pct"
             },
             {
               "label": "间接投标",
@@ -4593,13 +4670,13 @@
               "label": "投标倍数",
               "valueText": "3.61×",
               "num": 3.61,
-              "deltaText": "较近5次均值 +0.31×"
+              "deltaText": "较近5次均值 +0.39×"
             },
             {
               "label": "一级交易商",
               "valueText": "21.4%",
               "num": 21.4,
-              "deltaText": "较均值 -4.1pct"
+              "deltaText": "较均值 -3.5pct"
             },
             {
               "label": "间接投标",
@@ -4653,83 +4730,6 @@
             "JOLTS 职位空缺"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20260901_2.pdf",
-          "sourceName": "TreasuryDirect 拍卖结果 PDF"
-        },
-        {
-          "date": "2026-08-04",
-          "prevDate": "2026-08-03",
-          "period": "新发 · $52bn",
-          "headline": "3.880% · BTC 3.62× · Dealer 27.0%",
-          "readings": [
-            {
-              "label": "最高贴现率",
-              "valueText": "3.880%",
-              "num": 3.88
-            },
-            {
-              "label": "投标倍数",
-              "valueText": "3.62×",
-              "num": 3.62,
-              "deltaText": "较近5次均值 +0.32×"
-            },
-            {
-              "label": "一级交易商",
-              "valueText": "27.0%",
-              "num": 27,
-              "deltaText": "较均值 +1.5pct"
-            },
-            {
-              "label": "间接投标",
-              "valueText": "70.8%",
-              "num": 70.8
-            },
-            {
-              "label": "直接投标",
-              "valueText": "2.3%",
-              "num": 2.3
-            }
-          ],
-          "prevCurve": [
-            3.91,
-            4.07,
-            4.25,
-            4.32,
-            4.4,
-            4.54,
-            4.7,
-            5.23,
-            5.23
-          ],
-          "curve": [
-            3.89,
-            4.04,
-            4.2,
-            4.25,
-            4.33,
-            4.47,
-            4.63,
-            5.18,
-            5.18
-          ],
-          "shiftsBp": [
-            -2,
-            -3,
-            -5,
-            -7,
-            -7,
-            -7,
-            -7,
-            -5,
-            -5
-          ],
-          "real10Bp": -3,
-          "be10Bp": -4,
-          "regimeTag": "超短端下行",
-          "regimeTone": "bull",
-          "confounders": [
-            "JOLTS 职位空缺"
-          ],
-          "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20260804_2.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
         }
       ]
@@ -5362,6 +5362,83 @@
       "methodology": "中标收益率、投标倍数与一/二/三级获配占比直采 TreasuryDirect 官方拍卖结果；市场反应取财政部日终平价与 TIPS 曲线 T-1 → T 变动。",
       "items": [
         {
+          "date": "2026-12-22",
+          "prevDate": "2026-12-21",
+          "period": "续发 · $90bn",
+          "headline": "4.220% · BTC 2.76× · Dealer 30.9%",
+          "readings": [
+            {
+              "label": "最高贴现率",
+              "valueText": "4.220%",
+              "num": 4.22
+            },
+            {
+              "label": "投标倍数",
+              "valueText": "2.76×",
+              "num": 2.76,
+              "deltaText": "较近5次均值 -0.06×"
+            },
+            {
+              "label": "一级交易商",
+              "valueText": "30.9%",
+              "num": 30.9,
+              "deltaText": "较均值 -0.9pct"
+            },
+            {
+              "label": "间接投标",
+              "valueText": "62.6%",
+              "num": 62.6
+            },
+            {
+              "label": "直接投标",
+              "valueText": "6.4%",
+              "num": 6.4
+            }
+          ],
+          "prevCurve": [
+            4.45,
+            4.76,
+            4.86,
+            4.86,
+            4.86,
+            4.93,
+            5.02,
+            5.44,
+            5.41
+          ],
+          "curve": [
+            4.45,
+            4.74,
+            4.85,
+            4.85,
+            4.86,
+            4.92,
+            5.02,
+            5.44,
+            5.41
+          ],
+          "shiftsBp": [
+            0,
+            -2,
+            -1,
+            -1,
+            0,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "real10Bp": -1,
+          "be10Bp": 1,
+          "regimeTag": "超短端平稳",
+          "regimeTone": "mixed",
+          "confounders": [
+            "20 年期国债拍卖"
+          ],
+          "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261222_1.pdf",
+          "sourceName": "TreasuryDirect 拍卖结果 PDF"
+        },
+        {
           "date": "2026-12-15",
           "prevDate": "2026-12-14",
           "period": "续发 · $90bn",
@@ -5376,13 +5453,13 @@
               "label": "投标倍数",
               "valueText": "2.88×",
               "num": 2.88,
-              "deltaText": "较近5次均值 +0.05×"
+              "deltaText": "较近5次均值 +0.06×"
             },
             {
               "label": "一级交易商",
               "valueText": "31.5%",
               "num": 31.5,
-              "deltaText": "较均值 0.0pct"
+              "deltaText": "较均值 -0.3pct"
             },
             {
               "label": "间接投标",
@@ -5453,13 +5530,13 @@
               "label": "投标倍数",
               "valueText": "2.78×",
               "num": 2.78,
-              "deltaText": "较近5次均值 -0.05×"
+              "deltaText": "较近5次均值 -0.04×"
             },
             {
               "label": "一级交易商",
               "valueText": "33.8%",
               "num": 33.8,
-              "deltaText": "较均值 +2.3pct"
+              "deltaText": "较均值 +2.0pct"
             },
             {
               "label": "间接投标",
@@ -5530,13 +5607,13 @@
               "label": "投标倍数",
               "valueText": "2.79×",
               "num": 2.79,
-              "deltaText": "较近5次均值 -0.04×"
+              "deltaText": "较近5次均值 -0.03×"
             },
             {
               "label": "一级交易商",
               "valueText": "25.3%",
               "num": 25.3,
-              "deltaText": "较均值 -6.2pct"
+              "deltaText": "较均值 -6.5pct"
             },
             {
               "label": "间接投标",
@@ -5607,13 +5684,13 @@
               "label": "投标倍数",
               "valueText": "2.88×",
               "num": 2.88,
-              "deltaText": "较近5次均值 +0.05×"
+              "deltaText": "较近5次均值 +0.06×"
             },
             {
               "label": "一级交易商",
               "valueText": "37.3%",
               "num": 37.3,
-              "deltaText": "较均值 +5.8pct"
+              "deltaText": "较均值 +5.5pct"
             },
             {
               "label": "间接投标",
@@ -5665,83 +5742,6 @@
           "regimeTone": "mixed",
           "confounders": [],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261124_1.pdf",
-          "sourceName": "TreasuryDirect 拍卖结果 PDF"
-        },
-        {
-          "date": "2026-11-17",
-          "prevDate": "2026-11-16",
-          "period": "续发 · $100bn",
-          "headline": "4.055% · BTC 2.82× · Dealer 29.7%",
-          "readings": [
-            {
-              "label": "最高贴现率",
-              "valueText": "4.055%",
-              "num": 4.055
-            },
-            {
-              "label": "投标倍数",
-              "valueText": "2.82×",
-              "num": 2.82,
-              "deltaText": "较近5次均值 -0.01×"
-            },
-            {
-              "label": "一级交易商",
-              "valueText": "29.7%",
-              "num": 29.7,
-              "deltaText": "较均值 -1.8pct"
-            },
-            {
-              "label": "间接投标",
-              "valueText": "65.7%",
-              "num": 65.7
-            },
-            {
-              "label": "直接投标",
-              "valueText": "4.7%",
-              "num": 4.7
-            }
-          ],
-          "prevCurve": [
-            4.34,
-            4.62,
-            4.83,
-            4.87,
-            4.93,
-            5.01,
-            5.12,
-            5.51,
-            5.46
-          ],
-          "curve": [
-            4.33,
-            4.6,
-            4.8,
-            4.84,
-            4.9,
-            4.99,
-            5.1,
-            5.5,
-            5.46
-          ],
-          "shiftsBp": [
-            -1,
-            -2,
-            -3,
-            -3,
-            -3,
-            -2,
-            -2,
-            -1,
-            0
-          ],
-          "real10Bp": -3,
-          "be10Bp": 1,
-          "regimeTag": "超短端平稳",
-          "regimeTone": "mixed",
-          "confounders": [
-            "美国零售销售"
-          ],
-          "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261117_1.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
         }
       ]
