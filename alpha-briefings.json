@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0_cloud_daily_briefings",
-  "updatedAtUtc": "2026-12-25T01:29:28.693777+00:00",
+  "updatedAtUtc": "2026-12-25T17:17:32.909927+00:00",
   "totalCatalogIdeas": 12,
   "latestAsOfDate": "2026-12-24",
   "entries": [
@@ -8,7 +8,7 @@
       "asOfDate": "2026-12-24",
       "execDate": "2026-12-28",
       "valuationEndDate": "2026-12-29",
-      "generatedAtUtc": "2026-12-25T01:29:28.693648+00:00",
+      "generatedAtUtc": "2026-12-25T17:17:32.909871+00:00",
       "g1AllPassed": true,
       "g1Count": "4/4",
       "marketSnapshot": {
@@ -34,7 +34,7 @@
       "reviews": {
         "ultra": {
           "hasSettlement": true,
-          "summary": "最新已结算前瞻期 2026-12-23 → 2026-12-24：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 TU（+0 美元），拖累腿 TU（+0 美元）。累计 G6 进度 17 / 20 天，累计净值 -44,538 美元（-0.45%）。",
+          "summary": "最新已结算前瞻期 2026-12-23 → 2026-12-24：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 TU（+0 美元），拖累腿 TU（+0 美元）。累计 G6 进度 15 / 20 天，累计净值 -11,353 美元（-0.11%）。",
           "latestSettled": {
             "execDate": "2026-12-23",
             "valuationEndDate": "2026-12-24",
@@ -64,21 +64,21 @@
               }
             ]
           },
-          "cumCmeNetUsd": -44537.5,
-          "cumCmeNetPct": -0.445,
-          "cumEtfOpenNetUsd": -11592.3,
-          "cumEtfCloseNetUsd": -27296.5,
-          "cmeVsEtfCloseUsd": -17241.0,
-          "g6Settled": 17,
+          "cumCmeNetUsd": -11353.0,
+          "cumCmeNetPct": -0.114,
+          "cumEtfOpenNetUsd": -778.1,
+          "cumEtfCloseNetUsd": -1612.8,
+          "cmeVsEtfCloseUsd": -9740.2,
+          "g6Settled": 15,
           "g6Target": 20,
-          "forwardSharpe": -3.67,
-          "forwardHitRatePct": 11.8,
+          "forwardSharpe": -1.16,
+          "forwardHitRatePct": 13.3,
           "histBenchmarkSr": 1.76,
           "histBenchmarkMaxDd": -4.1
         },
         "enhanced": {
           "hasSettlement": true,
-          "summary": "最新已结算前瞻期 2026-12-23 → 2026-12-24：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 TU（+0 美元），拖累腿 TU（+0 美元）。累计 G6 进度 17 / 20 天，累计净值 -43,547 美元（-0.43%）。",
+          "summary": "最新已结算前瞻期 2026-12-23 → 2026-12-24：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 TU（+0 美元），拖累腿 TU（+0 美元）。累计 G6 进度 15 / 20 天，累计净值 -10,134 美元（-0.10%）。",
           "latestSettled": {
             "execDate": "2026-12-23",
             "valuationEndDate": "2026-12-24",
@@ -108,15 +108,15 @@
               }
             ]
           },
-          "cumCmeNetUsd": -43546.7,
-          "cumCmeNetPct": -0.435,
-          "cumEtfOpenNetUsd": -11592.3,
-          "cumEtfCloseNetUsd": -27296.5,
-          "cmeVsEtfCloseUsd": -16250.2,
-          "g6Settled": 17,
+          "cumCmeNetUsd": -10133.7,
+          "cumCmeNetPct": -0.101,
+          "cumEtfOpenNetUsd": -778.1,
+          "cumEtfCloseNetUsd": -1612.8,
+          "cmeVsEtfCloseUsd": -8520.9,
+          "g6Settled": 15,
           "g6Target": 20,
-          "forwardSharpe": -3.72,
-          "forwardHitRatePct": 11.8,
+          "forwardSharpe": -1.1,
+          "forwardHitRatePct": 13.3,
           "histBenchmarkSr": 1.66,
           "histBenchmarkMaxDd": -4.5
         }
@@ -125,9 +125,9 @@
         "ultra": {
           "actionSummary": {
             "verdict": "TRADE_REQUIRED",
-            "headline": "今日需调仓执行（变动：TU +62手 / UXY +29手）",
+            "headline": "今日需调仓执行（变动：TU +63手 / UXY +29手）",
             "subtext": "活跃支柱：EOM 做多(第1/3天)。请于纽约盘 08:30–11:30 ET 流动性充裕时段按下方「今日动作」列完成调仓。",
-            "totalAbsDeltaLots": 91,
+            "totalAbsDeltaLots": 92,
             "optimalWindowEt": "08:30–11:30 ET（早盘数据消化后、午盘前）",
             "isPreHolidayThin": false,
             "preHolidayNote": null,
@@ -221,8 +221,8 @@
               "symbol": "TNZ26.CBT",
               "contractCode": "UXYZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 107.65625,
-              "refDate": "2026-12-21",
+              "refPrice": 107.28125,
+              "refDate": "2026-12-24",
               "pointValueUsd": 1000.0,
               "dv01PerLotUsd": 87.42,
               "prevTargetLots": 0,
@@ -240,8 +240,8 @@
               "symbol": "UBZ26.CBT",
               "contractCode": "WNZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 107.84375,
-              "refDate": "2026-12-21",
+              "refPrice": 106.96875,
+              "refDate": "2026-12-24",
               "pointValueUsd": 1000.0,
               "dv01PerLotUsd": 177.94,
               "prevTargetLots": 0,
@@ -257,9 +257,9 @@
         "enhanced": {
           "actionSummary": {
             "verdict": "TRADE_REQUIRED",
-            "headline": "今日需调仓执行（变动：TU +63手 / TY +36手）",
+            "headline": "今日需调仓执行（变动：TU +64手 / TY +36手）",
             "subtext": "活跃支柱：EOM 做多(第1/3天)。请于纽约盘 08:30–11:30 ET 流动性充裕时段按下方「今日动作」列完成调仓。",
-            "totalAbsDeltaLots": 99,
+            "totalAbsDeltaLots": 100,
             "optimalWindowEt": "08:30–11:30 ET（早盘数据消化后、午盘前）",
             "isPreHolidayThin": false,
             "preHolidayNote": null,
@@ -353,8 +353,8 @@
               "symbol": "ZNZ26.CBT",
               "contractCode": "TYZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 106.109375,
-              "refDate": "2026-12-21",
+              "refPrice": 105.890625,
+              "refDate": "2026-12-24",
               "pointValueUsd": 1000.0,
               "dv01PerLotUsd": 64.51,
               "prevTargetLots": 0,
@@ -372,8 +372,8 @@
               "symbol": "UBZ26.CBT",
               "contractCode": "WNZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 107.84375,
-              "refDate": "2026-12-21",
+              "refPrice": 106.96875,
+              "refDate": "2026-12-24",
               "pointValueUsd": 1000.0,
               "dv01PerLotUsd": 177.94,
               "prevTargetLots": 0,
