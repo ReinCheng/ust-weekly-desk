@@ -101,9 +101,9 @@
         "cmeCostUsd": 647.6,
         "cmeNetUsd": -34803.9,
         "cmeNetPct": -0.348,
-        "etfOpenNetUsd": -4396.6,
+        "etfOpenNetUsd": -4396.7,
         "etfOpenNetPct": -0.044,
-        "etfCloseNetUsd": -22281.8,
+        "etfCloseNetUsd": -22282.2,
         "etfCloseNetPct": -0.2228,
         "legs": [
           {
@@ -244,9 +244,9 @@
         "cmeCostUsd": 647.1,
         "cmeNetUsd": -32905.0,
         "cmeNetPct": -0.3291,
-        "etfOpenNetUsd": -4396.6,
+        "etfOpenNetUsd": -4396.7,
         "etfOpenNetPct": -0.044,
-        "etfCloseNetUsd": -22281.8,
+        "etfCloseNetUsd": -22282.2,
         "etfCloseNetPct": -0.2228,
         "legs": [
           {
@@ -921,9 +921,9 @@
         "cmeCostUsd": 212.8,
         "cmeNetUsd": 9443.4,
         "cmeNetPct": 0.0944,
-        "etfOpenNetUsd": 5227.9,
+        "etfOpenNetUsd": 5227.1,
         "etfOpenNetPct": 0.0523,
-        "etfCloseNetUsd": 14169.8,
+        "etfCloseNetUsd": 14169.2,
         "etfCloseNetPct": 0.1417,
         "legs": [
           {
@@ -1144,9 +1144,9 @@
         "cmeCostUsd": 202.6,
         "cmeNetUsd": 10500.5,
         "cmeNetPct": 0.105,
-        "etfOpenNetUsd": 5227.9,
+        "etfOpenNetUsd": 5227.1,
         "etfOpenNetPct": 0.0523,
-        "etfCloseNetUsd": 14169.8,
+        "etfCloseNetUsd": 14169.2,
         "etfCloseNetPct": 0.1417,
         "legs": [
           {
@@ -7589,5 +7589,5 @@
       "settlement": null
     }
   ],
-  "updatedAtUtc": "2026-12-26T01:24:37.335542+00:00"
+  "updatedAtUtc": "2026-12-26T16:31:45.700537+00:00"
 }
