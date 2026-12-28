@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T18:56:52.752Z",
-  "curveThrough": "2026-12-24",
+  "generatedAt": "2026-12-28T22:54:34.987Z",
+  "curveThrough": "2026-12-28",
   "series": {
     "auction:10y-nominal": {
       "key": "auction:10y-nominal",
@@ -10561,9 +10561,7 @@
           "be10Bp": -2,
           "regimeTag": "牛陡 Bull Steep",
           "regimeTone": "bull",
-          "confounders": [
-            "初请失业金"
-          ],
+          "confounders": [],
           "sourceUrl": "https://www.bls.gov/news.release/archives/prod2_11052026.htm",
           "sourceName": "BLS 官方发布原文"
         },
