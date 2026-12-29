@@ -7090,7 +7090,7 @@
             "leg": "FV",
             "lots": 0,
             "entrySettle": 104.429688,
-            "exitSettle": 104.507812,
+            "exitSettle": 104.570312,
             "exitDate": "2026-12-28",
             "pnlUsd": 0.0
           }
@@ -7291,7 +7291,7 @@
             "leg": "FV",
             "lots": 0,
             "entrySettle": 104.429688,
-            "exitSettle": 104.507812,
+            "exitSettle": 104.570312,
             "exitDate": "2026-12-28",
             "pnlUsd": 0.0
           }
@@ -7999,5 +7999,5 @@
       "settlement": null
     }
   ],
-  "updatedAtUtc": "2026-12-28T20:56:54.677763+00:00"
+  "updatedAtUtc": "2026-12-29T03:47:53.572093+00:00"
 }
