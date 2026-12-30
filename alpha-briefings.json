@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0_cloud_daily_briefings",
-  "updatedAtUtc": "2026-12-30T01:59:03.136997+00:00",
+  "updatedAtUtc": "2026-12-30T17:50:41.038156+00:00",
   "totalCatalogIdeas": 12,
   "latestAsOfDate": "2026-12-29",
   "entries": [
@@ -8,7 +8,7 @@
       "asOfDate": "2026-12-29",
       "execDate": "2026-12-30",
       "valuationEndDate": "2026-12-31",
-      "generatedAtUtc": "2026-12-30T01:59:03.136923+00:00",
+      "generatedAtUtc": "2026-12-30T17:50:41.038078+00:00",
       "g1AllPassed": true,
       "g1Count": "4/4",
       "marketSnapshot": {
@@ -125,9 +125,9 @@
         "ultra": {
           "actionSummary": {
             "verdict": "HOLD_MOSTLY",
-            "headline": "续持为主（仅微调 1 手，已在仓可忽略省点差）",
+            "headline": "续持为主（仅微调 0 手，已在仓可忽略省点差）",
             "subtext": "活跃支柱延续：EOM 做多(第3/3天)。如果你昨日已在仓，今日可按兵不动；若今天首次建仓，直接按「今日目标」列下单。",
-            "totalAbsDeltaLots": 1,
+            "totalAbsDeltaLots": 0,
             "optimalWindowEt": "08:30–11:30 ET（早盘数据消化后、午盘前）",
             "isPreHolidayThin": false,
             "preHolidayNote": null,
@@ -185,7 +185,7 @@
               "symbol": "ZTZ26.CBT",
               "contractCode": "TUZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 101.875,
+              "refPrice": 101.894531,
               "refDate": "2026-12-29",
               "pointValueUsd": 2000.0,
               "dv01PerLotUsd": 34.03,
@@ -240,7 +240,7 @@
               "symbol": "UBZ26.CBT",
               "contractCode": "WN",
               "rolledAheadOfFnd": false,
-              "refPrice": 106.625,
+              "refPrice": 106.59375,
               "refDate": "2026-12-29",
               "pointValueUsd": 1000.0,
               "dv01PerLotUsd": 175.93,
@@ -257,9 +257,9 @@
         "enhanced": {
           "actionSummary": {
             "verdict": "HOLD_MOSTLY",
-            "headline": "续持为主（仅微调 1 手，已在仓可忽略省点差）",
+            "headline": "续持为主（仅微调 0 手，已在仓可忽略省点差）",
             "subtext": "活跃支柱延续：EOM 做多(第3/3天)。如果你昨日已在仓，今日可按兵不动；若今天首次建仓，直接按「今日目标」列下单。",
-            "totalAbsDeltaLots": 1,
+            "totalAbsDeltaLots": 0,
             "optimalWindowEt": "08:30–11:30 ET（早盘数据消化后、午盘前）",
             "isPreHolidayThin": false,
             "preHolidayNote": null,
@@ -317,7 +317,7 @@
               "symbol": "ZTZ26.CBT",
               "contractCode": "TUZ26",
               "rolledAheadOfFnd": false,
-              "refPrice": 101.875,
+              "refPrice": 101.894531,
               "refDate": "2026-12-29",
               "pointValueUsd": 2000.0,
               "dv01PerLotUsd": 34.03,
@@ -372,7 +372,7 @@
               "symbol": "UBZ26.CBT",
               "contractCode": "WN",
               "rolledAheadOfFnd": false,
-              "refPrice": 106.625,
+              "refPrice": 106.59375,
               "refDate": "2026-12-29",
               "pointValueUsd": 1000.0,
               "dv01PerLotUsd": 175.93,
