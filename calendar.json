@@ -7485,6 +7485,20 @@
     "week": "2027-01-04",
     "events": [
       {
+        "id": "fed-barr-2027-01-04-0800",
+        "date": "2027-01-04",
+        "time": "08:00",
+        "title": "Panel Discussion - Governor Michael S. Barr 公开讲话",
+        "detail": "Artificial Intelligence: Implications for Productivity, Growth, and Policy · Panel Discussion - Governor Michael S. Barr",
+        "category": "fed",
+        "kind": "speech",
+        "impact": 3,
+        "status": "confirmed",
+        "source": "fed",
+        "url": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+        "officialDate": "2026-12-31"
+      },
+      {
         "id": "tsy-13w-bill-2027-01-04",
         "date": "2027-01-04",
         "time": "11:30",
@@ -7515,6 +7529,20 @@
         "auctionKey": "26w-bill"
       },
       {
+        "id": "fed-cook-2027-01-04-1430",
+        "date": "2027-01-04",
+        "time": "14:30",
+        "title": "Panel Discussion - Governor Lisa D. Cook 公开讲话",
+        "detail": "How Generative AI is Transforming the Practice of Economics · Panel Discussion - Governor Lisa D. Cook",
+        "category": "fed",
+        "kind": "technicalSpeech",
+        "impact": 2,
+        "status": "confirmed",
+        "source": "fed",
+        "url": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+        "officialDate": "2026-12-31"
+      },
+      {
         "id": "bls-job-openings-and-labor-turnover-survey-for-november-2026-2027-01-05",
         "date": "2027-01-05",
         "time": "10:00",
@@ -7542,6 +7570,34 @@
         "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/A_20261231_3.pdf",
         "officialDate": "2026-12-31",
         "auctionKey": "6w-bill"
+      },
+      {
+        "id": "fed-jefferson-2027-01-06-0925",
+        "date": "2027-01-06",
+        "time": "09:25",
+        "title": "Philip N. Jefferson 公开讲话",
+        "detail": "Welcoming Remarks · Vice Chair Philip N. Jefferson",
+        "category": "fed",
+        "kind": "technicalSpeech",
+        "impact": 2,
+        "status": "confirmed",
+        "source": "fed",
+        "url": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+        "officialDate": "2026-12-31"
+      },
+      {
+        "id": "fed-bowman-2027-01-06-1700",
+        "date": "2027-01-06",
+        "time": "17:00",
+        "title": "Michelle W. Bowman 公开讨论",
+        "detail": "To be announced. · Vice Chair for Supervision Michelle W. Bowman",
+        "category": "fed",
+        "kind": "technicalSpeech",
+        "impact": 2,
+        "status": "confirmed",
+        "source": "fed",
+        "url": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+        "officialDate": "2026-12-31"
       },
       {
         "id": "tsy-17w-bill-2027-01-06",
@@ -7587,6 +7643,20 @@
         "officialDate": "2026-12-31"
       },
       {
+        "id": "fed-jefferson-2027-01-07-1200",
+        "date": "2027-01-07",
+        "time": "12:00",
+        "title": "Philip N. Jefferson 公开讲话",
+        "detail": "How Bank Lending Practices Inform Monetary Policymaking · Vice Chair Philip N. Jefferson",
+        "category": "fed",
+        "kind": "speech",
+        "impact": 3,
+        "status": "confirmed",
+        "source": "fed",
+        "url": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+        "officialDate": "2026-12-31"
+      },
+      {
         "id": "fed-h41-2027-01-07",
         "date": "2027-01-07",
         "time": "16:30",
@@ -7598,7 +7668,7 @@
         "status": "confirmed",
         "source": "fed",
         "url": "https://www.federalreserve.gov/newsevents/2027-january.htm",
-        "officialDate": "2026-12-21"
+        "officialDate": "2026-12-31"
       },
       {
         "id": "tsy-4w-bill-2027-01-07",
@@ -7663,87 +7733,87 @@
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:13.167Z",
+        "checkedAt": "2026-12-31T22:28:29.125Z",
         "officialUpdate": "2026-12-31",
         "count": 3
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:13.167Z",
+        "checkedAt": "2026-12-31T22:28:29.125Z",
         "officialUpdate": "2026-11-05",
         "count": 6
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:13.167Z",
+        "checkedAt": "2026-12-31T22:28:29.125Z",
         "officialUpdate": "2026-11-09",
         "count": 2
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:13.167Z",
+        "checkedAt": "2026-12-31T22:28:29.125Z",
         "officialUpdate": "2026-12-31",
         "count": 0
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:13.167Z",
+        "checkedAt": "2026-12-31T22:28:29.125Z",
         "officialUpdate": "2026-12-31",
         "count": 2
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:13.167Z",
-        "officialUpdate": "2026-12-21",
-        "count": 1
+        "checkedAt": "2026-12-31T22:28:29.125Z",
+        "officialUpdate": "2026-12-31",
+        "count": 6
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:13.167Z",
+        "checkedAt": "2026-12-31T22:28:29.125Z",
         "officialUpdate": "2026-12-30",
         "count": 0
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:13.167Z",
+        "checkedAt": "2026-12-31T22:28:29.125Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:13.167Z",
+        "checkedAt": "2026-12-31T22:28:29.125Z",
         "count": 0
       },
       {
         "id": "nyse",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:13.167Z",
+        "checkedAt": "2026-12-31T22:28:29.125Z",
         "officialUpdate": "2026-12-31",
         "count": 0
       },
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:13.167Z",
+        "checkedAt": "2026-12-31T22:28:29.125Z",
         "count": 0
       },
       {
         "id": "curve",
         "state": "cached",
-        "checkedAt": "2026-12-31T21:30:13.167Z",
+        "checkedAt": "2026-12-31T22:28:29.125Z",
         "count": 0
       }
     ],
     "curve": [],
-    "refreshedAt": "2026-12-31T21:30:13.167Z"
+    "refreshedAt": "2026-12-31T22:28:29.125Z"
   },
   "2027-01-11": {
     "week": "2027-01-11",
