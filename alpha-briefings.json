@@ -1,9 +1,399 @@
 {
   "schemaVersion": "1.0_cloud_daily_briefings",
-  "updatedAtUtc": "2026-12-30T17:50:41.038156+00:00",
+  "updatedAtUtc": "2026-12-31T01:47:16.973117+00:00",
   "totalCatalogIdeas": 12,
-  "latestAsOfDate": "2026-12-29",
+  "latestAsOfDate": "2026-12-30",
   "entries": [
+    {
+      "asOfDate": "2026-12-30",
+      "execDate": "2026-12-31",
+      "valuationEndDate": "2027-01-04",
+      "generatedAtUtc": "2026-12-31T01:47:16.973035+00:00",
+      "g1AllPassed": true,
+      "g1Count": "4/4",
+      "marketSnapshot": {
+        "date": "2026-12-30",
+        "ust2y": 4.83,
+        "ust5y": 4.87,
+        "ust10y": 5.06,
+        "ust30y": 5.47,
+        "s2s10sBp": 23.0,
+        "s5s30sBp": 60.0,
+        "move": 88.64
+      },
+      "regimeDiagnosis": {
+        "volRegime": "偏高波动温和降仓",
+        "volTone": "warn",
+        "volNote": "^MOVE=88.6 高于 252d 75 分位 (89.6)，系统自动按 0.90× 轻度降仓，兼顾收益与回撤控制。",
+        "curveShape": "正斜率陡峭",
+        "dailyMoveSummary": "上一交易日美债收线：2Y 4.83% (-2.0bp) · 10Y 5.06% (-1.0bp) · 30Y 5.47% (+1.0bp)，2s10s=+23.0bp (+1.0bp) / 5s30s=+60.0bp（正斜率陡峭）。",
+        "d2yBp": -2.0,
+        "d10yBp": -1.0,
+        "d30yBp": 1.0
+      },
+      "reviews": {
+        "ultra": {
+          "hasSettlement": true,
+          "summary": "最新已结算前瞻期 2026-12-24 → 2026-12-28：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 TU（-0 美元），拖累腿 TU（-0 美元）。累计 G6 进度 16 / 20 天，累计净值 -11,353 美元（-0.11%）。",
+          "latestSettled": {
+            "execDate": "2026-12-24",
+            "valuationEndDate": "2026-12-28",
+            "cmeNetUsd": 0.0,
+            "cmeNetPct": 0.0,
+            "cmeCostUsd": 0.0,
+            "etfOpenNetUsd": 0.0,
+            "etfCloseNetUsd": 0.0,
+            "legs": [
+              {
+                "symbol": "ZTZ26.CBT",
+                "leg": "TU",
+                "lots": 0,
+                "entrySettle": 101.890625,
+                "exitSettle": 101.882812,
+                "exitDate": "2026-12-28",
+                "pnlUsd": -0.0
+              },
+              {
+                "symbol": "ZFZ26.CBT",
+                "leg": "FV",
+                "lots": 0,
+                "entrySettle": 104.429688,
+                "exitSettle": 104.484375,
+                "exitDate": "2026-12-28",
+                "pnlUsd": 0.0
+              }
+            ]
+          },
+          "cumCmeNetUsd": -11353.0,
+          "cumCmeNetPct": -0.114,
+          "cumEtfOpenNetUsd": -779.0,
+          "cumEtfCloseNetUsd": -1613.8,
+          "cmeVsEtfCloseUsd": -9739.2,
+          "g6Settled": 16,
+          "g6Target": 20,
+          "forwardSharpe": -1.13,
+          "forwardHitRatePct": 12.5,
+          "histBenchmarkSr": 1.75,
+          "histBenchmarkMaxDd": -4.1
+        },
+        "enhanced": {
+          "hasSettlement": true,
+          "summary": "最新已结算前瞻期 2026-12-24 → 2026-12-28：Auto CME 净盈亏 +0 美元（+0.00%），同期零换月 ETF 早盘 +0 / 收盘 +0 美元。最佳腿 TU（-0 美元），拖累腿 TU（-0 美元）。累计 G6 进度 16 / 20 天，累计净值 -10,134 美元（-0.10%）。",
+          "latestSettled": {
+            "execDate": "2026-12-24",
+            "valuationEndDate": "2026-12-28",
+            "cmeNetUsd": 0.0,
+            "cmeNetPct": 0.0,
+            "cmeCostUsd": 0.0,
+            "etfOpenNetUsd": 0.0,
+            "etfCloseNetUsd": 0.0,
+            "legs": [
+              {
+                "symbol": "ZTZ26.CBT",
+                "leg": "TU",
+                "lots": 0,
+                "entrySettle": 101.890625,
+                "exitSettle": 101.882812,
+                "exitDate": "2026-12-28",
+                "pnlUsd": -0.0
+              },
+              {
+                "symbol": "ZFZ26.CBT",
+                "leg": "FV",
+                "lots": 0,
+                "entrySettle": 104.429688,
+                "exitSettle": 104.484375,
+                "exitDate": "2026-12-28",
+                "pnlUsd": 0.0
+              }
+            ]
+          },
+          "cumCmeNetUsd": -10133.7,
+          "cumCmeNetPct": -0.101,
+          "cumEtfOpenNetUsd": -779.0,
+          "cumEtfCloseNetUsd": -1613.8,
+          "cmeVsEtfCloseUsd": -8519.9,
+          "g6Settled": 16,
+          "g6Target": 20,
+          "forwardSharpe": -1.06,
+          "forwardHitRatePct": 12.5,
+          "histBenchmarkSr": 1.65,
+          "histBenchmarkMaxDd": -4.5
+        }
+      },
+      "nextAction": {
+        "ultra": {
+          "actionSummary": {
+            "verdict": "TRADE_REQUIRED",
+            "headline": "今日需调仓执行（变动：TU -63手 / UXY -29手）",
+            "subtext": "活跃支柱：。请于纽约盘 08:30–11:30 ET 流动性充裕时段按下方「今日动作」列完成调仓。",
+            "totalAbsDeltaLots": 92,
+            "optimalWindowEt": "08:30–11:30 ET（早盘数据消化后、午盘前）",
+            "isPreHolidayThin": true,
+            "preHolidayNote": "节假日前夕流动性提示：次日休市，本笔估值跨至 2027-01-04，午后盘口易变薄，建议上午 08:30–11:30 ET 观察或执行。",
+            "nextUnwindSummary": "当前无持仓待平仓"
+          },
+          "pillars": {
+            "eom": {
+              "active": false,
+              "state": 0,
+              "daysHeld": 0,
+              "maxDays": 3,
+              "entryDate": null,
+              "expectedUnwindDate": null,
+              "unwindText": "非月末窗口（距月末剩 0 交易日 · 最后 3 日自动触发）"
+            },
+            "preAuction": {
+              "active": false,
+              "state": 0,
+              "daysHeld": 0,
+              "maxDays": 3,
+              "entryDate": null,
+              "expectedUnwindDate": null,
+              "unwindText": "通常每月 8–13 号 10Y/30Y 拍卖，公告后自动进入 A-4..A-2 做空"
+            },
+            "curve2s10s": {
+              "active": false,
+              "state": 0,
+              "daysHeld": 0,
+              "maxDays": 10,
+              "entryDate": null,
+              "hardStopDate": null,
+              "move5dBp": 6.0,
+              "bpGapToExit": null,
+              "exitDirection": null,
+              "unwindText": "Z 在死区内（需突破 ±1.25 入场）"
+            },
+            "curve5s30s": {
+              "active": false,
+              "state": 0,
+              "daysHeld": 0,
+              "maxDays": 10,
+              "entryDate": null,
+              "hardStopDate": null,
+              "move5dBp": 5.0,
+              "bpGapToExit": null,
+              "exitDirection": null,
+              "unwindText": "Z 在死区内（需突破 ±1.25 入场）"
+            }
+          },
+          "netDv01Usd": 0.0,
+          "grossDv01Usd": 0.0,
+          "contracts": [
+            {
+              "leg": "TU",
+              "symbol": "ZTZ26.CBT",
+              "contractCode": "TUZ26",
+              "rolledAheadOfFnd": false,
+              "refPrice": 101.925781,
+              "refDate": "2026-12-30",
+              "pointValueUsd": 2000.0,
+              "dv01PerLotUsd": 34.04,
+              "prevTargetLots": 63,
+              "targetLots": 0,
+              "deltaLots": -63,
+              "actionCode": "UNWIND",
+              "targetDv01Usd": 0.0,
+              "owners": [],
+              "unwindHint": "当前无活跃支柱（空仓）"
+            },
+            {
+              "leg": "FV",
+              "symbol": "ZFZ26.CBT",
+              "contractCode": "FVZ26",
+              "rolledAheadOfFnd": false,
+              "refPrice": 104.664062,
+              "refDate": "2026-12-30",
+              "pointValueUsd": 1000.0,
+              "dv01PerLotUsd": 40.92,
+              "prevTargetLots": 0,
+              "targetLots": 0,
+              "deltaLots": 0,
+              "actionCode": "FLAT",
+              "targetDv01Usd": 0.0,
+              "owners": [],
+              "unwindHint": "当前无活跃支柱（空仓）"
+            },
+            {
+              "leg": "UXY",
+              "symbol": "TNZ26.CBT",
+              "contractCode": "UXY",
+              "rolledAheadOfFnd": false,
+              "refPrice": 106.78125,
+              "refDate": "2026-12-30",
+              "pointValueUsd": 1000.0,
+              "dv01PerLotUsd": 86.71,
+              "prevTargetLots": 29,
+              "targetLots": 0,
+              "deltaLots": -29,
+              "actionCode": "UNWIND",
+              "targetDv01Usd": 0.0,
+              "owners": [],
+              "unwindHint": "当前无活跃支柱（空仓）"
+            },
+            {
+              "leg": "WN",
+              "symbol": "UBZ26.CBT",
+              "contractCode": "WN",
+              "rolledAheadOfFnd": false,
+              "refPrice": 105.84375,
+              "refDate": "2026-12-30",
+              "pointValueUsd": 1000.0,
+              "dv01PerLotUsd": 174.64,
+              "prevTargetLots": 0,
+              "targetLots": 0,
+              "deltaLots": 0,
+              "actionCode": "FLAT",
+              "targetDv01Usd": 0.0,
+              "owners": [],
+              "unwindHint": "当前无活跃支柱（空仓）"
+            }
+          ]
+        },
+        "enhanced": {
+          "actionSummary": {
+            "verdict": "TRADE_REQUIRED",
+            "headline": "今日需调仓执行（变动：TU -64手 / TY -37手）",
+            "subtext": "活跃支柱：。请于纽约盘 08:30–11:30 ET 流动性充裕时段按下方「今日动作」列完成调仓。",
+            "totalAbsDeltaLots": 101,
+            "optimalWindowEt": "08:30–11:30 ET（早盘数据消化后、午盘前）",
+            "isPreHolidayThin": true,
+            "preHolidayNote": "节假日前夕流动性提示：次日休市，本笔估值跨至 2027-01-04，午后盘口易变薄，建议上午 08:30–11:30 ET 观察或执行。",
+            "nextUnwindSummary": "当前无持仓待平仓"
+          },
+          "pillars": {
+            "eom": {
+              "active": false,
+              "state": 0,
+              "daysHeld": 0,
+              "maxDays": 3,
+              "entryDate": null,
+              "expectedUnwindDate": null,
+              "unwindText": "非月末窗口（距月末剩 0 交易日 · 最后 3 日自动触发）"
+            },
+            "preAuction": {
+              "active": false,
+              "state": 0,
+              "daysHeld": 0,
+              "maxDays": 3,
+              "entryDate": null,
+              "expectedUnwindDate": null,
+              "unwindText": "通常每月 8–13 号 10Y/30Y 拍卖，公告后自动进入 A-4..A-2 做空"
+            },
+            "curve2s10s": {
+              "active": false,
+              "state": 0,
+              "daysHeld": 0,
+              "maxDays": 10,
+              "entryDate": null,
+              "hardStopDate": null,
+              "move5dBp": 6.0,
+              "bpGapToExit": null,
+              "exitDirection": null,
+              "unwindText": "Z 在死区内（需突破 ±1.25 入场）"
+            },
+            "curve5s30s": {
+              "active": false,
+              "state": 0,
+              "daysHeld": 0,
+              "maxDays": 10,
+              "entryDate": null,
+              "hardStopDate": null,
+              "move5dBp": 5.0,
+              "bpGapToExit": null,
+              "exitDirection": null,
+              "unwindText": "Z 在死区内（需突破 ±1.25 入场）"
+            }
+          },
+          "netDv01Usd": 0.0,
+          "grossDv01Usd": 0.0,
+          "contracts": [
+            {
+              "leg": "TU",
+              "symbol": "ZTZ26.CBT",
+              "contractCode": "TUZ26",
+              "rolledAheadOfFnd": false,
+              "refPrice": 101.925781,
+              "refDate": "2026-12-30",
+              "pointValueUsd": 2000.0,
+              "dv01PerLotUsd": 34.04,
+              "prevTargetLots": 64,
+              "targetLots": 0,
+              "deltaLots": -64,
+              "actionCode": "UNWIND",
+              "targetDv01Usd": 0.0,
+              "owners": [],
+              "unwindHint": "当前无活跃支柱（空仓）"
+            },
+            {
+              "leg": "FV",
+              "symbol": "ZFZ26.CBT",
+              "contractCode": "FVZ26",
+              "rolledAheadOfFnd": false,
+              "refPrice": 104.664062,
+              "refDate": "2026-12-30",
+              "pointValueUsd": 1000.0,
+              "dv01PerLotUsd": 40.92,
+              "prevTargetLots": 0,
+              "targetLots": 0,
+              "deltaLots": 0,
+              "actionCode": "FLAT",
+              "targetDv01Usd": 0.0,
+              "owners": [],
+              "unwindHint": "当前无活跃支柱（空仓）"
+            },
+            {
+              "leg": "TY",
+              "symbol": "ZNZ26.CBT",
+              "contractCode": "TY",
+              "rolledAheadOfFnd": false,
+              "refPrice": 105.59375,
+              "refDate": "2026-12-30",
+              "pointValueUsd": 1000.0,
+              "dv01PerLotUsd": 64.2,
+              "prevTargetLots": 37,
+              "targetLots": 0,
+              "deltaLots": -37,
+              "actionCode": "UNWIND",
+              "targetDv01Usd": 0.0,
+              "owners": [],
+              "unwindHint": "当前无活跃支柱（空仓）"
+            },
+            {
+              "leg": "WN",
+              "symbol": "UBZ26.CBT",
+              "contractCode": "WN",
+              "rolledAheadOfFnd": false,
+              "refPrice": 105.84375,
+              "refDate": "2026-12-30",
+              "pointValueUsd": 1000.0,
+              "dv01PerLotUsd": 174.64,
+              "prevTargetLots": 0,
+              "targetLots": 0,
+              "deltaLots": 0,
+              "actionCode": "FLAT",
+              "targetDv01Usd": 0.0,
+              "owners": [],
+              "unwindHint": "当前无活跃支柱（空仓）"
+            }
+          ]
+        }
+      },
+      "researchSpotlight": {
+        "id": "IDEA-001",
+        "title": "月末周 5Y/7Y 拍卖腹部承压 × 2s5s10s 蝶式（Belly Fly）结构套利",
+        "instruments": "CME TU / FV / UXY（DV01 中性 2s5s10s Fly）或 2Y/5Y/10Y OTR",
+        "category": "拍卖供给 × 曲率",
+        "horizon": "3–5 交易日",
+        "priorConfidencePct": 58,
+        "mechanism": "Core3 的 P2 只覆盖月中（8–13号）10Y/30Y 拍卖，忽略了每月第 4 周（21–28号）集中发行的 2Y/5Y/7Y 中期国债拍卖。一级交易商拍前承销 5Y/7Y 会将 5Y 腹部相对 2Y/10Y 两翼压出折价（2×5Y−2Y−10Y 走扩）；拍后空头回补叠加月末买盘推动腹部收敛。",
+        "publicFeeds": "FiscalData 2Y/5Y/7Y 官方 announcementDate & auctionDate（严格 <= T-1）+ 财政部日终 2Y/5Y/10Y + CME TU/FV/UXY（SHY/IEI/IEF 零换月验证）。",
+        "orthogonality": "交易曲线曲率（Curvature），数学上同时对久期水平（P2）和斜率（2s10s/5s30s）近似正交，预期与 Core3 相关性 |ρ| < 0.20。",
+        "costAndFalsification": "3 腿蝶式 50k DV01 成本约 0.15bp（3× 压力 0.45bp），且 5Y/7Y 拍卖紧邻月末 EOM；最大证伪风险是 3 腿点差吞噬 2–4bp 的曲率振幅，需严格剥离 EOM 共线性并过 3× 成本门槛。",
+        "validationPlan": "在 ust-macro-alpha 用 2015–2026 FiscalData 5Y/7Y 拍卖跑 A-3..A-1 空腹部 / A0..A+3 多腹部事件研究，加非拍卖周安慰剂检验与 Core3 残差回归（要求 HAC t >= 2.2）。"
+      },
+      "pmConfidencePct": 86
+    },
     {
       "asOfDate": "2026-12-29",
       "execDate": "2026-12-30",
