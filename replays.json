@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:09:24.883Z",
+  "generatedAt": "2027-01-01T20:22:32.349Z",
   "curveThrough": "2026-12-31",
   "series": {
     "auction:10y-nominal": {
@@ -1310,7 +1310,6 @@
           "regimeTag": "超短端平稳",
           "regimeTone": "mixed",
           "confounders": [
-            "PCE 物价 / 个人收支",
             "耐用品订单初值",
             "5 年期 TIPS 拍卖"
           ],
@@ -2393,7 +2392,6 @@
           "regimeTag": "超短端平稳",
           "regimeTone": "mixed",
           "confounders": [
-            "PCE 物价 / 个人收支",
             "耐用品订单初值",
             "5 年期 TIPS 拍卖"
           ],
@@ -2699,8 +2697,6 @@
           "regimeTag": "超短端平稳",
           "regimeTone": "mixed",
           "confounders": [
-            "美国 GDP",
-            "PCE 物价 / 个人收支",
             "耐用品订单初值"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20260826_2.pdf",
@@ -4026,6 +4022,83 @@
       "methodology": "中标收益率、投标倍数与一/二/三级获配占比直采 TreasuryDirect 官方拍卖结果；市场反应取财政部日终平价与 TIPS 曲线 T-1 → T 变动。",
       "items": [
         {
+          "date": "2026-12-31",
+          "prevDate": "2026-12-30",
+          "period": "续发 · $90bn",
+          "headline": "4.180% · BTC 2.99× · Dealer 30.9%",
+          "readings": [
+            {
+              "label": "最高贴现率",
+              "valueText": "4.180%",
+              "num": 4.18
+            },
+            {
+              "label": "投标倍数",
+              "valueText": "2.99×",
+              "num": 2.99,
+              "deltaText": "较近5次均值 +0.05×"
+            },
+            {
+              "label": "一级交易商",
+              "valueText": "30.9%",
+              "num": 30.9,
+              "deltaText": "较均值 +1.7pct"
+            },
+            {
+              "label": "间接投标",
+              "valueText": "66.3%",
+              "num": 66.3
+            },
+            {
+              "label": "直接投标",
+              "valueText": "2.8%",
+              "num": 2.8
+            }
+          ],
+          "prevCurve": [
+            4.46,
+            4.74,
+            4.83,
+            4.84,
+            4.87,
+            4.95,
+            5.06,
+            5.5,
+            5.47
+          ],
+          "curve": [
+            4.46,
+            4.82,
+            4.98,
+            5,
+            5.04,
+            5.12,
+            5.21,
+            5.62,
+            5.59
+          ],
+          "shiftsBp": [
+            0,
+            8,
+            15,
+            16,
+            17,
+            17,
+            15,
+            12,
+            12
+          ],
+          "real10Bp": 11,
+          "be10Bp": 4,
+          "regimeTag": "超短端平稳",
+          "regimeTone": "mixed",
+          "confounders": [
+            "初请失业金"
+          ],
+          "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261231_1.pdf",
+          "sourceName": "TreasuryDirect 拍卖结果 PDF"
+        },
+        {
           "date": "2026-12-24",
           "prevDate": "2026-12-23",
           "period": "续发 · $90bn",
@@ -4040,13 +4113,13 @@
               "label": "投标倍数",
               "valueText": "2.89×",
               "num": 2.89,
-              "deltaText": "较近4次均值 -0.04×"
+              "deltaText": "较近5次均值 -0.05×"
             },
             {
               "label": "一级交易商",
               "valueText": "27.8%",
               "num": 27.8,
-              "deltaText": "较均值 -1.0pct"
+              "deltaText": "较均值 -1.4pct"
             },
             {
               "label": "间接投标",
@@ -4117,13 +4190,13 @@
               "label": "投标倍数",
               "valueText": "2.94×",
               "num": 2.94,
-              "deltaText": "较近4次均值 +0.01×"
+              "deltaText": "较近5次均值 0.00×"
             },
             {
               "label": "一级交易商",
               "valueText": "30.5%",
               "num": 30.5,
-              "deltaText": "较均值 +1.7pct"
+              "deltaText": "较均值 +1.3pct"
             },
             {
               "label": "间接投标",
@@ -4194,13 +4267,13 @@
               "label": "投标倍数",
               "valueText": "2.92×",
               "num": 2.92,
-              "deltaText": "较近4次均值 -0.01×"
+              "deltaText": "较近5次均值 -0.02×"
             },
             {
               "label": "一级交易商",
               "valueText": "27.4%",
               "num": 27.4,
-              "deltaText": "较均值 -1.4pct"
+              "deltaText": "较均值 -1.8pct"
             },
             {
               "label": "间接投标",
@@ -4273,13 +4346,13 @@
               "label": "投标倍数",
               "valueText": "2.96×",
               "num": 2.96,
-              "deltaText": "较近4次均值 +0.03×"
+              "deltaText": "较近5次均值 +0.02×"
             },
             {
               "label": "一级交易商",
               "valueText": "29.6%",
               "num": 29.6,
-              "deltaText": "较均值 +0.8pct"
+              "deltaText": "较均值 +0.4pct"
             },
             {
               "label": "间接投标",
@@ -5106,8 +5179,6 @@
           "regimeTag": "窄幅震荡",
           "regimeTone": "mixed",
           "confounders": [
-            "美国 GDP",
-            "PCE 物价 / 个人收支",
             "耐用品订单初值"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20260826_3.pdf",
@@ -5192,7 +5263,6 @@
           "regimeTag": "实际与 BE 平稳",
           "regimeTone": "mixed",
           "confounders": [
-            "PCE 物价 / 个人收支",
             "耐用品订单初值"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261223_3.pdf",
@@ -5970,8 +6040,6 @@
           "regimeTone": "bull",
           "confounders": [
             "初请失业金",
-            "美国 GDP",
-            "PCE 物价 / 个人收支",
             "耐用品订单初值"
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261125_3.pdf",
@@ -6048,10 +6116,7 @@
           "be10Bp": -3,
           "regimeTag": "全线牛市下行",
           "regimeTone": "bull",
-          "confounders": [
-            "美国 GDP",
-            "PCE 物价 / 个人收支"
-          ],
+          "confounders": [],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261029_3.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
         },
@@ -6213,6 +6278,83 @@
       "methodology": "中标收益率、投标倍数与一/二/三级获配占比直采 TreasuryDirect 官方拍卖结果；市场反应取财政部日终平价与 TIPS 曲线 T-1 → T 变动。",
       "items": [
         {
+          "date": "2026-12-31",
+          "prevDate": "2026-12-30",
+          "period": "续发 · $95bn",
+          "headline": "4.290% · BTC 2.73× · Dealer 30.0%",
+          "readings": [
+            {
+              "label": "最高贴现率",
+              "valueText": "4.290%",
+              "num": 4.29
+            },
+            {
+              "label": "投标倍数",
+              "valueText": "2.73×",
+              "num": 2.73,
+              "deltaText": "较近5次均值 -0.06×"
+            },
+            {
+              "label": "一级交易商",
+              "valueText": "30.0%",
+              "num": 30,
+              "deltaText": "较均值 -3.3pct"
+            },
+            {
+              "label": "间接投标",
+              "valueText": "64.3%",
+              "num": 64.3
+            },
+            {
+              "label": "直接投标",
+              "valueText": "5.7%",
+              "num": 5.7
+            }
+          ],
+          "prevCurve": [
+            4.46,
+            4.74,
+            4.83,
+            4.84,
+            4.87,
+            4.95,
+            5.06,
+            5.5,
+            5.47
+          ],
+          "curve": [
+            4.46,
+            4.82,
+            4.98,
+            5,
+            5.04,
+            5.12,
+            5.21,
+            5.62,
+            5.59
+          ],
+          "shiftsBp": [
+            0,
+            8,
+            15,
+            16,
+            17,
+            17,
+            15,
+            12,
+            12
+          ],
+          "real10Bp": 11,
+          "be10Bp": 4,
+          "regimeTag": "超短端平稳",
+          "regimeTone": "mixed",
+          "confounders": [
+            "初请失业金"
+          ],
+          "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261231_2.pdf",
+          "sourceName": "TreasuryDirect 拍卖结果 PDF"
+        },
+        {
           "date": "2026-12-24",
           "prevDate": "2026-12-23",
           "period": "续发 · $95bn",
@@ -6227,13 +6369,13 @@
               "label": "投标倍数",
               "valueText": "3.07×",
               "num": 3.07,
-              "deltaText": "较近5次均值 +0.26×"
+              "deltaText": "较近5次均值 +0.28×"
             },
             {
               "label": "一级交易商",
               "valueText": "23.0%",
               "num": 23,
-              "deltaText": "较均值 -9.1pct"
+              "deltaText": "较均值 -10.3pct"
             },
             {
               "label": "间接投标",
@@ -6304,13 +6446,13 @@
               "label": "投标倍数",
               "valueText": "2.81×",
               "num": 2.81,
-              "deltaText": "较近5次均值 0.00×"
+              "deltaText": "较近5次均值 +0.02×"
             },
             {
               "label": "一级交易商",
               "valueText": "31.6%",
               "num": 31.6,
-              "deltaText": "较均值 -0.5pct"
+              "deltaText": "较均值 -1.7pct"
             },
             {
               "label": "间接投标",
@@ -6381,13 +6523,13 @@
               "label": "投标倍数",
               "valueText": "2.53×",
               "num": 2.53,
-              "deltaText": "较近5次均值 -0.28×"
+              "deltaText": "较近5次均值 -0.26×"
             },
             {
               "label": "一级交易商",
               "valueText": "50.9%",
               "num": 50.9,
-              "deltaText": "较均值 +18.8pct"
+              "deltaText": "较均值 +17.6pct"
             },
             {
               "label": "间接投标",
@@ -6460,13 +6602,13 @@
               "label": "投标倍数",
               "valueText": "2.79×",
               "num": 2.79,
-              "deltaText": "较近5次均值 -0.02×"
+              "deltaText": "较近5次均值 0.00×"
             },
             {
               "label": "一级交易商",
               "valueText": "30.9%",
               "num": 30.9,
-              "deltaText": "较均值 -1.2pct"
+              "deltaText": "较均值 -2.4pct"
             },
             {
               "label": "间接投标",
@@ -6521,87 +6663,6 @@
           ],
           "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261203_2.pdf",
           "sourceName": "TreasuryDirect 拍卖结果 PDF"
-        },
-        {
-          "date": "2026-11-25",
-          "prevDate": "2026-11-24",
-          "period": "续发 · $100bn",
-          "headline": "4.120% · BTC 2.86× · Dealer 24.3%",
-          "readings": [
-            {
-              "label": "最高贴现率",
-              "valueText": "4.120%",
-              "num": 4.12
-            },
-            {
-              "label": "投标倍数",
-              "valueText": "2.86×",
-              "num": 2.86,
-              "deltaText": "较近5次均值 +0.05×"
-            },
-            {
-              "label": "一级交易商",
-              "valueText": "24.3%",
-              "num": 24.3,
-              "deltaText": "较均值 -7.8pct"
-            },
-            {
-              "label": "间接投标",
-              "valueText": "70.4%",
-              "num": 70.4
-            },
-            {
-              "label": "直接投标",
-              "valueText": "5.3%",
-              "num": 5.3
-            }
-          ],
-          "prevCurve": [
-            4.36,
-            4.59,
-            4.63,
-            4.67,
-            4.69,
-            4.79,
-            4.91,
-            5.33,
-            5.3
-          ],
-          "curve": [
-            4.34,
-            4.56,
-            4.61,
-            4.64,
-            4.65,
-            4.74,
-            4.85,
-            5.28,
-            5.24
-          ],
-          "shiftsBp": [
-            -2,
-            -3,
-            -2,
-            -3,
-            -4,
-            -5,
-            -6,
-            -5,
-            -6
-          ],
-          "real10Bp": -6,
-          "be10Bp": 0,
-          "regimeTag": "超短端下行",
-          "regimeTone": "bull",
-          "confounders": [
-            "初请失业金",
-            "美国 GDP",
-            "PCE 物价 / 个人收支",
-            "耐用品订单初值",
-            "7 年期国债拍卖"
-          ],
-          "sourceUrl": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261125_2.pdf",
-          "sourceName": "TreasuryDirect 拍卖结果 PDF"
         }
       ]
     },
@@ -6610,6 +6671,65 @@
       "name": "初请失业金",
       "methodology": "每周初请/续请均经 ALFRED 发布当日快照核验（严格剔除事后修正）；市场反应取美国财政部官方日终平价与 TIPS 曲线 T-1 → T 变动。",
       "items": [
+        {
+          "date": "2026-12-31",
+          "prevDate": "2026-12-30",
+          "period": "截至 12-26 周",
+          "headline": "初请 188k (+6k)",
+          "readings": [
+            {
+              "label": "初请失业金",
+              "valueText": "188 千人",
+              "num": 188,
+              "deltaText": "较前周 +6千"
+            },
+            {
+              "label": "续请失业金",
+              "valueText": "1637 千人",
+              "num": 1637
+            }
+          ],
+          "prevCurve": [
+            4.46,
+            4.74,
+            4.83,
+            4.84,
+            4.87,
+            4.95,
+            5.06,
+            5.5,
+            5.47
+          ],
+          "curve": [
+            4.46,
+            4.82,
+            4.98,
+            5,
+            5.04,
+            5.12,
+            5.21,
+            5.62,
+            5.59
+          ],
+          "shiftsBp": [
+            0,
+            8,
+            15,
+            16,
+            17,
+            17,
+            15,
+            12,
+            12
+          ],
+          "real10Bp": 11,
+          "be10Bp": 4,
+          "regimeTag": "全线熊市上移",
+          "regimeTone": "bear",
+          "confounders": [],
+          "sourceUrl": "https://www.dol.gov/ui/data.pdf",
+          "sourceName": "DOL / ALFRED 原始口径"
+        },
         {
           "date": "2026-12-24",
           "prevDate": "2026-12-23",
@@ -6846,70 +6966,6 @@
           "regimeTag": "窄幅震荡",
           "regimeTone": "mixed",
           "confounders": [],
-          "sourceUrl": "https://www.dol.gov/ui/data.pdf",
-          "sourceName": "DOL / ALFRED 原始口径"
-        },
-        {
-          "date": "2026-11-25",
-          "prevDate": "2026-11-24",
-          "period": "截至 11-21 周",
-          "headline": "初请 189k (-13k)",
-          "readings": [
-            {
-              "label": "初请失业金",
-              "valueText": "189 千人",
-              "num": 189,
-              "deltaText": "较前周 -13千"
-            },
-            {
-              "label": "续请失业金",
-              "valueText": "1697 千人",
-              "num": 1697
-            }
-          ],
-          "prevCurve": [
-            4.36,
-            4.59,
-            4.63,
-            4.67,
-            4.69,
-            4.79,
-            4.91,
-            5.33,
-            5.3
-          ],
-          "curve": [
-            4.34,
-            4.56,
-            4.61,
-            4.64,
-            4.65,
-            4.74,
-            4.85,
-            5.28,
-            5.24
-          ],
-          "shiftsBp": [
-            -2,
-            -3,
-            -2,
-            -3,
-            -4,
-            -5,
-            -6,
-            -5,
-            -6
-          ],
-          "real10Bp": -6,
-          "be10Bp": 0,
-          "regimeTag": "牛平 Bull Flat",
-          "regimeTone": "bull",
-          "confounders": [
-            "美国 GDP",
-            "PCE 物价 / 个人收支",
-            "耐用品订单初值",
-            "7 年期国债拍卖"
-          ],
           "sourceUrl": "https://www.dol.gov/ui/data.pdf",
           "sourceName": "DOL / ALFRED 原始口径"
         }
@@ -7349,7 +7405,6 @@
           "regimeTag": "窄幅震荡",
           "regimeTone": "mixed",
           "confounders": [
-            "PCE 物价 / 个人收支",
             "5 年期 TIPS 拍卖"
           ],
           "sourceUrl": "https://www.census.gov/manufacturing/m3/index.html",
@@ -7412,8 +7467,6 @@
           "regimeTone": "bull",
           "confounders": [
             "初请失业金",
-            "美国 GDP",
-            "PCE 物价 / 个人收支",
             "7 年期国债拍卖"
           ],
           "sourceUrl": "https://www.census.gov/manufacturing/m3/index.html",
@@ -7591,10 +7644,7 @@
           "be10Bp": 0,
           "regimeTag": "窄幅震荡",
           "regimeTone": "mixed",
-          "confounders": [
-            "美国 GDP",
-            "PCE 物价 / 个人收支"
-          ],
+          "confounders": [],
           "sourceUrl": "https://www.census.gov/manufacturing/m3/index.html",
           "sourceName": "Census / ALFRED 原始口径"
         }
@@ -7793,10 +7843,7 @@
           "be10Bp": 0,
           "regimeTag": "牛陡 Bull Steep",
           "regimeTone": "bull",
-          "confounders": [
-            "美国 GDP",
-            "PCE 物价 / 个人收支"
-          ],
+          "confounders": [],
           "sourceUrl": "https://www.bls.gov/news.release/archives/eci_04302026.htm",
           "sourceName": "BLS 官方发布原文"
         },
@@ -7809,8 +7856,7 @@
             {
               "label": "就业成本指数季率",
               "valueText": "+0.7%",
-              "num": 0.7,
-              "deltaText": "较前次 -0.1pct"
+              "num": 0.7
             },
             {
               "label": "薪资季率",
@@ -7865,414 +7911,6 @@
           ],
           "sourceUrl": "https://www.bls.gov/news.release/archives/eci_02102026.htm",
           "sourceName": "BLS 官方发布原文"
-        },
-        {
-          "date": "2025-12-10",
-          "prevDate": "2025-12-09",
-          "period": "2025 Q3",
-          "headline": "季率 +0.8% · 薪资季率 +0.8%",
-          "readings": [
-            {
-              "label": "就业成本指数季率",
-              "valueText": "+0.8%",
-              "num": 0.8
-            },
-            {
-              "label": "薪资季率",
-              "valueText": "+0.8%",
-              "num": 0.8
-            },
-            {
-              "label": "就业成本指数同比",
-              "valueText": "3.5%",
-              "num": 3.5
-            }
-          ],
-          "prevCurve": [
-            3.73,
-            3.63,
-            3.61,
-            3.62,
-            3.78,
-            3.96,
-            4.18,
-            4.77,
-            4.8
-          ],
-          "curve": [
-            3.69,
-            3.58,
-            3.54,
-            3.56,
-            3.72,
-            3.92,
-            4.13,
-            4.74,
-            4.78
-          ],
-          "shiftsBp": [
-            -4,
-            -5,
-            -7,
-            -6,
-            -6,
-            -4,
-            -5,
-            -3,
-            -2
-          ],
-          "real10Bp": -4,
-          "be10Bp": -1,
-          "regimeTag": "牛陡 Bull Steep",
-          "regimeTone": "bull",
-          "confounders": [
-            "FOMC 利率决议"
-          ],
-          "sourceUrl": "https://www.bls.gov/news.release/archives/eci_12102025.htm",
-          "sourceName": "BLS 官方发布原文"
-        }
-      ]
-    },
-    "gdp": {
-      "key": "gdp",
-      "name": "美国 GDP",
-      "methodology": "数据采自 BEA 发布当日官方原始新闻稿（保留初值/修正原始口径）；市场反应取美国财政部官方日终平价与 TIPS 曲线 T-1 → T 变动。",
-      "items": [
-        {
-          "date": "2026-11-25",
-          "prevDate": "2026-11-24",
-          "period": "2026 Q3 修正",
-          "headline": "实际 GDP +4.3% · 私人国内最终销售 +5.8%",
-          "readings": [
-            {
-              "label": "实际 GDP 季环比折年率",
-              "valueText": "+4.3%",
-              "num": 4.3,
-              "deltaText": "较前次 +0.9pct"
-            },
-            {
-              "label": "私人国内最终销售折年率",
-              "valueText": "+5.8%",
-              "num": 5.8
-            },
-            {
-              "label": "季度核心 PCE 折年率",
-              "valueText": "+2.5%",
-              "num": 2.5
-            }
-          ],
-          "prevCurve": [
-            4.36,
-            4.59,
-            4.63,
-            4.67,
-            4.69,
-            4.79,
-            4.91,
-            5.33,
-            5.3
-          ],
-          "curve": [
-            4.34,
-            4.56,
-            4.61,
-            4.64,
-            4.65,
-            4.74,
-            4.85,
-            5.28,
-            5.24
-          ],
-          "shiftsBp": [
-            -2,
-            -3,
-            -2,
-            -3,
-            -4,
-            -5,
-            -6,
-            -5,
-            -6
-          ],
-          "real10Bp": -6,
-          "be10Bp": 0,
-          "regimeTag": "牛平 Bull Flat",
-          "regimeTone": "bull",
-          "confounders": [
-            "初请失业金",
-            "PCE 物价 / 个人收支",
-            "耐用品订单初值",
-            "7 年期国债拍卖"
-          ],
-          "sourceUrl": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-          "sourceName": "BEA 官方新闻稿"
-        },
-        {
-          "date": "2026-10-29",
-          "prevDate": "2026-10-28",
-          "period": "2026 Q3 初值",
-          "headline": "实际 GDP +3.4% · 私人国内最终销售 +4.9%",
-          "readings": [
-            {
-              "label": "实际 GDP 季环比折年率",
-              "valueText": "+3.4%",
-              "num": 3.4,
-              "deltaText": "较前次 +1.9pct"
-            },
-            {
-              "label": "私人国内最终销售折年率",
-              "valueText": "+4.9%",
-              "num": 4.9
-            },
-            {
-              "label": "季度核心 PCE 折年率",
-              "valueText": "+2.5%",
-              "num": 2.5
-            }
-          ],
-          "prevCurve": [
-            4.18,
-            4.47,
-            4.67,
-            4.8,
-            4.85,
-            4.95,
-            5.05,
-            5.41,
-            5.37
-          ],
-          "curve": [
-            4.18,
-            4.42,
-            4.61,
-            4.73,
-            4.78,
-            4.87,
-            4.98,
-            5.35,
-            5.32
-          ],
-          "shiftsBp": [
-            0,
-            -5,
-            -6,
-            -7,
-            -7,
-            -8,
-            -7,
-            -6,
-            -5
-          ],
-          "real10Bp": -4,
-          "be10Bp": -3,
-          "regimeTag": "全线牛市下行",
-          "regimeTone": "bull",
-          "confounders": [
-            "PCE 物价 / 个人收支",
-            "7 年期国债拍卖"
-          ],
-          "sourceUrl": "https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026",
-          "sourceName": "BEA 官方新闻稿"
-        },
-        {
-          "date": "2026-08-26",
-          "prevDate": "2026-08-25",
-          "period": "2026 Q2 修正",
-          "headline": "实际 GDP +1.5% · 私人国内最终销售 +4.2%",
-          "readings": [
-            {
-              "label": "实际 GDP 季环比折年率",
-              "valueText": "+1.5%",
-              "num": 1.5,
-              "deltaText": "持平前次"
-            },
-            {
-              "label": "私人国内最终销售折年率",
-              "valueText": "+4.2%",
-              "num": 4.2
-            },
-            {
-              "label": "季度核心 PCE 折年率",
-              "valueText": "+3.6%",
-              "num": 3.6
-            }
-          ],
-          "prevCurve": [
-            3.86,
-            4.01,
-            4.17,
-            4.25,
-            4.35,
-            4.48,
-            4.64,
-            5.16,
-            5.17
-          ],
-          "curve": [
-            3.85,
-            4.02,
-            4.19,
-            4.29,
-            4.37,
-            4.51,
-            4.66,
-            5.17,
-            5.18
-          ],
-          "shiftsBp": [
-            -1,
-            1,
-            2,
-            4,
-            2,
-            3,
-            2,
-            1,
-            1
-          ],
-          "real10Bp": 2,
-          "be10Bp": 0,
-          "regimeTag": "窄幅震荡",
-          "regimeTone": "mixed",
-          "confounders": [
-            "PCE 物价 / 个人收支",
-            "耐用品订单初值"
-          ],
-          "sourceUrl": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-2nd-quarter-2026",
-          "sourceName": "BEA 官方新闻稿"
-        },
-        {
-          "date": "2026-07-30",
-          "prevDate": "2026-07-29",
-          "period": "2026 Q2 初值",
-          "headline": "实际 GDP +1.5% · 私人国内最终销售 +3.9%",
-          "readings": [
-            {
-              "label": "实际 GDP 季环比折年率",
-              "valueText": "+1.5%",
-              "num": 1.5,
-              "deltaText": "较前次 -0.1pct"
-            },
-            {
-              "label": "私人国内最终销售折年率",
-              "valueText": "+3.9%",
-              "num": 3.9
-            },
-            {
-              "label": "季度核心 PCE 折年率",
-              "valueText": "+3.4%",
-              "num": 3.4
-            }
-          ],
-          "prevCurve": [
-            3.83,
-            4.04,
-            4.22,
-            4.29,
-            4.37,
-            4.51,
-            4.67,
-            5.21,
-            5.2
-          ],
-          "curve": [
-            3.82,
-            4.04,
-            4.23,
-            4.3,
-            4.38,
-            4.52,
-            4.68,
-            5.22,
-            5.21
-          ],
-          "shiftsBp": [
-            -1,
-            0,
-            1,
-            1,
-            1,
-            1,
-            1,
-            1,
-            1
-          ],
-          "real10Bp": 0,
-          "be10Bp": 1,
-          "regimeTag": "窄幅震荡",
-          "regimeTone": "mixed",
-          "confounders": [
-            "PCE 物价 / 个人收支"
-          ],
-          "sourceUrl": "https://www.bea.gov/news/2026/gdp-advance-estimate-2nd-quarter-2026",
-          "sourceName": "BEA 官方新闻稿"
-        },
-        {
-          "date": "2026-05-28",
-          "prevDate": "2026-05-27",
-          "period": "2026 Q1 修正",
-          "headline": "实际 GDP +1.6% · 私人国内最终销售 +2.4%",
-          "readings": [
-            {
-              "label": "实际 GDP 季环比折年率",
-              "valueText": "+1.6%",
-              "num": 1.6
-            },
-            {
-              "label": "私人国内最终销售折年率",
-              "valueText": "+2.4%",
-              "num": 2.4
-            },
-            {
-              "label": "季度核心 PCE 折年率",
-              "valueText": "+4.4%",
-              "num": 4.4
-            }
-          ],
-          "prevCurve": [
-            3.68,
-            3.8,
-            4,
-            4.09,
-            4.17,
-            4.32,
-            4.48,
-            5.01,
-            5.01
-          ],
-          "curve": [
-            3.69,
-            3.8,
-            3.99,
-            4.07,
-            4.15,
-            4.29,
-            4.45,
-            4.98,
-            4.98
-          ],
-          "shiftsBp": [
-            1,
-            0,
-            -1,
-            -2,
-            -2,
-            -3,
-            -3,
-            -3,
-            -3
-          ],
-          "real10Bp": -3,
-          "be10Bp": 0,
-          "regimeTag": "温和下行",
-          "regimeTone": "bull",
-          "confounders": [
-            "PCE 物价 / 个人收支",
-            "耐用品订单初值",
-            "7 年期国债拍卖"
-          ],
-          "sourceUrl": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-1st-quarter-2026",
-          "sourceName": "BEA 官方新闻稿"
         }
       ]
     },
@@ -9265,396 +8903,6 @@
           ],
           "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260617.htm",
           "sourceName": "美联储 FOMC 纪要原文"
-        }
-      ]
-    },
-    "pce": {
-      "key": "pce",
-      "name": "PCE 物价 / 个人收支",
-      "methodology": "数据采自 BEA 发布当日官方原始新闻稿（保留初值/修正原始口径）；市场反应取美国财政部官方日终平价与 TIPS 曲线 T-1 → T 变动。",
-      "items": [
-        {
-          "date": "2026-12-23",
-          "prevDate": "2026-12-22",
-          "period": "2026年11月",
-          "headline": "核心 PCE 月率 +0.2% · 整体 PCE 月率 +0.1%",
-          "readings": [
-            {
-              "label": "核心 PCE 月率",
-              "valueText": "+0.2%",
-              "num": 0.2,
-              "deltaText": "较前次 -0.1pct"
-            },
-            {
-              "label": "整体 PCE 月率",
-              "valueText": "+0.1%",
-              "num": 0.1
-            },
-            {
-              "label": "核心 PCE 同比",
-              "valueText": "3.4%",
-              "num": 3.4
-            },
-            {
-              "label": "整体 PCE 同比",
-              "valueText": "3.8%",
-              "num": 3.8
-            },
-            {
-              "label": "实际消费月率",
-              "valueText": "+0.3%",
-              "num": 0.3
-            }
-          ],
-          "prevCurve": [
-            4.45,
-            4.74,
-            4.85,
-            4.85,
-            4.86,
-            4.92,
-            5.02,
-            5.44,
-            5.41
-          ],
-          "curve": [
-            4.46,
-            4.75,
-            4.86,
-            4.86,
-            4.87,
-            4.93,
-            5.03,
-            5.45,
-            5.42
-          ],
-          "shiftsBp": [
-            1,
-            1,
-            1,
-            1,
-            1,
-            1,
-            1,
-            1,
-            1
-          ],
-          "real10Bp": 0,
-          "be10Bp": 1,
-          "regimeTag": "窄幅震荡",
-          "regimeTone": "mixed",
-          "confounders": [
-            "耐用品订单初值",
-            "5 年期 TIPS 拍卖"
-          ],
-          "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
-          "sourceName": "BEA 官方新闻稿"
-        },
-        {
-          "date": "2026-11-25",
-          "prevDate": "2026-11-24",
-          "period": "2026年10月",
-          "headline": "核心 PCE 月率 +0.3% · 整体 PCE 月率 +0.3%",
-          "readings": [
-            {
-              "label": "核心 PCE 月率",
-              "valueText": "+0.3%",
-              "num": 0.3,
-              "deltaText": "持平前次"
-            },
-            {
-              "label": "整体 PCE 月率",
-              "valueText": "+0.3%",
-              "num": 0.3
-            },
-            {
-              "label": "核心 PCE 同比",
-              "valueText": "3.3%",
-              "num": 3.3
-            },
-            {
-              "label": "整体 PCE 同比",
-              "valueText": "3.8%",
-              "num": 3.8
-            },
-            {
-              "label": "实际消费月率",
-              "valueText": "0.0%",
-              "num": 0
-            }
-          ],
-          "prevCurve": [
-            4.36,
-            4.59,
-            4.63,
-            4.67,
-            4.69,
-            4.79,
-            4.91,
-            5.33,
-            5.3
-          ],
-          "curve": [
-            4.34,
-            4.56,
-            4.61,
-            4.64,
-            4.65,
-            4.74,
-            4.85,
-            5.28,
-            5.24
-          ],
-          "shiftsBp": [
-            -2,
-            -3,
-            -2,
-            -3,
-            -4,
-            -5,
-            -6,
-            -5,
-            -6
-          ],
-          "real10Bp": -6,
-          "be10Bp": 0,
-          "regimeTag": "牛平 Bull Flat",
-          "regimeTone": "bull",
-          "confounders": [
-            "初请失业金",
-            "美国 GDP",
-            "耐用品订单初值",
-            "7 年期国债拍卖"
-          ],
-          "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-          "sourceName": "BEA 官方新闻稿"
-        },
-        {
-          "date": "2026-10-29",
-          "prevDate": "2026-10-28",
-          "period": "2026年9月",
-          "headline": "核心 PCE 月率 +0.3% · 整体 PCE 月率 +0.5%",
-          "readings": [
-            {
-              "label": "核心 PCE 月率",
-              "valueText": "+0.3%",
-              "num": 0.3,
-              "deltaText": "较前次 +0.1pct"
-            },
-            {
-              "label": "整体 PCE 月率",
-              "valueText": "+0.5%",
-              "num": 0.5
-            },
-            {
-              "label": "核心 PCE 同比",
-              "valueText": "3.1%",
-              "num": 3.1
-            },
-            {
-              "label": "整体 PCE 同比",
-              "valueText": "3.6%",
-              "num": 3.6
-            },
-            {
-              "label": "实际消费月率",
-              "valueText": "0.0%",
-              "num": 0
-            }
-          ],
-          "prevCurve": [
-            4.18,
-            4.47,
-            4.67,
-            4.8,
-            4.85,
-            4.95,
-            5.05,
-            5.41,
-            5.37
-          ],
-          "curve": [
-            4.18,
-            4.42,
-            4.61,
-            4.73,
-            4.78,
-            4.87,
-            4.98,
-            5.35,
-            5.32
-          ],
-          "shiftsBp": [
-            0,
-            -5,
-            -6,
-            -7,
-            -7,
-            -8,
-            -7,
-            -6,
-            -5
-          ],
-          "real10Bp": -4,
-          "be10Bp": -3,
-          "regimeTag": "全线牛市下行",
-          "regimeTone": "bull",
-          "confounders": [
-            "美国 GDP",
-            "7 年期国债拍卖"
-          ],
-          "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
-          "sourceName": "BEA 官方新闻稿"
-        },
-        {
-          "date": "2026-09-30",
-          "prevDate": "2026-09-29",
-          "period": "2026年8月",
-          "headline": "核心 PCE 月率 +0.2% · 整体 PCE 月率 +0.3%",
-          "readings": [
-            {
-              "label": "核心 PCE 月率",
-              "valueText": "+0.2%",
-              "num": 0.2,
-              "deltaText": "持平前次"
-            },
-            {
-              "label": "整体 PCE 月率",
-              "valueText": "+0.3%",
-              "num": 0.3
-            },
-            {
-              "label": "核心 PCE 同比",
-              "valueText": "3.0%",
-              "num": 3
-            },
-            {
-              "label": "整体 PCE 同比",
-              "valueText": "3.4%",
-              "num": 3.4
-            },
-            {
-              "label": "实际消费月率",
-              "valueText": "+0.6%",
-              "num": 0.6
-            }
-          ],
-          "prevCurve": [
-            4.25,
-            4.58,
-            4.89,
-            4.98,
-            5.06,
-            5.16,
-            5.26,
-            5.64,
-            5.59
-          ],
-          "curve": [
-            4.2,
-            4.54,
-            4.88,
-            5,
-            5.09,
-            5.19,
-            5.29,
-            5.68,
-            5.64
-          ],
-          "shiftsBp": [
-            -5,
-            -4,
-            -1,
-            2,
-            3,
-            3,
-            3,
-            4,
-            5
-          ],
-          "real10Bp": 2,
-          "be10Bp": 1,
-          "regimeTag": "曲线扭曲走陡",
-          "regimeTone": "mixed",
-          "confounders": [],
-          "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
-          "sourceName": "BEA 官方新闻稿"
-        },
-        {
-          "date": "2026-08-26",
-          "prevDate": "2026-08-25",
-          "period": "2026年7月",
-          "headline": "核心 PCE 月率 +0.2% · 整体 PCE 月率 +0.2%",
-          "readings": [
-            {
-              "label": "核心 PCE 月率",
-              "valueText": "+0.2%",
-              "num": 0.2
-            },
-            {
-              "label": "整体 PCE 月率",
-              "valueText": "+0.2%",
-              "num": 0.2
-            },
-            {
-              "label": "核心 PCE 同比",
-              "valueText": "3.3%",
-              "num": 3.3
-            },
-            {
-              "label": "整体 PCE 同比",
-              "valueText": "3.7%",
-              "num": 3.7
-            },
-            {
-              "label": "实际消费月率",
-              "valueText": "0.0%",
-              "num": 0
-            }
-          ],
-          "prevCurve": [
-            3.86,
-            4.01,
-            4.17,
-            4.25,
-            4.35,
-            4.48,
-            4.64,
-            5.16,
-            5.17
-          ],
-          "curve": [
-            3.85,
-            4.02,
-            4.19,
-            4.29,
-            4.37,
-            4.51,
-            4.66,
-            5.17,
-            5.18
-          ],
-          "shiftsBp": [
-            -1,
-            1,
-            2,
-            4,
-            2,
-            3,
-            2,
-            1,
-            1
-          ],
-          "real10Bp": 2,
-          "be10Bp": 0,
-          "regimeTag": "窄幅震荡",
-          "regimeTone": "mixed",
-          "confounders": [
-            "美国 GDP",
-            "耐用品订单初值"
-          ],
-          "sourceUrl": "https://www.bea.gov/news/2026/personal-income-and-outlays-july-2026",
-          "sourceName": "BEA 官方新闻稿"
         }
       ]
     },

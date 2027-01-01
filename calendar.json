@@ -6331,7 +6331,7 @@
         "status": "confirmed",
         "source": "census",
         "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-        "officialDate": "2026-12-31",
+        "officialDate": "2027-01-01",
         "resultUrl": "https://www.census.gov/manufacturing/m3/",
         "readings": [
           {
@@ -6360,7 +6360,7 @@
         "status": "confirmed",
         "source": "census",
         "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-        "officialDate": "2026-12-31",
+        "officialDate": "2027-01-01",
         "resultUrl": "https://www.census.gov/construction/nrs/",
         "readings": [
           {
@@ -6736,63 +6736,63 @@
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-31T20:09:12.583Z",
+        "checkedAt": "2027-01-01T20:22:18.971Z",
         "officialUpdate": "2026-12-24",
         "count": 10
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-31T20:09:12.583Z",
+        "checkedAt": "2027-01-01T20:22:18.971Z",
         "officialUpdate": "2026-11-05",
         "count": 10
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-31T20:09:12.583Z",
+        "checkedAt": "2027-01-01T20:22:18.971Z",
         "officialUpdate": "2026-12-07",
         "count": 0
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-31T20:09:12.583Z",
-        "officialUpdate": "2026-12-31",
-        "count": 2
+        "checkedAt": "2027-01-01T20:22:18.971Z",
+        "officialUpdate": "2027-01-01",
+        "count": 0
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-31T20:09:12.583Z",
-        "officialUpdate": "2026-12-31",
+        "checkedAt": "2027-01-01T20:22:18.971Z",
+        "officialUpdate": "2027-01-01",
         "count": 2
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-31T20:09:12.583Z",
+        "checkedAt": "2027-01-01T20:22:18.971Z",
         "officialUpdate": "2026-12-31",
         "count": 0
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-31T20:09:12.583Z",
+        "checkedAt": "2027-01-01T20:22:18.971Z",
         "officialUpdate": "2026-12-30",
         "count": 0
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-31T20:09:12.583Z",
+        "checkedAt": "2027-01-01T20:22:18.971Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-31T20:09:12.583Z",
+        "checkedAt": "2027-01-01T20:22:18.971Z",
         "count": 2
       },
       {
@@ -6805,7 +6805,7 @@
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-31T20:09:12.583Z",
+        "checkedAt": "2027-01-01T20:22:18.971Z",
         "count": 1
       },
       {
@@ -6816,7 +6816,7 @@
       }
     ],
     "curve": [],
-    "refreshedAt": "2026-12-31T20:09:12.583Z"
+    "refreshedAt": "2027-01-01T20:22:18.971Z"
   },
   "2026-12-28": {
     "week": "2026-12-28",
@@ -6833,7 +6833,7 @@
         "status": "confirmed",
         "source": "census",
         "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html",
-        "officialDate": "2026-12-31"
+        "officialDate": "2027-01-01"
       },
       {
         "id": "tsy-2y-nominal-2026-12-28",
@@ -7399,87 +7399,87 @@
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:12.835Z",
+        "checkedAt": "2027-01-01T20:22:19.713Z",
         "officialUpdate": "2026-12-31",
         "count": 9
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:12.835Z",
+        "checkedAt": "2027-01-01T20:22:19.713Z",
         "officialUpdate": "2026-11-05",
         "count": 9
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:12.835Z",
+        "checkedAt": "2027-01-01T20:22:19.713Z",
         "officialUpdate": "2026-12-07",
         "count": 0
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:12.835Z",
-        "officialUpdate": "2026-12-31",
+        "checkedAt": "2027-01-01T20:22:19.713Z",
+        "officialUpdate": "2027-01-01",
         "count": 0
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:12.835Z",
-        "officialUpdate": "2026-12-31",
+        "checkedAt": "2027-01-01T20:22:19.713Z",
+        "officialUpdate": "2027-01-01",
         "count": 1
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:12.835Z",
+        "checkedAt": "2027-01-01T20:22:19.713Z",
         "officialUpdate": "2026-12-31",
         "count": 3
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:12.835Z",
+        "checkedAt": "2027-01-01T20:22:19.713Z",
         "officialUpdate": "2026-12-30",
         "count": 1
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:12.835Z",
+        "checkedAt": "2027-01-01T20:22:19.713Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:12.835Z",
+        "checkedAt": "2027-01-01T20:22:19.713Z",
         "count": 2
       },
       {
         "id": "nyse",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:12.835Z",
+        "checkedAt": "2027-01-01T20:22:19.713Z",
         "officialUpdate": "2026-12-31",
         "count": 1
       },
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-31T21:30:12.835Z",
+        "checkedAt": "2027-01-01T20:22:19.713Z",
         "count": 0
       },
       {
         "id": "curve",
+        "count": 0,
         "state": "cached",
-        "checkedAt": "2026-12-31T21:30:12.835Z",
-        "count": 0
+        "checkedAt": "2026-12-31T21:30:12.835Z"
       }
     ],
     "curve": [],
-    "refreshedAt": "2026-12-31T21:30:12.835Z"
+    "refreshedAt": "2027-01-01T20:22:19.713Z"
   },
   "2027-01-04": {
     "week": "2027-01-04",
@@ -7640,7 +7640,7 @@
         "status": "confirmed",
         "source": "census",
         "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
-        "officialDate": "2026-12-31"
+        "officialDate": "2027-01-01"
       },
       {
         "id": "fed-jefferson-2027-01-07-1200",
@@ -7726,94 +7726,94 @@
         "status": "confirmed",
         "source": "census",
         "url": "https://www.census.gov/economic-indicators/calendar-listview.html",
-        "officialDate": "2026-12-31"
+        "officialDate": "2027-01-01"
       }
     ],
     "sources": [
       {
         "id": "treasury",
         "state": "verified",
-        "checkedAt": "2026-12-31T22:28:29.125Z",
+        "checkedAt": "2027-01-01T20:22:20.173Z",
         "officialUpdate": "2026-12-31",
         "count": 3
       },
       {
         "id": "tentative",
         "state": "verified",
-        "checkedAt": "2026-12-31T22:28:29.125Z",
+        "checkedAt": "2027-01-01T20:22:20.173Z",
         "officialUpdate": "2026-11-05",
         "count": 6
       },
       {
         "id": "bls",
         "state": "verified",
-        "checkedAt": "2026-12-31T22:28:29.125Z",
+        "checkedAt": "2027-01-01T20:22:20.173Z",
         "officialUpdate": "2026-11-09",
         "count": 2
       },
       {
         "id": "bea",
         "state": "verified",
-        "checkedAt": "2026-12-31T22:28:29.125Z",
-        "officialUpdate": "2026-12-31",
-        "count": 0
+        "checkedAt": "2027-01-01T20:22:20.173Z",
+        "officialUpdate": "2027-01-01",
+        "count": 1
       },
       {
         "id": "census",
         "state": "verified",
-        "checkedAt": "2026-12-31T22:28:29.125Z",
-        "officialUpdate": "2026-12-31",
+        "checkedAt": "2027-01-01T20:22:20.173Z",
+        "officialUpdate": "2027-01-01",
         "count": 2
       },
       {
         "id": "fed",
         "state": "verified",
-        "checkedAt": "2026-12-31T22:28:29.125Z",
+        "checkedAt": "2027-01-01T20:22:20.173Z",
         "officialUpdate": "2026-12-31",
         "count": 6
       },
       {
         "id": "fomc",
         "state": "verified",
-        "checkedAt": "2026-12-31T22:28:29.125Z",
+        "checkedAt": "2027-01-01T20:22:20.173Z",
         "officialUpdate": "2026-12-30",
         "count": 0
       },
       {
         "id": "dol",
         "state": "verified",
-        "checkedAt": "2026-12-31T22:28:29.125Z",
+        "checkedAt": "2027-01-01T20:22:20.173Z",
         "officialUpdate": "2026-09-11",
         "count": 1
       },
       {
         "id": "sifma",
         "state": "verified",
-        "checkedAt": "2026-12-31T22:28:29.125Z",
+        "checkedAt": "2027-01-01T20:22:20.173Z",
         "count": 0
       },
       {
         "id": "nyse",
         "state": "verified",
-        "checkedAt": "2026-12-31T22:28:29.125Z",
+        "checkedAt": "2027-01-01T20:22:20.173Z",
         "officialUpdate": "2026-12-31",
         "count": 0
       },
       {
         "id": "cme",
         "state": "verified",
-        "checkedAt": "2026-12-31T22:28:29.125Z",
+        "checkedAt": "2027-01-01T20:22:20.173Z",
         "count": 0
       },
       {
         "id": "curve",
+        "count": 0,
         "state": "cached",
-        "checkedAt": "2026-12-31T22:28:29.125Z",
-        "count": 0
+        "checkedAt": "2026-12-31T22:28:29.125Z"
       }
     ],
     "curve": [],
-    "refreshedAt": "2026-12-31T22:28:29.125Z"
+    "refreshedAt": "2027-01-01T20:22:20.173Z"
   },
   "2027-01-11": {
     "week": "2027-01-11",
